@@ -53,6 +53,9 @@
     "human-performed operations": [
       "wizard"
     ],
+    "inherited work continuation (user handoff)": [
+      "takeover"
+    ],
     "module / interface design": [
       "codebase-design"
     ],
@@ -277,6 +280,14 @@
         "itp-architecture"
       ]
     },
+    "takeover": {
+      "source": "t3dotgg/tstack (pinned local adaptation)",
+      "invocation_class": "user",
+      "status": "vendored-pinned",
+      "used_by": [
+        "user handoff only"
+      ]
+    },
     "tdd": {
       "source": "mattpocock/skills",
       "invocation_class": "model",
@@ -369,6 +380,7 @@
     "implement-spec",
     "retro",
     "modernize",
-    "file-pr"
+    "file-pr",
+    "takeover"
   ]
 }

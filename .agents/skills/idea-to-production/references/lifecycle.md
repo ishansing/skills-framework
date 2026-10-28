@@ -88,6 +88,15 @@ Existing `pr` remains the single formatter. On return, record actual publication
 uncertain/blocked delivery is not complete. Comments/monitoring need separate grants and
 their existing `itp-verify` specialists; merge and branch push are never implied.
 
+For explicitly requested takeover of a PR, branch or agent thread, return `needs-human`
+with `recommended_user_skill: takeover`, source/current/base identities, original goal,
+later corrections, known contributors, requested continuation/finish, grants and resume
+context. Never invoke it recursively or suggest it for an ordinary fix/behind branch.
+Returned inherited work needs actual diff/credit inspection, `itp-review` and fresh
+`itp-verify`; upstream claims and PR creation alone do not complete requested delivery.
+Modernize/file-pr remain explicit user handoffs; pending separately granted observation
+and replies keep their existing itp-verify owners. Missing source/tool yields a named gap.
+
 ## Greenfield projects
 
 A repo with no application code yet is never `small`: greenfield work creates interfaces and

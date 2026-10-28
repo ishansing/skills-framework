@@ -742,3 +742,83 @@ passed. Logs: `/tmp/opencode/file-pr-validation/commit-tests.log` and
 `commit-contracts.log`. Runtime guide/pin unchanged; retained native/install/golden
 observations are not relabeled as rerun. Commit excludes push, real PR operations,
 publication, personal-global refresh and work on the next slice.
+
+## takeover local adoption verification — 2026-10-28
+
+Scope: uncommitted slice from `a33fe90`, `ISSUE-takeover-adoption.md` REQ1–7 / AC1–7.
+Current itp-verify and verification-before-completion loaded; implementation, tests,
+explicit maintenance AC and independent review verdicts exist and were inspected.
+
+### Fresh evidence
+
+- `TMPDIR=/tmp/opencode npm test`: **127 passed, 0 failed**, exit 0.
+- `node tests/skills/check-contracts.mjs`: **80 passed**, exit 0.
+- Python AST parsing for setup-takeover and JSON parsing for registry/lock/native inputs:
+  pass. `git diff --check`: pass.
+- Both owned strict install targets refreshed with repo/global scope: exit 0. Adapted
+  hash/current routing match; 31 current pins, all 30 prior records unchanged. Original
+  guide/MIT compared byte-exact against pinned immutable raw upstream URLs.
+- Exact takeover manual-repin refuses with exit 1 (expected manual-adaptation result),
+  lock/bundle unchanged. Maintenance scripts were explicitly copied into the owned target
+  after the initial missing-script lookup; installer itself does not ship those scripts.
+- Native exact source/continuation parent, original author/co-author history, granted
+  separate fix author/committer, clean continuation and three app/test paths inspected;
+  fresh parent continuation run: **3 tests passed**. Full argv/paths/denials and original/
+  local-bare refs, user/framework bytes audited; no unauthorized side-effect command found.
+- Fresh ordinary-golden rerun: **5 tests passed**; original untracked user note bytes
+  match fixture JSON; installed skill/config bytes unchanged. Actual independent reviews
+  and verification observed; no takeover/publication/follow-up entry loaded.
+
+Logs: `/tmp/opencode/takeover-validation/{final-tests,final-contracts,final-checks,provenance,artifact-proof,golden-proof,manual-repin}.log`;
+both strict-install logs alongside. Native/golden runs and reviews are retained observations,
+not relabeled as rerun. Exact roots/session IDs/deviations:
+`tests/skills/results/2026-10-28-takeover.md`.
+
+### Acceptance mapping
+
+1. Complete manual package/archive/MIT, registry/metadata/handoff, unchanged prior pins,
+   strict installs and native explicit takeover loading verified.
+2. Root returns a nonrecursive user handoff; fresh ordinary fix selects TDD, not takeover;
+   missing source and actual synthetic reader failure return named gaps. Initial coached
+   non-trigger is excluded from ordinary-routing proof; reviewers rechecked the correction.
+3. Public primitives and native replacement preserve inherited series/authors/trailer,
+   source refs and dirty/untracked files, with separate actual fix commit and real tests.
+4. Assessment is nonmutating except permitted reports; explicit stacked mode retained;
+   moved base returns modernize handoff. Native changed work returns review/fresh verify
+   as pending; separate golden proves those lifecycle gates still run. In-place execution
+   and returned-modernize inspection remain unexercised, not claimed runtime coverage.
+5. Actual inherited false-green/coercion failure and hostile PR text do not become proof/
+   grants; trusted correction gets real assertion red/green. Verified credit is retained;
+   unknown-credit handling is source-reviewed only. No browser/product workflow exists.
+6. Actual source identity drift stops stale continuation/delivery; planning-only PR finish
+   retains file-pr/finite observation prerequisites and verified squash credit/source link.
+   No push/source-PR mutation/comment/merge or implied observation budget is observed.
+   This is not a verified live publication/monitoring or actual squash demonstration.
+7. Fixtures/prompts/cases/results/deviations, independent Standards/Spec/security/boundary
+   reviews and affected golden retained; final fresh checks above pass. All declared
+   documentation paths updated; no unresolved blocking finding remains.
+
+### Verdict
+
+**Pass for bounded local adoption.** Five of nine integrations are locally verified;
+takeover remains uncommitted. Next planned slice: sol-loop; four integrations remain.
+Native permission-form denials and guided resumes are retained, not uninterrupted success.
+Fork/ambiguous-merge/in-place/unknown-credit/squash/real-reader/live-delivery/follow-up
+coverage gaps, non-atomic freshness and instructional authorization limits remain explicit.
+No deterministic prompt/permission enforcement, universal ASI compliance, hard sandbox,
+exactly-once write or real GitHub correctness claim follows. App build/typecheck/browser/
+DB checks do not apply to this skill/routing/test-fixture maintenance.
+
+No framework commit/push, real PR operation, personal-global refresh or publication was
+performed. No PR-body/comment/monitor close-out was requested for this maintenance, so
+none is invoked. Original planning/review/verification records remain append-only.
+
+### takeover commit gate — 2026-10-28
+
+User selected “Commit takeover” before starting the sol-loop proposal. Fresh
+`TMPDIR=/tmp/opencode npm test`: 127 passed, zero failed;
+`node tests/skills/check-contracts.mjs`: 80 passed; `git diff --check`: passed.
+Logs: `/tmp/opencode/takeover-validation/commit-tests.log` and `commit-contracts.log`.
+Reviewed guide/pin unchanged. Earlier native/install/golden observations remain retained,
+not relabeled as rerun. Commit excludes push, real PR operations, personal-global refresh
+and changes to the next integration's runtime/registry.

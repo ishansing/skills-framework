@@ -449,3 +449,51 @@ single resume and recovered ledger patch error remain separate observations.
 **Review verdict: scoped implementation approved; fresh parent verification required.**
 No universal compliance, deterministic authorization, live GitHub correctness, atomic
 publication or approval of remaining integration slices follows. No commit authorized.
+
+## takeover implementation review — 2026-10-28
+
+Fixed point `a33fe902556f7aac4ae9a1df16038236b2e7dec5`; working-tree diff plus all
+untracked slice files. Explicit source: `ISSUE-takeover-adoption.md`, REQ1–7 / AC1–7.
+
+### Standards
+
+`ses_e7e21cca8ffelgQeF4O78w3VBL`: implementation approved, zero documented violations;
+one nonblocking evaluation concern: coached non-trigger did not prove ordinary-fix routing.
+Existing lifecycle/Matt owners and explicit user handoffs retained; no extra adapter.
+
+### Spec
+
+`ses_e7e21cbf8ffeL0DZR8EUaovQW1`: one AC2 evidence gap, no runtime-spec defect or
+scope creep. Fresh ordinary-fix case avoids takeover without a prescribed skill choice;
+independent recheck inspected actual prompt/trace and resolved that gap. No original
+coached run is relabeled as meaningful routing proof.
+
+### Triggered specialist reviews
+
+Differential/adversarial `ses_e7e217247ffeQtGrWNqYPv2Nma`: HIGH-risk scope, zero confirmed
+exploitable regressions; history/blast radius/30 prior pins and 80 contracts checked.
+Agent-boundary/eval `ses_e7e21cbf8ffdxrZeMqMgoWNDy7`: scoped approval, ordinary-fix gap
+resolved on recheck. Full findings/affected ASI controls and limits: `takeover-security.md`.
+No UI, DB or AI Actions change triggers their specialists.
+
+### Evidence and disposition
+
+Both strict install scopes, pinned archive/MIT, public Git primitives and twelve distinct
+native scenarios (eleven initial plus corrected ordinary-fix) retained. Replacement
+staging/env-prefixed commit denials and bounded resumes remain visible; one actual separate
+fix commit with exact inherited parent and three passing tests was inspected. Local native
+review/verification is an explicit pending handoff, not fabricated lifecycle completion.
+Ordinary golden separately completed independent review/fresh verification with five tests.
+Golden CLI/compound-script/commit-form denials remain recorded; no permissions were widened.
+
+Source changes use existing packaging, registry and root/lifecycle ownership. Fixture
+setup/public tests authored Git operations are not model proof; native prompts and later
+resumes are guided observations. Original/user/framework/local-bare artifacts and full
+command arguments were audited. Coverage limits include native in-place, ambiguous merges,
+forks, unknown identity, squash delivery and live reader/PR/follow-up paths. Source-drift
+case has an identical tree and proves identity movement only. Results:
+`tests/skills/results/2026-10-28-takeover.md`.
+
+**Review verdict: implementation approved; recommended next: fresh itp-verify.**
+Standards: zero hard findings, one resolved evaluation advisory. Spec: one resolved AC2
+gap, zero remaining runtime defects. No completion, live reliability, merge or commit grant.

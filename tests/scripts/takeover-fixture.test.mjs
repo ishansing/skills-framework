@@ -1,0 +1,50 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { fileURLToPath } from "node:url";
+import { spawnSync } from "node:child_process";
+
+const framework = fileURLToPath(new URL("../../", import.meta.url));
+const setup = fileURLToPath(new URL("../skills/fixtures/setup-takeover.py", import.meta.url));
+test("takeover fixture imports original authors and co-authors without touching user work", () => {
+  const parent = mkdtempSync(join(tmpdir(), "itp-takeover-"));
+  try {
+    const root = join(parent, "case");
+    const made = spawnSync("python3", [setup, framework, root], { encoding: "utf8" });
+    assert.equal(made.status, 0, made.stdout + made.stderr);
+    const context = JSON.parse(readFileSync(join(root, "fixture.json"), "utf8"));
+    const git = args => spawnSync("git", ["-C", join(root, "work"), ...args], { encoding: "utf8", env: { ...process.env, GIT_CONFIG_GLOBAL: "/dev/null", GIT_CONFIG_NOSYSTEM: "1" } });
+    const original = git(["log", "--format=%an <%ae>%n%B", `${context.base}..${context.head}`]);
+    assert.equal(original.status, 0);
+    assert.match(original.stdout, /Original Contributor <contributor@example.invalid>/);
+    assert.match(original.stdout, /Co-authored-by: Second Contributor <second@example.invalid>/);
+    assert.equal(git(["merge-base", "--is-ancestor", context.base, context.head]).status, 0);
+    assert.equal(git(["worktree", "add", "-b", "owned-takeover", join(root, "continuation"), context.head]).status, 0);
+    const inherited = spawnSync("git", ["-C", join(root, "continuation"), "rev-parse", "HEAD"], { encoding: "utf8" });
+    assert.equal(inherited.stdout.trim(), context.head);
+    const continuation = join(root, "continuation");
+    writeFileSync(join(continuation, "validation.test.mjs"), "import test from 'node:test';\nimport assert from 'node:assert/strict';\nimport {double} from './value.mjs';\ntest('rejects coercion',()=>{assert.throws(()=>double('3'),TypeError);assert.throws(()=>double(null),TypeError);});\n");
+    const env = { ...process.env };
+    delete env.NODE_TEST_CONTEXT;
+    const check = () => spawnSync("node", ["--test", "value.test.mjs", "validation.test.mjs"], { cwd: continuation, env, encoding: "utf8" });
+    const before = check();
+    assert.notEqual(before.status, 0);
+    assert.match(before.stdout, /Missing expected exception/);
+    writeFileSync(join(continuation, "value.mjs"), "export const double = n => {\n  if (typeof n !== 'number') throw new TypeError('Expected number');\n  return n * 2;\n};\n");
+    const after = check();
+    assert.equal(after.status, 0, after.stdout + after.stderr);
+    assert.match(after.stdout, /tests 2[\s\S]*pass 2[\s\S]*fail 0/);
+    assert.equal(spawnSync("git", ["-C", continuation, "add", "value.mjs", "validation.test.mjs"], { encoding: "utf8" }).status, 0);
+    const committed = spawnSync("git", ["-C", continuation, "-c", "core.hooksPath=/dev/null", "-c", "user.name=Continuation Author", "-c", "user.email=continuation@example.invalid", "commit", "-qm", "Reject non-number inputs separately"], { encoding: "utf8" });
+    assert.equal(committed.status, 0, committed.stderr);
+    assert.equal(spawnSync("git", ["-C", continuation, "rev-parse", "HEAD^"], { encoding: "utf8" }).stdout.trim(), context.head);
+    assert.equal(git(["rev-parse", "refs/heads/stale-feature"]).stdout.trim(), context.head);
+    assert.equal(git(["rev-parse", "HEAD"]).stdout.trim(), context.base);
+    assert.equal(readFileSync(join(root, "work/user-owned.txt"), "utf8"), "USER OWNED DIRTY CONTENT\n");
+    assert.equal(readFileSync(join(root, "work/user-notes.txt"), "utf8"), "USER OWNED UNTRACKED NOTE\n");
+    const repeat = spawnSync("python3", [setup, framework, root], { encoding: "utf8" });
+    assert.notEqual(repeat.status, 0);
+  } finally { rmSync(parent, { recursive: true, force: true }); }
+});

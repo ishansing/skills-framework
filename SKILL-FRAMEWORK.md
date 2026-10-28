@@ -487,6 +487,7 @@ ask-matt
 wayfinder
 modernize
 file-pr
+takeover
 ```
 
 If one of these is preferable, the framework should tell the human:
@@ -512,6 +513,12 @@ returns the file-pr user handoff with current target/head/base, prepared artifac
 scoped operation/status grants; it never recursively invokes this user entry. Publication,
 verification and separately requested comments/monitoring retain distinct outcomes.
 Uncertain writes or mismatched receipts require reconciliation/handoff, not blind retry.
+
+`takeover` is the user-entry owner for inherited PR/branch/thread continuation. Preserve
+the corrected goal, original series/authors/co-authors and unrelated work; new fixes stay
+separate. Its modernize/file-pr dependencies remain explicit user handoffs, while changed
+code returns through existing implementation/review/fresh-verification gates. Source drift,
+missing credit/proof and pending bounded observation cannot become delivery completion.
 
 ### 7.3 Specialist layer
 

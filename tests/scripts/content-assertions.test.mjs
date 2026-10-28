@@ -176,6 +176,18 @@ test("file-pr is a manual publication user entry while pr remains the body owner
   assert.match(read(".agents/skills/file-pr/SKILL.md"), /Invocation class: \*\*user entry\*\*/);
 });
 
+test("takeover is a manual user handoff retaining existing continuation and delivery owners", () => {
+  const registry = JSON.parse(read("dependency.json"));
+  assert.deepEqual(registry.capabilities["inherited work continuation (user handoff)"], ["takeover"]);
+  assert.equal(registry.skills.takeover.invocation_class, "user");
+  assert.ok(registry.user_entry.includes("takeover"));
+  const entry = JSON.parse(read("skills.lock.json")).skills.find(s => s.id === "takeover");
+  assert.equal(entry.invocationClass, "user");
+  assert.equal(entry.vendored, true);
+  assert.equal(entry.updateMode, "manual");
+  assert.match(read(".agents/skills/idea-to-production/references/lifecycle.md"), /recommended_user_skill: takeover/);
+});
+
 test("threat modeling is a conditional architecture specialist with a precise trigger", () => {
   const registry = JSON.parse(read("dependency.json"));
   const lock = JSON.parse(read("skills.lock.json"));
