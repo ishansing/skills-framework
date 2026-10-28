@@ -21,14 +21,15 @@ Task-specific handoffs live under `context/` when recorded; reusable prompts bel
 `prompts/` when actually needed. Create them on first use. Generated adoption previews
 default to `previews/` (gitignored), not the approved dependency registry.
 
-Current task: `plans/TSTACK-SKILL-WATCH-INTEGRATION.md`; active tstack slice:
-`../docs/work/ISSUE-sol-loop-adoption.md` (locally verified; commit authorized, merge pending).
+Current task: `plans/TSTACK-SKILL-WATCH-INTEGRATION.md`; latest completed slice:
+`../docs/work/ISSUE-sol-loop-adoption.md` (committed as `574b88a`; merge pending).
 Comment hygiene is committed as `c5b1266`, bounded monitoring as `a2fc0ad`; both passed
 local verification. Modernization is committed as `26efe98`. File-pr is brought forward
 as takeover's delivery dependency and is committed as `a33fe90` after bounded local
 verification. Takeover is committed as `c1da159` after bounded local verification
-(five previous integrations). Sol-loop passed bounded local verification (six of nine)
-and commit is authorized after fresh checks. Next: council; three integrations remain pending.
+(five previous integrations). Sol-loop is committed as `574b88a` after bounded local
+verification. Current target: eight skills, six locally verified; next is `full-stop`,
+then `full-send`. See the plan's user-approved scope amendment.
 Publication remains separate.
 Marketing follow-ups: `plans/MARKETING-PLAN.md`. Adoption handoff: `context/skill-adoption-preview.md`;
 reusable preview request: `prompts/adoption-preview.md`.

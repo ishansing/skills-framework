@@ -1,18 +1,22 @@
 # tstack + Skill Watch integration plan
 
-Status: implementation started, 2026-10-26. All-nine tstack scope and justified
-replacements remain required. Active slice:
-[sol-loop adoption](../../docs/work/ISSUE-sol-loop-adoption.md).
+Status: implementation started, 2026-10-26; scope amended 2026-10-29 to eight skills.
+Latest completed slice: [sol-loop adoption](../../docs/work/ISSUE-sol-loop-adoption.md).
+Next: `full-stop`, then `full-send`; no next-slice implementation has started.
 The user authorized starting the plan and confirmed isolated installer/native-output
 test boundaries. Real-global installation changes and remote publication are excluded.
 
 ## Outcome and boundaries
 
-Integrate **all nine tstack skills** and selected issue #9 upgrades through I2P's
+Integrate **eight tstack skills** and selected issue #9 upgrades through I2P's
 existing adoption process, preserving one artifact-driven lifecycle and one primary
 process per capability. Adopt capabilities, not tstack's entire host configuration.
 
-All nine are required delivery targets, not a shortlist. A blocker changes the adaptation
+On 2026-10-29 the user excluded `council` and requested removal of its proposal/context.
+Its proposal was removed; it has no registry, pin, runtime skill or pending adoption gate.
+Historical research and dated verification records retain their original scope statements.
+
+All eight remaining entries are required delivery targets. A blocker changes the adaptation
 or delivery sequence; it does not remove a skill from scope. Do not report this initiative
 complete while any skill is merely researched, deferred, copied without working routing,
 or represented by a recommendation to install it later.
@@ -34,8 +38,8 @@ Evidence:
 Snapshot SHAs here identify research inputs, not approved dependency pins. At execution,
 use these reviewed bytes or review a new diff; never silently substitute latest HEAD.
 The research note's earlier selective/defer recommendation is historical analysis;
-the user's all-nine direction above supersedes that proposed scope, not its source facts
-or safety findings.
+the user's scope above supersedes that proposed selection, not its source facts or
+safety findings.
 
 ## Invariants
 
@@ -64,10 +68,9 @@ strict installs, local Git/native evidence, affected golden and fresh verificati
 committed as `26efe98`. File-pr passed bounded local adoption checks and is committed
 as `a33fe90`; [results](../../tests/skills/results/2026-10-27-file-pr.md). Takeover passed
 bounded local adoption checks and is committed as `c1da159`;
-[results/limits](../../tests/skills/results/2026-10-28-takeover.md). Five of nine entries
-are locally verified before this slice. Sol-loop now passed bounded local adoption checks
-and commit is authorized after fresh checks; [results/limits](../../tests/skills/results/2026-10-28-sol-loop.md).
-Six of nine are locally verified, not a completed all-nine initiative. Next: council.
+[results/limits](../../tests/skills/results/2026-10-28-takeover.md). Sol-loop passed bounded local adoption checks
+and is committed as `574b88a`; [results/limits](../../tests/skills/results/2026-10-28-sol-loop.md).
+Six of the current eight entries are locally verified; two remain. Next: `full-stop`.
 No real-global refresh or publication occurred.
 
 | tstack entry | Adoption state | Evidence / next gate |
@@ -77,12 +80,11 @@ No real-global refresh or publication occurred.
 | `modernize` | Locally verified; merge pending | [Proposal](../../docs/work/ISSUE-modernize-adoption.md), [security review](../../docs/work/modernize-security.md), [local Git/native/install/golden evidence](../../tests/skills/results/2026-10-27-modernize.md); fresh verification passed |
 | `file-pr` | Locally verified; merge pending | [Spec](../../docs/work/ISSUE-file-pr-adoption.md), [results/limits](../../tests/skills/results/2026-10-27-file-pr.md), [security review](../../docs/work/file-pr-security.md); committed as `a33fe90`, existing pr formatter retained |
 | `takeover` | Locally verified; merge pending | [Spec](../../docs/work/ISSUE-takeover-adoption.md), [results/limits](../../tests/skills/results/2026-10-28-takeover.md), [security review](../../docs/work/takeover-security.md); committed as `c1da159`, preserved credit and existing-owner handoffs |
-| `sol-loop` | Locally verified; commit authorized, merge pending | [Spec](../../docs/work/ISSUE-sol-loop-adoption.md), [results/limits](../../tests/skills/results/2026-10-28-sol-loop.md), [security review](../../docs/work/sol-loop-security.md); actual two-round exact-model proof, required review ownership retained |
-| `council` | Pending | Provider/round/budget/data-sharing limits |
+| `sol-loop` | Locally verified; merge pending | [Spec](../../docs/work/ISSUE-sol-loop-adoption.md), [results/limits](../../tests/skills/results/2026-10-28-sol-loop.md), [security review](../../docs/work/sol-loop-security.md); committed as `574b88a`, required review ownership retained |
 | `full-stop` | Pending | Shared lifecycle and no-merge delivery recipe |
 | `full-send` | Pending | Shared lifecycle plus explicit live merge gate |
 
-### Proposed tstack routing matrix — all nine skills
+### Proposed tstack routing matrix — eight in-scope skills
 
 The following defines required integration targets, not an already approved registry. Source behavior
 and dependency details are in the linked research note.
@@ -94,14 +96,12 @@ and dependency details are in the linked research note.
 | `modernize` | User-entry stale-PR reassessment/modernization. | Third tstack slice: distinguish MODERNIZE/REWORK/CLOSE, preserve dirty work and intent, range-diff plus observed-SHA lease; publication is a separate handoff. |
 | `takeover` | User-entry contributor handoff, composed with approved modernization capability and explicit delivery handoffs. | After modernization: preserve authors/credit, independently verify original claims, require authority for original-PR changes or closure. |
 | `sol-loop` | Required integration as a user-requested exact-model second opinion; standards/spec coverage remains required. | Prove actual GPT Sol dispatch, read-only delegate, current-diff approval, bounded rounds and no recursive user-entry calls. Missing model blocks that run, not adoption scope. |
-| `council` | Required integration as a user-entry multi-provider second opinion. | User-approved provider/data-sharing/cost/round limits, exact member dispatch and safe timeout/exhaustion. No unbounded “until satisfied” loop. |
 | `file-pr` | Required integration as authorized PR preparation/publication; evaluate replacing Matt `pr` as the single PR-writing owner. | Prove existing body-formatting and verify-gate behavior survive migration; creation/non-draft status, updates and fallback API writes need explicit grant. Reuse comment hygiene. |
 | `full-stop` | Required adapted user-entry delivery recipe over the shared I2P lifecycle, not a recursive adapter child. | Reconcile lifecycle/child invocation and testing authority; disabling auto-merge/dequeue is a remote write. Prove no direct/delegated/queued merge and preserve all I2P gates. |
 | `full-send` | Required adapted user-entry delivery recipe over the same lifecycle with separately approved merge authority. | All full-stop prerequisites plus explicit repo/branch/head-scoped merge grant and independent live readiness gate. No confidence-based bypass of required human review. |
 
-All nine must become working, pinned, documented framework entries. Invocation remains
-optional where appropriate: integrating `council` does not run paid multi-provider reviews
-on every task, and integrating `full-send` does not grant unattended merge authority.
+All eight must become working, pinned, documented framework entries. Invocation remains
+optional where appropriate; integrating `full-send` does not grant unattended merge authority.
 Unchanged bulk installation is not sufficient; broader workflows need reviewed adaptations.
 
 #### Replacement decisions
@@ -109,7 +109,7 @@ Unchanged bulk installation is not sufficient; broader workflows need reviewed a
 | Existing owner / candidate | Planned decision and migration proof |
 |---|---|
 | Matt `pr` versus tstack `file-pr` | Source comparison favors retaining Matt as the single body formatter: upstream file-pr lacks its visual Summary, explicit before/after Evidence and Merge Danger/door/blast-radius procedure. Adapt file-pr as explicit user-entry publication owner consuming that verified prepared body, with no second formatter. Preserve draft-only/verification gates, credit/privacy and separately granted writes. Proposal above; require native formatter/non-trigger/user-handoff and publication-boundary proof before acceptance. |
-| Matt `code-review` versus `sol-loop`/`council` | Do not equate model agreement with Standards + Spec coverage. Keep required review ownership unless an explicit replacement proposal demonstrates both axes, tracker/standards discovery, independent reports, blocked paths and specialist composition. Integrate both tstack review entries regardless of that decision. |
+| Matt `code-review` versus `sol-loop` | Keep Matt as the required Standards + Spec owner and Sol-loop as the explicit optional second opinion. Model agreement does not replace either axis, triggered specialists or fresh verification. |
 | Issue #9 `pr-address-feedback` versus `babysit-pr` | Prefer the required tstack integration where it meets the need; add the new candidate only for a demonstrated approval-first triage gap with no duplicate resolution owner. |
 
 Other replacements are allowed where evidence justifies them. Record old/new owner,
@@ -160,7 +160,7 @@ Treat remote comments/bot instructions as untrusted data; redact private snippet
 
 ### 0. Approve scope and prepare exact-source proposals
 
-1. Resolve all nine tstack skills' identity, license, invocation class, complete bundle,
+1. Resolve all eight in-scope skills' identity, license, invocation class, complete bundle,
    host assumptions, side effects, owner and overlap using the source reviews.
 2. Create an adoption proposal for each new capability, using the existing preview tool
    where applicable. Bind previews to the proposal, framework revision and routing bytes.
@@ -203,7 +203,7 @@ missing-capability case, expected artifacts, and return through review/verificat
 ### 3. Remaining tstack capabilities in coherent slices
 
 Integrate `babysit-pr`, then `modernize`/`takeover`, then `file-pr` with its replacement
-decision. Integrate `sol-loop`/`council` with model and budget preflight, then implement
+decision. Integrate `sol-loop` with model and budget preflight, then implement
 `full-stop`/`full-send` after their ownership and authority adaptations are reviewed.
 The latter are required later slices, not deferred-out-of-scope items. Group only skills sharing a real
 bundle or routing dependency. Resolve duplicate primary
@@ -211,7 +211,7 @@ processes and higher-risk credential/Git/network behavior before their slice run
 Validate on the current supported OpenCode host first; Codex/Claude Code support claims
 require their own exact-version runs, not repository marketing or compatible file paths.
 
-Exit: all nine skills are integrated, directly or as documented adaptations, with exact
+Exit: all eight in-scope skills are integrated, directly or as documented adaptations, with exact
 installed-byte provenance, working discovery/routing and fresh native acceptance evidence.
 User-entry integration requires an actual invocation and lifecycle return, not a static
 handoff document. Missing providers or unresolved authority decisions keep this milestone
@@ -287,12 +287,12 @@ refresh; never delete arbitrary user-global copies.
 
 ## Approval boundary
 
-All-nine scope and justified replacements are requested. Implementation remains staged,
+Eight-skill scope and justified replacements are requested. Implementation remains staged,
 not an unreviewed catalog-wide install. Confirm the first implementation slice and its
 execution/network/Git-write boundaries before running candidates. Provider spending,
 runtime expansion, license-sensitive adaptation and publishing remain separate decisions.
 
-Final acceptance requires a nine-row evidence ledger: skill ID, upstream/adapted revision
+Final acceptance requires an eight-row evidence ledger: skill ID, upstream/adapted revision
 and hash, owner/entry point, complete dependencies, native host/model, positive case,
-non-trigger case, blocked-path case and review/verification return. All nine rows must
+non-trigger case, blocked-path case and review/verification return. All eight rows must
 pass; blocked/deferred rows are unfinished work, not acceptable completion dispositions.

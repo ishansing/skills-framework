@@ -910,3 +910,22 @@ passed. Logs: `/tmp/opencode/sol-loop-validation/commit-tests.log` and
 `commit-contracts.log`. Reviewed guide/pin unchanged; no new reviewer/model dispatch.
 Prior native/install/golden evidence remains retained, not relabeled as rerun. Commit
 excludes push, real PR operations, publication, personal-global refresh and next-slice work.
+
+### Planning scope cleanup — 2026-10-29
+
+User excluded one proposed integration and requested removal of its file/context.
+Removed the untracked proposal and active pointers; the plan now has eight targets,
+six locally verified, with full-stop/full-send remaining. Historical evidence is retained.
+Fresh contract check: 83 passed; absence/registry/pin/pointer and eight-entry table
+assertions passed; `git diff --check` passed. The owned empty proposal branch was removed
+only after confirming its tip matched the existing source branch; no commits discarded.
+Pass for this documentation-only cleanup. Runtime/registry/lock unchanged; application
+tests not rerun. No commit, push, provider dispatch or publication performed.
+
+### Scope cleanup commit gate — 2026-10-29
+
+User authorized committing the cleanup, then continuing with the next proposal.
+Fresh `TMPDIR=/tmp/opencode npm test`: 129 passed, zero failed; contracts: 83 passed;
+`git diff --check`: passed. Logs: `/tmp/opencode/scope-cleanup-commit-tests.log` and
+`scope-cleanup-commit-contracts.log`. Runtime/registry/lock unchanged. No push, publication,
+provider review dispatch or next-slice implementation is included in this commit.
