@@ -929,3 +929,12 @@ Fresh `TMPDIR=/tmp/opencode npm test`: 129 passed, zero failed; contracts: 83 pa
 `git diff --check`: passed. Logs: `/tmp/opencode/scope-cleanup-commit-tests.log` and
 `scope-cleanup-commit-contracts.log`. Runtime/registry/lock unchanged. No push, publication,
 provider review dispatch or next-slice implementation is included in this commit.
+
+### Full-stop proposal commit gate — 2026-10-29
+
+User authorized “commit and continue” after the proposed shared-lifecycle/no-merge design,
+isolated Git/fake-PR action seams and six-reviewer budget. Fresh contracts: 83 passed;
+`git diff --check`: passed. Proposal/plan/index only; no runtime, registry, lock or tests
+changed, so application tests were not rerun for this proposal commit. Implementation
+remains subject to architecture, TDD, required review and fresh verification. No push,
+real PR/setting write, network Git or merge is authorized by this maintenance approval.

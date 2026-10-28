@@ -2,7 +2,8 @@
 
 Status: implementation started, 2026-10-26; scope amended 2026-10-29 to eight skills.
 Latest completed slice: [sol-loop adoption](../../docs/work/ISSUE-sol-loop-adoption.md).
-Next: `full-stop`, then `full-send`; no next-slice implementation has started.
+Active proposal: [full-stop adoption](../../docs/work/ISSUE-full-stop-adoption.md);
+architecture/test seams approved. Full-send follows; no runtime implementation yet.
 The user authorized starting the plan and confirmed isolated installer/native-output
 test boundaries. Real-global installation changes and remote publication are excluded.
 
@@ -15,6 +16,7 @@ process per capability. Adopt capabilities, not tstack's entire host configurati
 On 2026-10-29 the user excluded `council` and requested removal of its proposal/context.
 Its proposal was removed; it has no registry, pin, runtime skill or pending adoption gate.
 Historical research and dated verification records retain their original scope statements.
+Scope cleanup is committed as `5d3faad`; no skipped integration is counted as delivered.
 
 All eight remaining entries are required delivery targets. A blocker changes the adaptation
 or delivery sequence; it does not remove a skill from scope. Do not report this initiative
@@ -81,7 +83,7 @@ No real-global refresh or publication occurred.
 | `file-pr` | Locally verified; merge pending | [Spec](../../docs/work/ISSUE-file-pr-adoption.md), [results/limits](../../tests/skills/results/2026-10-27-file-pr.md), [security review](../../docs/work/file-pr-security.md); committed as `a33fe90`, existing pr formatter retained |
 | `takeover` | Locally verified; merge pending | [Spec](../../docs/work/ISSUE-takeover-adoption.md), [results/limits](../../tests/skills/results/2026-10-28-takeover.md), [security review](../../docs/work/takeover-security.md); committed as `c1da159`, preserved credit and existing-owner handoffs |
 | `sol-loop` | Locally verified; merge pending | [Spec](../../docs/work/ISSUE-sol-loop-adoption.md), [results/limits](../../tests/skills/results/2026-10-28-sol-loop.md), [security review](../../docs/work/sol-loop-security.md); committed as `574b88a`, required review ownership retained |
-| `full-stop` | Pending | Shared lifecycle and no-merge delivery recipe |
+| `full-stop` | Approved proposal; architecture then isolated implementation | [Spec](../../docs/work/ISSUE-full-stop-adoption.md); shared lifecycle constraint, scoped settings/branch writes and independent no-merge readiness |
 | `full-send` | Pending | Shared lifecycle plus explicit live merge gate |
 
 ### Proposed tstack routing matrix — eight in-scope skills
