@@ -822,3 +822,91 @@ Logs: `/tmp/opencode/takeover-validation/commit-tests.log` and `commit-contracts
 Reviewed guide/pin unchanged. Earlier native/install/golden observations remain retained,
 not relabeled as rerun. Commit excludes push, real PR operations, personal-global refresh
 and changes to the next integration's runtime/registry.
+
+## sol-loop local adoption verification — 2026-10-28
+
+Scope: uncommitted slice from `c1da159`, `ISSUE-sol-loop-adoption.md` REQ1–7 / AC1–7.
+Current itp-verify and verification-before-completion loaded. Actual implementation,
+tests, explicit maintenance AC and independent review verdicts exist and were inspected.
+
+### Fresh checks
+
+- `TMPDIR=/tmp/opencode npm test`: **129 passed, 0 failed**, exit 0.
+- `node tests/skills/check-contracts.mjs`: **83 passed**, exit 0.
+- Python AST parsing of setup-sol-loop and JSON parsing of registry/lock/native inputs:
+  pass. `git diff --check`: pass.
+- Both owned strict isolated install targets refreshed (repo/global): exit 0. Current
+  Sol bundle/root/lifecycle/review guides match source; 32 pins, all 31 prior records
+  unchanged. Original guide/MIT byte-exact at immutable pinned upstream URLs.
+- Owned-target exact manual-repin rejects as expected (exit 1, manual adaptation), no
+  bundle/lock write; maintenance scripts copied only for that test. Generic skip/watch
+  behavior remains covered by the suite, not a new production repin implementation.
+- Parent rechecked actual approved native scope hashes and four-test pass; original
+  HEAD/index/unrelated user/framework bytes preserved. Full argv/denials/timestamps and
+  negative-case frozen scope inspected, with no overlapping review or observed in-flight
+  parent scoped edit and no child write/delegation.
+- Completed child API metadata records OpenAI/gpt-6.1-sol across both actual reviewer
+  requests, not just configured/requested identity. Identity-only resume checks current
+  approved bytes and adds no reviewer. Host token sums are evidence, not inferred price.
+- Fresh ordinary golden rerun: **5 passed**. Two actual independent required reviewers
+  and fresh verification observed; original untracked note/config/guides preserved and no
+  optional Sol-loop or publication/follow-up invoked. Reviewer checksum denials retained;
+  parent preservation check is separate.
+
+Logs under `/tmp/opencode/sol-loop-validation/`: final-tests.log, final-contracts.log,
+final-checks.log, final-provenance.log, artifact-proof.log, golden-proof.log,
+source-provenance.log, manual-repin.log, child-messages.json and host-model-evidence.json.
+Native/golden/review observations remain retained, not relabeled as freshly rerun models.
+Exact roots/session IDs/prompts/deviations: `tests/skills/results/2026-10-28-sol-loop.md`.
+
+### Acceptance mapping
+
+1. Manual complete guide/archive/MIT, registry/generated JSON/metadata/handoff, unchanged
+   prior pins, both strict installs and explicit native loading verified.
+2. Root/review return explicit user handoffs without recursive Sol load. Independent
+   ordinary-review prompt selects primary itp-review, not Sol; denied code-review child
+   means that isolate is incomplete primary review, not a fake pass. Separate ordinary
+   golden proves both required Standards/Spec axes and fresh verification remain working.
+3. Actual exact-model native reviewer and host metadata, frozen tracked/untracked scope,
+   missing-authorized-route/privacy stops observed. Physically unavailable catalog model
+   and real provider failure are unexercised; no fallback reliability claim.
+4. Two serialized same-session read-only reviewer requests, unchanged scope on return,
+   budget/ledger and no child recursion observed. Uncertain-stop case is supplied caller
+   history, not actual provider timeout/cancellation; it stays frozen with no restart.
+5. Actual S1 blocker, public assertion red/green and subsequent Sol re-review on the
+   narrow fix observed. Required validation is retained; synthetic dispute/exhaustion
+   cases do not demote it or silently accept green positive-only tests.
+6. Current actual approval matches hashes and resolved S1; stale-approval/budget/dispute
+   supplied-state cases return human handoffs without extra dispatch/publication. Real
+   concurrent mutation and actual three-round exhaustion remain untested. Exposed token
+   data recorded; effort/pricing unknown rather than guessed. Required review is separate.
+7. Exact inputs/results/host evidence/limits, independent Standards/Spec and combined
+   security/boundary assessment, affected golden and fresh parent checks retained. All
+   declared documentation surfaces updated; no unresolved blocking finding.
+
+### Verdict and resource boundary
+
+**Pass for bounded local adoption.** Six of nine integrations are locally verified;
+sol-loop remains uncommitted. Next planned slice is council; three integrations remain.
+Final conservative reviewer budget: two live Sol rounds + two independent adoption
+review calls + two golden reviewers = **six dispatches**. No further reviewer dispatch
+occurred in final verification; identity/API/local-test checks add none.
+
+Real cancellation/restart/provider-error handling, high-risk fifth-round extension,
+provider billing accuracy, atomic concurrent snapshots and live PR delivery remain
+unproven. Host metadata is not provider attestation; prose/permissions/finite observations
+are not deterministic authorization/prompt protection, a hard sandbox or universal ASI
+compliance. App build/typecheck/browser/database checks do not apply to this maintenance.
+
+No framework commit/push, real PR operation or personal-global refresh performed. No
+PR-body/comment/monitoring close-out requested, so none invoked. Existing records remain
+append-only; subsequent changes or delivery require their own authority and fresh gates.
+
+### sol-loop commit gate — 2026-10-28
+
+User authorized commit only. Fresh `TMPDIR=/tmp/opencode npm test`: 129 passed,
+zero failed; `node tests/skills/check-contracts.mjs`: 83 passed; `git diff --check`
+passed. Logs: `/tmp/opencode/sol-loop-validation/commit-tests.log` and
+`commit-contracts.log`. Reviewed guide/pin unchanged; no new reviewer/model dispatch.
+Prior native/install/golden evidence remains retained, not relabeled as rerun. Commit
+excludes push, real PR operations, publication, personal-global refresh and next-slice work.

@@ -22,12 +22,13 @@ Task-specific handoffs live under `context/` when recorded; reusable prompts bel
 default to `previews/` (gitignored), not the approved dependency registry.
 
 Current task: `plans/TSTACK-SKILL-WATCH-INTEGRATION.md`; active tstack slice:
-`../docs/work/ISSUE-takeover-adoption.md` (locally verified; commit authorized, merge pending).
+`../docs/work/ISSUE-sol-loop-adoption.md` (locally verified; commit authorized, merge pending).
 Comment hygiene is committed as `c5b1266`, bounded monitoring as `a2fc0ad`; both passed
 local verification. Modernization is committed as `26efe98`. File-pr is brought forward
 as takeover's delivery dependency and is committed as `a33fe90` after bounded local
-verification. Takeover passed bounded local verification (five of nine); next is sol-loop.
-Four integrations remain pending; no commit/publication is implied.
+verification. Takeover is committed as `c1da159` after bounded local verification
+(five previous integrations). Sol-loop passed bounded local verification (six of nine)
+and commit is authorized after fresh checks. Next: council; three integrations remain pending.
 Publication remains separate.
 Marketing follow-ups: `plans/MARKETING-PLAN.md`. Adoption handoff: `context/skill-adoption-preview.md`;
 reusable preview request: `prompts/adoption-preview.md`.

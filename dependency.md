@@ -31,6 +31,7 @@ upstream skills, their invocation classes, and installation status; adapters and
 | authorized PR-body close-out | `pr` |
 | authorized PR publication (user handoff) | `file-pr` |
 | inherited work continuation (user handoff) | `takeover` |
+| exact-model second opinion (user handoff) | `sol-loop` |
 | authorized PR-comment hygiene | `leaving-pr-comments` |
 | bounded PR observation | `babysit-pr` |
 | stale PR reassessment | `modernize` |
@@ -72,6 +73,7 @@ upstream skills, their invocation classes, and installation status; adapters and
 | modernize | t3dotgg/tstack (pinned local adaptation) | user | vendored-pinned | user handoff only |
 | file-pr | t3dotgg/tstack (pinned local adaptation) | user | vendored-pinned | user handoff only |
 | takeover | t3dotgg/tstack (pinned local adaptation) | user | vendored-pinned | user handoff only |
+| sol-loop | t3dotgg/tstack (pinned local adaptation) | user | vendored-pinned | user handoff only |
 
 Status values: `installed-global` (discovered from a global skill source), `installed-local`
 (installed into the project's own `.agents/skills/`; self-contained, location verified by
@@ -106,7 +108,7 @@ considered-not-triggered.
 
 `grill-with-docs`, `grill-me`, `to-spec`, `to-tickets`, `implement`, `triage`,
 `improve-codebase-architecture`, `setup-matt-pocock-skills`, `ask-matt`, `wayfinder`,
-`handoff`, `teach`, `to-questionnaire`, `wait-what`, `implement-spec`, `retro`, `modernize`, `file-pr`, `takeover`.
+`handoff`, `teach`, `to-questionnaire`, `wait-what`, `implement-spec`, `retro`, `modernize`, `file-pr`, `takeover`, `sol-loop`.
 
 The `implement-spec` workflow is an optional parallel alternative for an approved spec with a ticket
 dependency graph. Return a user handoff, not a child invocation. Its integration branch
@@ -124,6 +126,10 @@ comments/monitoring have separate outcomes. See the lifecycle publication handof
 It reconciles source/current work and credit, then returns to existing implementation/
 review/verification and modernize/file-pr user handoffs. Delivery and bounded observation
 remain separately granted outcomes; an inherited report or PR receipt is not completion.
+`sol-loop` is an explicitly requested exact-model second opinion with bounded resources
+and one live read-only reviewer. Root/review return a user handoff; required code-review
+Standards/Spec axes and fresh verification remain authoritative. Uncertain delegate stop
+state, exhausted budgets or stale approval cannot authorize a new reviewer or delivery.
 
 If a user-entry workflow is preferable, return `needs-human` with
 `recommended_user_skill`, a reason, and `resume_with` (artifact or next step).

@@ -188,6 +188,20 @@ test("takeover is a manual user handoff retaining existing continuation and deli
   assert.match(read(".agents/skills/idea-to-production/references/lifecycle.md"), /recommended_user_skill: takeover/);
 });
 
+test("sol-loop is a manual user second opinion, not the primary review owner", () => {
+  const registry = JSON.parse(read("dependency.json"));
+  assert.deepEqual(registry.capabilities["exact-model second opinion (user handoff)"], ["sol-loop"]);
+  assert.equal(registry.skills["sol-loop"].invocation_class, "user");
+  assert.ok(registry.user_entry.includes("sol-loop"));
+  const pin = JSON.parse(read("skills.lock.json")).skills.find(s => s.id === "sol-loop");
+  assert.equal(pin.updateMode, "manual");
+  assert.equal(pin.invocationClass, "user");
+  const review = read(".agents/skills/itp-review/SKILL.md");
+  assert.match(review, /required_children: \[code-review\]/);
+  assert.doesNotMatch(review, /conditional_children: \[[^\]]*sol-loop/);
+  assert.match(review, /recommended_user_skill: sol-loop/);
+});
+
 test("threat modeling is a conditional architecture specialist with a precise trigger", () => {
   const registry = JSON.parse(read("dependency.json"));
   const lock = JSON.parse(read("skills.lock.json"));

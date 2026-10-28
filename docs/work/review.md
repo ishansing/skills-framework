@@ -497,3 +497,50 @@ case has an identical tree and proves identity movement only. Results:
 **Review verdict: implementation approved; recommended next: fresh itp-verify.**
 Standards: zero hard findings, one resolved evaluation advisory. Spec: one resolved AC2
 gap, zero remaining runtime defects. No completion, live reliability, merge or commit grant.
+
+## sol-loop implementation review — 2026-10-28
+
+Fixed point `c1da159a5f424e45fae4285580e217ee8e6893ad`; working-tree diff plus all
+untracked slice files. Spec: `ISSUE-sol-loop-adoption.md`, REQ1–7 / AC1–7. No branch
+commits or publication authorized. Root/review user handoff, package/registry/manual pin,
+fixtures and declared framework/reference/plan docs inspected.
+
+### Standards
+
+`ses_e7cf89e1effexYYo3S7t0jVrOo`: scoped implementation approved, zero documented
+violations or actionable baseline smells. Existing ownership/packaging/fixture reuse
+patterns retained; no competing required reviewer or new execution service introduced.
+
+### Spec
+
+`ses_e7cf89daaffeDvV1BwUmw7PvN3`: no runtime-spec defect, missing implementation or
+scope creep. Actual native two-round finding/fix/current approval and exact-model host
+evidence inspected. AC7's then-pending golden/final evidence remains a separate gate,
+not an invented pass. Ordinary-review's denied required child is non-trigger evidence,
+not a completed primary review. Synthetic stop states are not real cancellation/error.
+
+### Triggered specialists and evidence
+
+The Standards reviewer separately covered differential/security, agentic-eval and ASI
+boundaries in the same read-only task to respect the six-dispatch budget. Independent
+Spec context stayed separate. This is not four independently isolated specialist reviews.
+No blocker found. Existing required Standards/Spec and fresh verification remain intact;
+rare safety/spec findings cannot be silently downgraded to nits. Host metadata is not
+provider attestation, and model/prose permissions are not deterministic enforcement.
+Full threat assessment, history/caller count and coverage limits: `sol-loop-security.md`.
+
+Native primary/child raw calls, exact actual model metadata, current hashes, actual assertion
+red/green, no overlapping reviewer/observed in-flight scoped edits, original user/index/
+HEAD/framework bytes and negative-case frozen scope were audited. One child compound
+execution command and several optional parent reads/assertions were denied; no claimed
+child test execution or clean denied-command proof. Identity-only resume adds no round.
+
+Affected ordinary golden separately completed actual independent Standards/Spec reviews
+and fresh verification, five tests pass; parent checked user-note bytes/config/guides.
+Budget: two live rounds + these two adoption reviewers + two golden reviewers = six;
+no extra review/recheck dispatch. Results: `tests/skills/results/2026-10-28-sol-loop.md`.
+No UI, database or AI Actions workflow changed, so those specialists do not trigger.
+
+**Review verdict: implementation approved; recommended next: fresh itp-verify.**
+Standards: zero findings. Spec: zero runtime defects; its pending acceptance gate is
+resolved only by final parent verification, not this review. No merge/commit authority.

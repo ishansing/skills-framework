@@ -4,6 +4,16 @@
   "contentHashMethod": "sha256 over sorted (relative path + NUL + file bytes + NUL) for every file in the skill directory",
   "skills": [
     {
+      "id": "sol-loop",
+      "repo": "t3dotgg/tstack",
+      "commit": "7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd",
+      "path": "skills/sol-loop",
+      "contentSha256": "5cb4175dba01ff0cbeec3d0d4ac19aeb447124c01b9e145bf8f1b057c038d66d",
+      "invocationClass": "user",
+      "vendored": true,
+      "updateMode": "manual"
+    },
+    {
       "id": "takeover",
       "repo": "t3dotgg/tstack",
       "commit": "7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd",

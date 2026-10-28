@@ -488,6 +488,7 @@ wayfinder
 modernize
 file-pr
 takeover
+sol-loop
 ```
 
 If one of these is preferable, the framework should tell the human:
@@ -519,6 +520,12 @@ the corrected goal, original series/authors/co-authors and unrelated work; new f
 separate. Its modernize/file-pr dependencies remain explicit user handoffs, while changed
 code returns through existing implementation/review/fresh-verification gates. Source drift,
 missing credit/proof and pending bounded observation cannot become delivery completion.
+
+`sol-loop` is an optional exact-model second opinion, not a replacement review methodology.
+Root/review return its explicit user handoff; changed code still requires both Standards/
+Spec axes, triggered specialists and fresh verification. One live reviewer, finite budget,
+current-diff approval and honest missing-model/uncertain-stop handoffs preserve existing
+ownership. No implicit push, public review blurb, provider disclosure or merge authority.
 
 ### 7.3 Specialist layer
 

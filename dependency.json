@@ -47,6 +47,9 @@
     "domain modeling": [
       "domain-modeling"
     ],
+    "exact-model second opinion (user handoff)": [
+      "sol-loop"
+    ],
     "feasibility experiment": [
       "prototype"
     ],
@@ -280,6 +283,14 @@
         "itp-architecture"
       ]
     },
+    "sol-loop": {
+      "source": "t3dotgg/tstack (pinned local adaptation)",
+      "invocation_class": "user",
+      "status": "vendored-pinned",
+      "used_by": [
+        "user handoff only"
+      ]
+    },
     "takeover": {
       "source": "t3dotgg/tstack (pinned local adaptation)",
       "invocation_class": "user",
@@ -381,6 +392,7 @@
     "retro",
     "modernize",
     "file-pr",
-    "takeover"
+    "takeover",
+    "sol-loop"
   ]
 }

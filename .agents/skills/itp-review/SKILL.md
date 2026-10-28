@@ -80,6 +80,11 @@ the scale to at least `standard` in `.itp/run.md` and record why.
    failed verification stays blocking.
 5. Write `docs/work/review.md` with verdict, spec/acceptance coverage, and findings.
 6. Do not fix findings here; route them to `itp-implement`.
+7. If the user requests a Sol loop, return `needs-human` with
+   `recommended_user_skill: sol-loop`, current diff/base/scope, review artifacts and
+   granted model/data/round budget. Never load it recursively or replace either required
+   Standards/Spec axis. Returned fixes resume implementation, required review and fresh
+   verification; Sol agreement alone does not complete this phase.
 
 ## Output
 

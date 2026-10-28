@@ -2,7 +2,7 @@
 
 Status: implementation started, 2026-10-26. All-nine tstack scope and justified
 replacements remain required. Active slice:
-[takeover adoption](../../docs/work/ISSUE-takeover-adoption.md).
+[sol-loop adoption](../../docs/work/ISSUE-sol-loop-adoption.md).
 The user authorized starting the plan and confirmed isolated installer/native-output
 test boundaries. Real-global installation changes and remote publication are excluded.
 
@@ -63,9 +63,11 @@ committed as `a2fc0ad`. `modernize` is independently reviewed and locally verifi
 strict installs, local Git/native evidence, affected golden and fresh verification;
 committed as `26efe98`. File-pr passed bounded local adoption checks and is committed
 as `a33fe90`; [results](../../tests/skills/results/2026-10-27-file-pr.md). Takeover passed
-bounded local adoption checks; commit authorized after fresh checks;
+bounded local adoption checks and is committed as `c1da159`;
 [results/limits](../../tests/skills/results/2026-10-28-takeover.md). Five of nine entries
-are locally verified, not a completed all-nine initiative. Next: sol-loop.
+are locally verified before this slice. Sol-loop now passed bounded local adoption checks
+and commit is authorized after fresh checks; [results/limits](../../tests/skills/results/2026-10-28-sol-loop.md).
+Six of nine are locally verified, not a completed all-nine initiative. Next: council.
 No real-global refresh or publication occurred.
 
 | tstack entry | Adoption state | Evidence / next gate |
@@ -74,8 +76,8 @@ No real-global refresh or publication occurred.
 | `babysit-pr` | Locally verified; merge pending | [Proposal](../../docs/work/ISSUE-babysit-pr-adoption.md), [security review](../../docs/work/babysit-pr-security.md), [native/CLI/install/golden evidence](../../tests/skills/results/2026-10-27-babysit-pr.md); fresh verification passed |
 | `modernize` | Locally verified; merge pending | [Proposal](../../docs/work/ISSUE-modernize-adoption.md), [security review](../../docs/work/modernize-security.md), [local Git/native/install/golden evidence](../../tests/skills/results/2026-10-27-modernize.md); fresh verification passed |
 | `file-pr` | Locally verified; merge pending | [Spec](../../docs/work/ISSUE-file-pr-adoption.md), [results/limits](../../tests/skills/results/2026-10-27-file-pr.md), [security review](../../docs/work/file-pr-security.md); committed as `a33fe90`, existing pr formatter retained |
-| `takeover` | Locally verified; commit authorized, merge pending | [Spec](../../docs/work/ISSUE-takeover-adoption.md), [results/limits](../../tests/skills/results/2026-10-28-takeover.md), [security review](../../docs/work/takeover-security.md); preserved credit and existing-owner handoffs |
-| `sol-loop` | Pending | Exact-model dispatch and bounded review protocol |
+| `takeover` | Locally verified; merge pending | [Spec](../../docs/work/ISSUE-takeover-adoption.md), [results/limits](../../tests/skills/results/2026-10-28-takeover.md), [security review](../../docs/work/takeover-security.md); committed as `c1da159`, preserved credit and existing-owner handoffs |
+| `sol-loop` | Locally verified; commit authorized, merge pending | [Spec](../../docs/work/ISSUE-sol-loop-adoption.md), [results/limits](../../tests/skills/results/2026-10-28-sol-loop.md), [security review](../../docs/work/sol-loop-security.md); actual two-round exact-model proof, required review ownership retained |
 | `council` | Pending | Provider/round/budget/data-sharing limits |
 | `full-stop` | Pending | Shared lifecycle and no-merge delivery recipe |
 | `full-send` | Pending | Shared lifecycle plus explicit live merge gate |
