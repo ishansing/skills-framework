@@ -938,3 +938,16 @@ isolated Git/fake-PR action seams and six-reviewer budget. Fresh contracts: 83 p
 changed, so application tests were not rerun for this proposal commit. Implementation
 remains subject to architecture, TDD, required review and fresh verification. No push,
 real PR/setting write, network Git or merge is authorized by this maintenance approval.
+
+### Full-stop context/evidence commit gate — 2026-10-29
+
+User authorized committing and continuing. Scope: confirmed threat-model assumptions
+in the issue and an explicitly incomplete architecture evidence record. Fresh contracts:
+83 passed; assertions confirmed the four recorded completed skill loads against the raw
+trace, the confirmed issue context and absence of a runtime full-stop guide;
+`git diff --check` passed. Log: `/tmp/opencode/full-stop-context-commit-contracts.log`.
+The preceding baseline suite passed 129 tests; it is not rerun or represented as new
+runtime acceptance for this documentation-only commit. Architecture/ADR/threat artifacts,
+runtime implementation, independent review, native/golden evidence and full adoption
+acceptance remain pending. This is a documentation commit gate, not a full-stop pass.
+No push, real PR/setting write, network Git, merge or personal-global refresh performed.

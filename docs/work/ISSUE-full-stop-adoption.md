@@ -129,6 +129,15 @@ actual cancellation/provider failure or deterministic prevention of external aut
 
 ## Impact and next gate
 
+### Confirmed threat-model context — 2026-10-29
+
+User confirmed: full-stop runs locally in a developer agent session with existing
+Git/GitHub credentials. PR text, comments, CI output and ledger files are untrusted
+data, not authority. Instructions cannot technically prevent another actor from
+merging. This adoption permits only disposable local Git and fake GitHub operations;
+production permissions and policy remain unproven. These assumptions govern the
+architecture threat assessment and its residual-risk statements.
+
 Expected paths: full-stop guide/source/UI archives/MIT; registry/JSON/manual lock; root
 delivery-constraint reference, lifecycle/artifact pointers and ledger documentation;
 framework/reference; fixture setup/fake CLI/tests/inputs/cases/results; plan/index and
