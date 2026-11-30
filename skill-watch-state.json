@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "scannedAt": "2026-11-29T15:12:38.745Z",
+  "scannedAt": "2026-11-30T18:33:40.299Z",
   "sources": {
     "upstream:mattpocock/skills": {
       "repository": "mattpocock/skills",
@@ -10454,429 +10454,6 @@
   },
   "pending": [
     {
-      "id": "49bdfcd4d027e6bb1620f7a5bdff47c5d36ba7ad3ad4eb51ad22e548fb2e5e08",
-      "kind": "content-changed",
-      "key": "1148788086:skills/in-progress/chief-of-staff/SKILL.md",
-      "priority": "medium",
-      "source": "upstream:mattpocock/skills",
-      "name": "chief-of-staff",
-      "url": "https://github.com/mattpocock/skills/blob/d65391149dbb5fe76478e76fa8d5122b2aa5a70e/skills/in-progress/chief-of-staff/SKILL.md",
-      "observedAt": "2026-11-24T17:04:08.573Z",
-      "detail": "Content changed; semantic significance requires review.",
-      "approved": false,
-      "repo": "mattpocock/skills",
-      "path": "skills/in-progress/chief-of-staff/SKILL.md",
-      "aliases": [
-        "1148788086:skills/in-progress/chief-of-staff/SKILL.md",
-        "mattpocock/skills:skills/in-progress/chief-of-staff/SKILL.md",
-        "lead:mattpocock/skills:chief-of-staff",
-        "lead:mattpocock/skills:skills/in-progress/chief-of-staff/SKILL.md"
-      ]
-    },
-    {
-      "id": "5c4e0aaf9aaa8fbbd86f41960df09460bc5466f9832b415646f611efc31c3652",
-      "kind": "removed",
-      "key": "1000362065:skills/ai-team-orchestration/SKILL.md",
-      "priority": "medium",
-      "source": "upstream:github/awesome-copilot",
-      "name": "skills/ai-team-orchestration/SKILL.md",
-      "url": "https://github.com/github/awesome-copilot/blob/f10fdb8b2660ce85c98f220b2f1ca24653768a5c/skills/ai-team-orchestration/SKILL.md",
-      "observedAt": "2026-11-25T16:53:34.950Z",
-      "detail": "",
-      "approved": false,
-      "repo": "github/awesome-copilot",
-      "path": "skills/ai-team-orchestration/SKILL.md",
-      "aliases": [
-        "1000362065:skills/ai-team-orchestration/SKILL.md",
-        "github/awesome-copilot:skills/ai-team-orchestration/SKILL.md",
-        "lead:github/awesome-copilot:skills/ai-team-orchestration/SKILL.md"
-      ]
-    },
-    {
-      "id": "ca981bb8317da46b06b262931cf028bb4fc7c6fc583b7b707a4d0d30c727fcd2",
-      "kind": "pin-updated",
-      "key": "pin:domain-modeling",
-      "name": "domain-modeling",
-      "priority": "medium",
-      "approved": true,
-      "observedAt": "2026-11-25T16:53:34.950Z",
-      "source": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
-      "detail": "domain-modeling: express term relationships inside definitions"
-    },
-    {
-      "id": "0e254c36fbc17881936e558c7b50c587a43506733b851941a88bb4ce31cee68d",
-      "kind": "content-changed",
-      "key": "1148788086:skills/engineering/to-tickets/SKILL.md",
-      "priority": "medium",
-      "source": "upstream:mattpocock/skills",
-      "name": "to-tickets",
-      "url": "https://github.com/mattpocock/skills/blob/bbadaa631c37af594e5a05c9cefacd9956136b18/skills/engineering/to-tickets/SKILL.md",
-      "observedAt": "2026-11-28T15:09:42.742Z",
-      "detail": "Content changed; semantic significance requires review.",
-      "approved": false,
-      "repo": "mattpocock/skills",
-      "path": "skills/engineering/to-tickets/SKILL.md",
-      "aliases": [
-        "1148788086:skills/engineering/to-tickets/SKILL.md",
-        "mattpocock/skills:skills/engineering/to-tickets/SKILL.md",
-        "lead:mattpocock/skills:to-tickets",
-        "lead:mattpocock/skills:skills/engineering/to-tickets/SKILL.md"
-      ]
-    },
-    {
-      "id": "0386ab252f73616885895c48023de91a05b6ac55942c91fa88c9686c2d213be8",
-      "kind": "content-changed",
-      "key": "1148788086:skills/engineering/to-tickets/SKILL.md",
-      "priority": "medium",
-      "source": "upstream:mattpocock/skills",
-      "name": "to-tickets",
-      "url": "https://github.com/mattpocock/skills/blob/255351f0a1d3a3a1b6fcf87200c1110f5e8c5777/skills/engineering/to-tickets/SKILL.md",
-      "observedAt": "2026-11-29T15:12:38.745Z",
-      "detail": "Content changed; semantic significance requires review.",
-      "approved": false,
-      "repo": "mattpocock/skills",
-      "path": "skills/engineering/to-tickets/SKILL.md",
-      "aliases": [
-        "1148788086:skills/engineering/to-tickets/SKILL.md",
-        "mattpocock/skills:skills/engineering/to-tickets/SKILL.md",
-        "lead:mattpocock/skills:to-tickets",
-        "lead:mattpocock/skills:skills/engineering/to-tickets/SKILL.md"
-      ]
-    },
-    {
-      "id": "5e09764a955937cb47974619cbc1857c7f38f5307c921cd202ec73901b0b224a",
-      "kind": "new",
-      "key": "lead:da587a09f4a75e4033ba442741d8fa6db82ec904048a4dbff0d34ad9647ff37c",
-      "priority": "low",
-      "source": "discovery:awesomeskill",
-      "name": "gepetto",
-      "url": null,
-      "observedAt": "2026-10-14T11:20:54.886Z",
-      "detail": "ambiguous skill path; exact resolution required",
-      "approved": false,
-      "repo": "softaworks/agent-toolkit",
-      "path": null,
-      "aliases": [
-        "lead:da587a09f4a75e4033ba442741d8fa6db82ec904048a4dbff0d34ad9647ff37c",
-        "softaworks/agent-toolkit:gepetto",
-        "lead:softaworks/agent-toolkit:gepetto"
-      ]
-    },
-    {
-      "id": "ea22d442bfdc04cad98aa1aed27fe04cc4f6bbb43cf2c360e51a0326ae0de935",
-      "kind": "new",
-      "key": "1079456184:skills/literature-review/SKILL.md",
-      "priority": "low",
-      "source": "discovery:awesomeskill",
-      "name": "literature-review",
-      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/a1043ef544e3a100c28e70a736b6cf32554d0677/skills/literature-review/SKILL.md",
-      "observedAt": "2026-10-14T11:20:54.886Z",
-      "detail": "",
-      "approved": false,
-      "repo": "K-Dense-AI/scientific-agent-skills",
-      "path": "skills/literature-review/SKILL.md",
-      "aliases": [
-        "1079456184:skills/literature-review/SKILL.md",
-        "k-dense-ai/scientific-agent-skills:skills/literature-review/SKILL.md",
-        "lead:k-dense-ai/scientific-agent-skills:literature-review",
-        "lead:k-dense-ai/scientific-agent-skills:skills/literature-review/SKILL.md"
-      ]
-    },
-    {
-      "id": "b78bd0d521bc400bb61340127f890ca6d0812339ad6c453d3e3fc33eba21eeb1",
-      "kind": "new",
-      "key": "1080070047:skills/architecture-designer/SKILL.md",
-      "priority": "low",
-      "source": "discovery:awesomeskill",
-      "name": "architecture-designer",
-      "url": "https://github.com/Jeffallan/claude-skills/blob/1be15d8064f88fc25216442406d40add8fd23b53/skills/architecture-designer/SKILL.md",
-      "observedAt": "2026-10-14T11:20:54.886Z",
-      "detail": "",
-      "approved": false,
-      "repo": "Jeffallan/claude-skills",
-      "path": "skills/architecture-designer/SKILL.md",
-      "aliases": [
-        "1080070047:skills/architecture-designer/SKILL.md",
-        "jeffallan/claude-skills:skills/architecture-designer/SKILL.md",
-        "lead:jeffallan/claude-skills:architecture-designer",
-        "lead:jeffallan/claude-skills:skills/architecture-designer/SKILL.md"
-      ]
-    },
-    {
-      "id": "ab956de9dcc1354c18b767c2f77330cb63b455f4662373b22af0bdad406a454b",
-      "kind": "new",
-      "key": "lead:90be805d11f44ef168200b9bd085d8321912dc79ab0e4147d3f8071e3c893dfb",
-      "priority": "low",
-      "source": "discovery:awesomeskill",
-      "name": "adk-deployment-specialist",
-      "url": null,
-      "observedAt": "2026-10-14T11:20:54.886Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": null,
-      "aliases": [
-        "lead:90be805d11f44ef168200b9bd085d8321912dc79ab0e4147d3f8071e3c893dfb",
-        "jeremylongshore/claude-code-plugins-plus-skills:adk-deployment-specialist",
-        "lead:jeremylongshore/claude-code-plugins-plus-skills:adk-deployment-specialist"
-      ]
-    },
-    {
-      "id": "4db1d954371ab3abc8334c7dbc43fbd17f470858547a2c0655585f4db3e86cc8",
-      "kind": "new",
-      "key": "lead:302a06cb660c68a12ef8e1245158d272dbd6f190399d1324877e89bc115e46cf",
-      "priority": "low",
-      "source": "discovery:awesomeskill",
-      "name": "adk-engineer",
-      "url": null,
-      "observedAt": "2026-10-14T11:20:54.886Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-      "path": null,
-      "aliases": [
-        "lead:302a06cb660c68a12ef8e1245158d272dbd6f190399d1324877e89bc115e46cf",
-        "jeremylongshore/claude-code-plugins-plus-skills:adk-engineer",
-        "lead:jeremylongshore/claude-code-plugins-plus-skills:adk-engineer"
-      ]
-    },
-    {
-      "id": "3fe27fc4cf6121104785ed0f220f815258c8899b1d75ca5e36bba5ce22611958",
-      "kind": "new",
-      "key": "lead:37f9cf69627e8c4775cac7288755cd1dfc704fbeef4440ed9d8725ab061c62a7",
-      "priority": "low",
-      "source": "discovery:awesomeskill",
-      "name": "ReasoningBank with AgentDB",
-      "url": null,
-      "observedAt": "2026-10-14T11:20:54.886Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "ruvnet/claude-flow",
-      "path": null,
-      "aliases": [
-        "lead:37f9cf69627e8c4775cac7288755cd1dfc704fbeef4440ed9d8725ab061c62a7",
-        "ruvnet/claude-flow:ReasoningBank with AgentDB",
-        "lead:ruvnet/claude-flow:ReasoningBank with AgentDB"
-      ]
-    },
-    {
-      "id": "c96b2a4dbe7514b203ef23b7dcb7013d62a2641e86358d3ac173686d3514af7d",
-      "kind": "new",
-      "key": "1188584852:skills/code/go-testing/SKILL.md",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "go-testing",
-      "url": "https://github.com/O-Marsters-1997/my-claude-code/blob/b64ff0ecf02c312e2b5ad933573e38006e22391d/skills/code/go-testing/SKILL.md",
-      "observedAt": "2026-10-14T11:20:54.886Z",
-      "detail": "",
-      "approved": false,
-      "repo": "O-Marsters-1997/my-claude-code",
-      "path": "skills/code/go-testing/SKILL.md",
-      "aliases": [
-        "1188584852:skills/code/go-testing/SKILL.md",
-        "o-marsters-1997/my-claude-code:skills/code/go-testing/SKILL.md",
-        "lead:o-marsters-1997/my-claude-code:go-testing",
-        "lead:o-marsters-1997/my-claude-code:skills/code/go-testing/SKILL.md"
-      ]
-    },
-    {
-      "id": "3a5823af54b0134514ffa18ab36eedca1121660b34d756c689d027f25595e31e",
-      "kind": "rising",
-      "key": "1188584852:skills/code/go-testing/SKILL.md",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "go-testing",
-      "url": "https://github.com/O-Marsters-1997/my-claude-code/blob/b64ff0ecf02c312e2b5ad933573e38006e22391d/skills/code/go-testing/SKILL.md",
-      "observedAt": "2026-10-14T11:20:54.886Z",
-      "detail": "",
-      "approved": false,
-      "repo": "O-Marsters-1997/my-claude-code",
-      "path": "skills/code/go-testing/SKILL.md",
-      "aliases": [
-        "1188584852:skills/code/go-testing/SKILL.md",
-        "o-marsters-1997/my-claude-code:skills/code/go-testing/SKILL.md",
-        "lead:o-marsters-1997/my-claude-code:go-testing",
-        "lead:o-marsters-1997/my-claude-code:skills/code/go-testing/SKILL.md"
-      ]
-    },
-    {
-      "id": "a35301def59af7501c2f5c29e5b50e74f9e29f03efd5e29874928968254faac9",
-      "kind": "new",
-      "key": "1188584852:skills/code/frontend-best-practices/SKILL.md",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "frontend-best-practices",
-      "url": "https://github.com/O-Marsters-1997/my-claude-code/blob/b64ff0ecf02c312e2b5ad933573e38006e22391d/skills/code/frontend-best-practices/SKILL.md",
-      "observedAt": "2026-10-14T11:20:54.886Z",
-      "detail": "",
-      "approved": false,
-      "repo": "O-Marsters-1997/my-claude-code",
-      "path": "skills/code/frontend-best-practices/SKILL.md",
-      "aliases": [
-        "1188584852:skills/code/frontend-best-practices/SKILL.md",
-        "o-marsters-1997/my-claude-code:skills/code/frontend-best-practices/SKILL.md",
-        "lead:o-marsters-1997/my-claude-code:frontend-best-practices",
-        "lead:o-marsters-1997/my-claude-code:skills/code/frontend-best-practices/SKILL.md"
-      ]
-    },
-    {
-      "id": "4f7ebe4f94519b6b030a23edceabccc93f73e7900de542df4f4bff773cbee90e",
-      "kind": "new",
-      "key": "lead:bf2799b2e00be60642eb89177d22e4b7b0454aa39d7e3f860f3b748217abc1dd",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "springboot-security",
-      "url": "https://skills.sh/affaan-m/ecc/springboot-security",
-      "observedAt": "2026-10-14T11:20:54.886Z",
-      "detail": "ambiguous skill path; exact resolution required",
-      "approved": false,
-      "repo": "affaan-m/ecc",
-      "path": null,
-      "aliases": [
-        "lead:bf2799b2e00be60642eb89177d22e4b7b0454aa39d7e3f860f3b748217abc1dd",
-        "affaan-m/ecc:springboot-security",
-        "lead:affaan-m/ecc:springboot-security"
-      ]
-    },
-    {
-      "id": "1e03ed2a123b7420a16723854106230799b907f6572476d80422f3cde8844da2",
-      "kind": "new",
-      "key": "1389941703:skills/review-pr/SKILL.md",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "review-pr",
-      "url": "https://github.com/dbpolito/skills/blob/33967ec9906a0483938fedd62f1ff75a5b7ecdb4/skills/review-pr/SKILL.md",
-      "observedAt": "2026-10-14T11:20:54.886Z",
-      "detail": "",
-      "approved": false,
-      "repo": "dbpolito/skills",
-      "path": "skills/review-pr/SKILL.md",
-      "aliases": [
-        "1389941703:skills/review-pr/SKILL.md",
-        "dbpolito/skills:skills/review-pr/SKILL.md",
-        "lead:dbpolito/skills:review-pr",
-        "lead:dbpolito/skills:skills/review-pr/SKILL.md"
-      ]
-    },
-    {
-      "id": "ce3fc1992acb78dd1cae66a48a32ac3b252d797126b9d3f74417a6031caa7e79",
-      "kind": "new",
-      "key": "1100776768:plugins/claude-security/skills/claude-security/SKILL.md",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "claude-security",
-      "url": "https://github.com/anthropics/claude-plugins-official/blob/8bd00f08f0b04705e610cf132fbe2cf5ec44cfe3/plugins/claude-security/skills/claude-security/SKILL.md",
-      "observedAt": "2026-10-14T11:20:54.886Z",
-      "detail": "",
-      "approved": false,
-      "repo": "anthropics/claude-plugins-official",
-      "path": "plugins/claude-security/skills/claude-security/SKILL.md",
-      "aliases": [
-        "1100776768:plugins/claude-security/skills/claude-security/SKILL.md",
-        "anthropics/claude-plugins-official:plugins/claude-security/skills/claude-security/SKILL.md",
-        "lead:anthropics/claude-plugins-official:claude-security",
-        "lead:anthropics/claude-plugins-official:plugins/claude-security/skills/claude-security/SKILL.md"
-      ]
-    },
-    {
-      "id": "19bd5c0d813311b6c091641659a2801c9238198cf506debc290aeacd98d49bd3",
-      "kind": "new",
-      "key": "lead:f0f384b0d6d721f44cce361004b3cc9fe55881ff56179bf006f259275aeb11bf",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "aws-database",
-      "url": "https://skills.sh/aws/agent-toolkit-for-aws/aws-database",
-      "observedAt": "2026-10-14T11:20:54.886Z",
-      "detail": "ambiguous skill path; exact resolution required",
-      "approved": false,
-      "repo": "aws/agent-toolkit-for-aws",
-      "path": null,
-      "aliases": [
-        "lead:f0f384b0d6d721f44cce361004b3cc9fe55881ff56179bf006f259275aeb11bf",
-        "aws/agent-toolkit-for-aws:aws-database",
-        "lead:aws/agent-toolkit-for-aws:aws-database"
-      ]
-    },
-    {
-      "id": "2b5bc88597518c48123dd0bddc7e1c08f90b703f0f217c0197316337b1a6bad4",
-      "kind": "new",
-      "key": "1194491470:information-architecture/SKILL.md",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "information-architecture",
-      "url": "https://github.com/julianoczkowski/designer-skills/blob/c259656c76d9758d7ead46b0d2f125cbe84f8665/information-architecture/SKILL.md",
-      "observedAt": "2026-10-14T11:20:54.886Z",
-      "detail": "",
-      "approved": false,
-      "repo": "julianoczkowski/designer-skills",
-      "path": "information-architecture/SKILL.md",
-      "aliases": [
-        "1194491470:information-architecture/SKILL.md",
-        "julianoczkowski/designer-skills:information-architecture/SKILL.md",
-        "lead:julianoczkowski/designer-skills:information-architecture",
-        "lead:julianoczkowski/designer-skills:information-architecture/SKILL.md"
-      ]
-    },
-    {
-      "id": "23ca4d35d1b6d2cf177f163451d162d5d5d45f007beb463c4dfa808fbc5aad22",
-      "kind": "new",
-      "key": "lead:c4d336ecc93a052ad33cb0d79950c71ba920c7161d8e34c0cab8bcd799126d17",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "design-taste-frontend-v2-experimental",
-      "url": "https://skills.sh/leonxlnx/taste-skill/design-taste-frontend-v2-experimental",
-      "observedAt": "2026-10-14T11:20:54.886Z",
-      "detail": "matching primary path not found",
-      "approved": false,
-      "repo": "leonxlnx/taste-skill",
-      "path": null,
-      "aliases": [
-        "lead:c4d336ecc93a052ad33cb0d79950c71ba920c7161d8e34c0cab8bcd799126d17",
-        "leonxlnx/taste-skill:design-taste-frontend-v2-experimental",
-        "lead:leonxlnx/taste-skill:design-taste-frontend-v2-experimental"
-      ]
-    },
-    {
-      "id": "ae3016d459d83ad52d39388f7627fdd818ca87318fab3654bf102551dcf07f22",
-      "kind": "rising",
-      "key": "lead:c4d336ecc93a052ad33cb0d79950c71ba920c7161d8e34c0cab8bcd799126d17",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "design-taste-frontend-v2-experimental",
-      "url": "https://skills.sh/leonxlnx/taste-skill/design-taste-frontend-v2-experimental",
-      "observedAt": "2026-10-14T11:20:54.886Z",
-      "detail": "matching primary path not found",
-      "approved": false,
-      "repo": "leonxlnx/taste-skill",
-      "path": null,
-      "aliases": [
-        "lead:c4d336ecc93a052ad33cb0d79950c71ba920c7161d8e34c0cab8bcd799126d17",
-        "leonxlnx/taste-skill:design-taste-frontend-v2-experimental",
-        "lead:leonxlnx/taste-skill:design-taste-frontend-v2-experimental"
-      ]
-    },
-    {
-      "id": "76c9946f3a35d443542f292e22c7298aa87b523d442dc8fe205c4f0f9b8f817d",
-      "kind": "new",
-      "key": "1171184177:skills/swift-testing/SKILL.md",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "swift-testing",
-      "url": "https://github.com/dpearson2699/swift-ios-skills/blob/8d90fd121a263355a4fb44fd082af1416a5c1c2a/skills/swift-testing/SKILL.md",
-      "observedAt": "2026-10-14T11:20:54.886Z",
-      "detail": "",
-      "approved": false,
-      "repo": "dpearson2699/swift-ios-skills",
-      "path": "skills/swift-testing/SKILL.md",
-      "aliases": [
-        "1171184177:skills/swift-testing/SKILL.md",
-        "dpearson2699/swift-ios-skills:skills/swift-testing/SKILL.md",
-        "lead:dpearson2699/swift-ios-skills:swift-testing",
-        "lead:dpearson2699/swift-ios-skills:skills/swift-testing/SKILL.md"
-      ]
-    },
-    {
       "id": "78f379e16d0d8336f4c81919a6d682da94ec8d1c5419e216c315f71145e37927",
       "kind": "new",
       "key": "lead:5d280e336002f9a292f9f9fb6e2e233f7b9859a93b9fd52d622bc4cf46bdad72",
@@ -19716,348 +19293,6 @@
         "remotion-dev/skills:remotion-captions",
         "lead:remotion-dev/skills:remotion-captions"
       ]
-    },
-    {
-      "id": "54803aeb455c4705a35fc6ab1e367ec64e4eeaf6c424597d908b52d03a984675",
-      "kind": "rising",
-      "key": "lead:516ea11e7e6df054c5d2a2bf9724a33fb67edc2e03a50d958dd104c9d5adc28a",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "website-builder",
-      "url": "https://skills.sh/flowkit-labs/skills/website-builder",
-      "observedAt": "2026-11-24T17:04:08.573Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "flowkit-labs/skills",
-      "path": null,
-      "aliases": [
-        "lead:516ea11e7e6df054c5d2a2bf9724a33fb67edc2e03a50d958dd104c9d5adc28a",
-        "flowkit-labs/skills:website-builder",
-        "lead:flowkit-labs/skills:website-builder"
-      ]
-    },
-    {
-      "id": "b0c630d25dd8f72102f9172210c13662eaa267dbd600e6a2f4a140658c66a762",
-      "kind": "rising",
-      "key": "lead:510b45adbd4eee0e8fe41343b018190fecc97da454820ea84115a23c49fb5eff",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "reverse-any-video",
-      "url": "https://skills.sh/heygen-com/hyperframes/reverse-any-video",
-      "observedAt": "2026-11-24T17:04:08.573Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "heygen-com/hyperframes",
-      "path": null,
-      "aliases": [
-        "lead:510b45adbd4eee0e8fe41343b018190fecc97da454820ea84115a23c49fb5eff",
-        "heygen-com/hyperframes:reverse-any-video",
-        "lead:heygen-com/hyperframes:reverse-any-video"
-      ]
-    },
-    {
-      "id": "e1c2390e36984dea8b2a958b9a30dfb1ed7f39c95257c7632cda3551f841ac7f",
-      "kind": "new",
-      "key": "lead:0e9a4ac7f05f41569d5c5030d1c2495d9f26f8d4fa7c00d0bbbef728f47d4c10",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "remotion-best-practices",
-      "url": "https://skills.sh/remotion-dev/skills/remotion-best-practices",
-      "observedAt": "2026-11-24T17:04:08.573Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "remotion-dev/skills",
-      "path": null,
-      "aliases": [
-        "lead:0e9a4ac7f05f41569d5c5030d1c2495d9f26f8d4fa7c00d0bbbef728f47d4c10",
-        "remotion-dev/skills:remotion-best-practices",
-        "lead:remotion-dev/skills:remotion-best-practices"
-      ]
-    },
-    {
-      "id": "075496d939166e342d30d345f6cec0f56f1557291708f68a8f4ee43fad8d77c9",
-      "kind": "new",
-      "key": "lead:b7346f74d9685856aebf419355312fbc1982a330e7903bffb9dad69edebb703b",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "pptx-nova",
-      "url": "https://skills.sh/hustcer/pptx-nova/pptx-nova",
-      "observedAt": "2026-11-24T17:04:08.573Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "hustcer/pptx-nova",
-      "path": null,
-      "aliases": [
-        "lead:b7346f74d9685856aebf419355312fbc1982a330e7903bffb9dad69edebb703b",
-        "hustcer/pptx-nova:pptx-nova",
-        "lead:hustcer/pptx-nova:pptx-nova"
-      ]
-    },
-    {
-      "id": "b48e72f4db85803f40b88f51af68abf7834ac3a9a317d9cd1ed39711eb6e532e",
-      "kind": "new",
-      "key": "lead:c530e90bfa532f5565f6428353a8085b620fff8bf8c65a361313e8249d4f883b",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "remotion-to-hyperframes",
-      "url": "https://skills.sh/heygen-com/hyperframes/remotion-to-hyperframes",
-      "observedAt": "2026-11-24T17:04:08.573Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "heygen-com/hyperframes",
-      "path": null,
-      "aliases": [
-        "lead:c530e90bfa532f5565f6428353a8085b620fff8bf8c65a361313e8249d4f883b",
-        "heygen-com/hyperframes:remotion-to-hyperframes",
-        "lead:heygen-com/hyperframes:remotion-to-hyperframes"
-      ]
-    },
-    {
-      "id": "5e3bf9fa1a7070667083dffa52ee0bfde4d05f820afbdf938a947d52605ae260",
-      "kind": "new",
-      "key": "lead:1aabd0f9f1f0b2b2e38cb24fe38ee52779ea5aab68f9d7fc7833c8c8035bdfbb",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "slideshow",
-      "url": "https://skills.sh/heygen-com/hyperframes/slideshow",
-      "observedAt": "2026-11-24T17:04:08.573Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "heygen-com/hyperframes",
-      "path": null,
-      "aliases": [
-        "lead:1aabd0f9f1f0b2b2e38cb24fe38ee52779ea5aab68f9d7fc7833c8c8035bdfbb",
-        "heygen-com/hyperframes:slideshow",
-        "lead:heygen-com/hyperframes:slideshow"
-      ]
-    },
-    {
-      "id": "95d3ac6654bdf07c11079bcb3399660cad07c891fce8b2078791551c0bf1d9ef",
-      "kind": "new",
-      "key": "lead:8eb4bc01be20958fd78130cfe773dc5192d1d8bc4ac3b30939c5694f9aeea4dc",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "figma",
-      "url": "https://skills.sh/heygen-com/hyperframes/figma",
-      "observedAt": "2026-11-24T17:04:08.573Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "heygen-com/hyperframes",
-      "path": null,
-      "aliases": [
-        "lead:8eb4bc01be20958fd78130cfe773dc5192d1d8bc4ac3b30939c5694f9aeea4dc",
-        "heygen-com/hyperframes:figma",
-        "lead:heygen-com/hyperframes:figma"
-      ]
-    },
-    {
-      "id": "9b73a731fd118785e0fc5b570ec9e5197f8fcfcb06262f15000dab019fa1603c",
-      "kind": "new",
-      "key": "lead:a7cd72846ac00eaf0906856b8185c6ca671fc38d5de4950bec2d53550f1df5da",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "agent-browser",
-      "url": "https://skills.sh/beltsh/superpowers/agent-browser",
-      "observedAt": "2026-11-24T17:04:08.573Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "beltsh/superpowers",
-      "path": null,
-      "aliases": [
-        "lead:a7cd72846ac00eaf0906856b8185c6ca671fc38d5de4950bec2d53550f1df5da",
-        "beltsh/superpowers:agent-browser",
-        "lead:beltsh/superpowers:agent-browser"
-      ]
-    },
-    {
-      "id": "5d84b817065d996fb12564bd257f66619c95c0d7d93859280bca8a5da13a1c8a",
-      "kind": "new",
-      "key": "lead:dfb4bfdf425dd88f6cb096691c6472a92d13c4364ccabce315d8728f6b6287af",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "azure-ai",
-      "url": "https://skills.sh/microsoft/azure-skills/azure-ai",
-      "observedAt": "2026-11-24T17:04:08.573Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "microsoft/azure-skills",
-      "path": null,
-      "aliases": [
-        "lead:dfb4bfdf425dd88f6cb096691c6472a92d13c4364ccabce315d8728f6b6287af",
-        "microsoft/azure-skills:azure-ai",
-        "lead:microsoft/azure-skills:azure-ai"
-      ]
-    },
-    {
-      "id": "4006f58a7a8188179c0464f0d8b671317c0fdaac60e407706b49a3f63af40edd",
-      "kind": "new",
-      "key": "lead:668a10ca3913d1d303b82f7dc8b603a89215e2faeead41f7f37a041431004239",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "writing-shape",
-      "url": "https://skills.sh/mattpocock/skills/writing-shape",
-      "observedAt": "2026-11-24T17:04:08.573Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "mattpocock/skills",
-      "path": null,
-      "aliases": [
-        "lead:668a10ca3913d1d303b82f7dc8b603a89215e2faeead41f7f37a041431004239",
-        "mattpocock/skills:writing-shape",
-        "lead:mattpocock/skills:writing-shape"
-      ]
-    },
-    {
-      "id": "3af020b19b9c5198b4641af1619d5860b4c68cb52b7055908477ffd06009bd92",
-      "kind": "new",
-      "key": "lead:e10aaf2dab5b5b2fc92917768e269b0a104c3e942ae9704956cb13c7cc833767",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "setup-ts-deep-modules",
-      "url": "https://skills.sh/mattpocock/skills/setup-ts-deep-modules",
-      "observedAt": "2026-11-24T17:04:08.573Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "mattpocock/skills",
-      "path": null,
-      "aliases": [
-        "lead:e10aaf2dab5b5b2fc92917768e269b0a104c3e942ae9704956cb13c7cc833767",
-        "mattpocock/skills:setup-ts-deep-modules",
-        "lead:mattpocock/skills:setup-ts-deep-modules"
-      ]
-    },
-    {
-      "id": "6bae279e138ff790be77392e9d829fe83467d143b580a0db0801ad93a46bd06b",
-      "kind": "new",
-      "key": "lead:d3b58835d002a1cb5d0d4e82b77229289490299937815ea2fafc9c5c1c9f1e15",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "pick-ui-library",
-      "url": "https://skills.sh/emilkowalski/skills/pick-ui-library",
-      "observedAt": "2026-11-24T17:04:08.573Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "emilkowalski/skills",
-      "path": null,
-      "aliases": [
-        "lead:d3b58835d002a1cb5d0d4e82b77229289490299937815ea2fafc9c5c1c9f1e15",
-        "emilkowalski/skills:pick-ui-library",
-        "lead:emilkowalski/skills:pick-ui-library"
-      ]
-    },
-    {
-      "id": "5fbf8a9613b92eb45f9d2f419f72ae97b22cac0a6b7a5e3f4e95d1284da13908",
-      "kind": "new",
-      "key": "lead:0fe8854ccd5d97ff2ede95d91f9c454e8f741eda549635b1208cff5f73d1455e",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "writing-beats",
-      "url": "https://skills.sh/mattpocock/skills/writing-beats",
-      "observedAt": "2026-11-24T17:04:08.573Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "mattpocock/skills",
-      "path": null,
-      "aliases": [
-        "lead:0fe8854ccd5d97ff2ede95d91f9c454e8f741eda549635b1208cff5f73d1455e",
-        "mattpocock/skills:writing-beats",
-        "lead:mattpocock/skills:writing-beats"
-      ]
-    },
-    {
-      "id": "d8193641b6c1b3728564add5c2a56ae627c885814875d895ea8ed43b5f3a6a16",
-      "kind": "new",
-      "key": "lead:caea6f341d73875e9062b386094f18f39e52680e4342ece8590ada7cb1b61414",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "choreograph",
-      "url": "https://skills.sh/emilkowalski/skills/choreograph",
-      "observedAt": "2026-11-24T17:04:08.573Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "emilkowalski/skills",
-      "path": null,
-      "aliases": [
-        "lead:caea6f341d73875e9062b386094f18f39e52680e4342ece8590ada7cb1b61414",
-        "emilkowalski/skills:choreograph",
-        "lead:emilkowalski/skills:choreograph"
-      ]
-    },
-    {
-      "id": "db528c3cf0c10b2e8330eb8698b738a46ee336d46c7191baa75ee79d5a27183b",
-      "kind": "new",
-      "key": "lead:4e9ef009be09095eb940e3d44901e6c75fce297fce6fb23ce135e88312fcd3b9",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "chief-of-staff",
-      "url": "https://skills.sh/mattpocock/skills/chief-of-staff",
-      "observedAt": "2026-11-24T17:04:08.573Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "mattpocock/skills",
-      "path": null,
-      "aliases": [
-        "lead:4e9ef009be09095eb940e3d44901e6c75fce297fce6fb23ce135e88312fcd3b9",
-        "mattpocock/skills:chief-of-staff",
-        "lead:mattpocock/skills:chief-of-staff"
-      ]
-    },
-    {
-      "id": "3599c5e7b7ad192f7fd5d958adb73530cfa992ed0186bf2c9b1f2304c8a9d038",
-      "kind": "new",
-      "key": "lead:b5212de12d9900aad196877353a7f9d37cdb694a7885962b71d8e5c1c16773f0",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "codebase-design",
-      "url": "https://skills.sh/mattpocock/skills/codebase-design",
-      "observedAt": "2026-11-24T17:04:08.573Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "mattpocock/skills",
-      "path": null,
-      "aliases": [
-        "lead:b5212de12d9900aad196877353a7f9d37cdb694a7885962b71d8e5c1c16773f0",
-        "mattpocock/skills:codebase-design",
-        "lead:mattpocock/skills:codebase-design"
-      ]
-    },
-    {
-      "id": "e612c72f65230bb4da0eb0d15f460d957d35866a6797ea52cd990b082ff9e9eb",
-      "kind": "new",
-      "key": "lead:1012f210f136e51c5033901ecb004841294d3eccadbf8933153deba51edb63cd",
-      "priority": "low",
-      "source": "discovery:voltagent",
-      "name": "firecrawl/cli",
-      "url": "https://github.com/firecrawl/cli/tree/main/skills/firecrawl-alexandria",
-      "observedAt": "2026-11-24T17:04:08.573Z",
-      "detail": "ambiguous skill path; exact resolution required",
-      "approved": false,
-      "repo": "firecrawl/cli",
-      "path": null,
-      "aliases": [
-        "lead:1012f210f136e51c5033901ecb004841294d3eccadbf8933153deba51edb63cd",
-        "firecrawl/cli:firecrawl/cli",
-        "lead:firecrawl/cli:firecrawl/cli"
-      ]
-    },
-    {
-      "id": "7bfd91fc4e18e114a934d348cd47b88a81ff85ea71ce018bcadfd10a4e61226a",
-      "kind": "new",
-      "key": "lead:cb70fddbb2fcd6313a384a1f00f08063f2256b841172e998852a288855bce0b2",
-      "priority": "low",
-      "source": "discovery:voltagent",
-      "name": "vercel-labs/agent-skills",
-      "url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/composition-patterns",
-      "observedAt": "2026-11-24T17:04:08.573Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "vercel-labs/agent-skills",
-      "path": null,
-      "aliases": [
-        "lead:cb70fddbb2fcd6313a384a1f00f08063f2256b841172e998852a288855bce0b2",
-        "vercel-labs/agent-skills:vercel-labs/agent-skills",
-        "lead:vercel-labs/agent-skills:vercel-labs/agent-skills"
-      ]
     }
   ],
   "notified": [
@@ -20348,7 +19583,47 @@
     "0b29cc5bfb2267ebfe926610a620d6c0d87abb1d05a90626d0d12c597600e325",
     "f17237cb32dc510e1b346f4e3f352535a8ea2978660fcbd803cd1d00ec659700",
     "666a7d196eb2c39fbd275cc2d1fde99690d2324192d60635232ad3bdf1880aac",
-    "95cb254a0db6f964a0c75b11953d29c7e3296fcf1cfd6370b6d3917f655dea80"
+    "95cb254a0db6f964a0c75b11953d29c7e3296fcf1cfd6370b6d3917f655dea80",
+    "49bdfcd4d027e6bb1620f7a5bdff47c5d36ba7ad3ad4eb51ad22e548fb2e5e08",
+    "5c4e0aaf9aaa8fbbd86f41960df09460bc5466f9832b415646f611efc31c3652",
+    "ca981bb8317da46b06b262931cf028bb4fc7c6fc583b7b707a4d0d30c727fcd2",
+    "0e254c36fbc17881936e558c7b50c587a43506733b851941a88bb4ce31cee68d",
+    "0386ab252f73616885895c48023de91a05b6ac55942c91fa88c9686c2d213be8",
+    "8e1e727436271fccfe45a3b51c3417bf32264029239504bb7df6f4f3c439a389",
+    "bdb95e0ce4c019db01c2f55c0da0ff1d4753a02bf4fccc51111cb23284055032",
+    "4b28d4f4218a55f43faf608e52f57da0befae3f8061719fbdc0b18c8c28b4d34",
+    "d847418956b9de11a09dd116f7e4fde8eac038dcd2f2cdd76721b3a712edcc0c",
+    "034164b0323dfe04c819236acd95c9f1985a7d3dc6f4d145ab7edd1e0f09c5f6",
+    "543a8133a902c8bb2f86d9f183bb4d94fdd4d87ef7b8fe53726accf0d902c40c",
+    "2e641903dc2f07eed297504c72f2c6725ef9e6854f2ce220ef4b856e23099bf8",
+    "6088df519b80ba9cf8aece24ac36bf97975366589d705f6733ca8665c4a3854c",
+    "e2ce7688bbcbcbc9a1a23d0eb9ab248b4d2c580939a3512f82f7844f22ae1cdb",
+    "10bbbcdaf32661b60dcf7d86106b2e865ed2c0462369c9c6179b2240825682b1",
+    "0c0d7d860aa78712dfd8b1a4a43bd907811457a8198c0248a45db371a5fb6509",
+    "46085a7d8d588096cb057ca7b3b4fc322d6af078d15ded04742e46cb4214c81e",
+    "3ab011858e262468d9c665051182a52600a614cbcb186e253296ea9b8b663dfc",
+    "9c68bdd8bbd49016cdfed11eecd080613c8e3cd86b1717c8c4317574e70079cd",
+    "aabefc36cbd9746c64d4651cebc092237878d9554ff5a700704a7cef07553797",
+    "246207fbf30bac8e74ebc9d8f372f01fac7b78347d2b1b7852d4f04356a44977",
+    "b5790a8e90d1a87c2c96f837afad0c94fa7a801868f44ed5a995cefd06e9eda9",
+    "e42c84b036287e8fe5882c19a325b2995b56a3f280fe30e90daaa773c069f732",
+    "5e09764a955937cb47974619cbc1857c7f38f5307c921cd202ec73901b0b224a",
+    "ea22d442bfdc04cad98aa1aed27fe04cc4f6bbb43cf2c360e51a0326ae0de935",
+    "b78bd0d521bc400bb61340127f890ca6d0812339ad6c453d3e3fc33eba21eeb1",
+    "ab956de9dcc1354c18b767c2f77330cb63b455f4662373b22af0bdad406a454b",
+    "4db1d954371ab3abc8334c7dbc43fbd17f470858547a2c0655585f4db3e86cc8",
+    "3fe27fc4cf6121104785ed0f220f815258c8899b1d75ca5e36bba5ce22611958",
+    "c96b2a4dbe7514b203ef23b7dcb7013d62a2641e86358d3ac173686d3514af7d",
+    "3a5823af54b0134514ffa18ab36eedca1121660b34d756c689d027f25595e31e",
+    "a35301def59af7501c2f5c29e5b50e74f9e29f03efd5e29874928968254faac9",
+    "4f7ebe4f94519b6b030a23edceabccc93f73e7900de542df4f4bff773cbee90e",
+    "1e03ed2a123b7420a16723854106230799b907f6572476d80422f3cde8844da2",
+    "ce3fc1992acb78dd1cae66a48a32ac3b252d797126b9d3f74417a6031caa7e79",
+    "19bd5c0d813311b6c091641659a2801c9238198cf506debc290aeacd98d49bd3",
+    "2b5bc88597518c48123dd0bddc7e1c08f90b703f0f217c0197316337b1a6bad4",
+    "23ca4d35d1b6d2cf177f163451d162d5d5d45f007beb463c4dfa808fbc5aad22",
+    "ae3016d459d83ad52d39388f7627fdd818ca87318fab3654bf102551dcf07f22",
+    "76c9946f3a35d443542f292e22c7298aa87b523d442dc8fe205c4f0f9b8f817d"
   ],
   "seen": {
     "b3b1504ab212b98e3d7ddf39d12ffa026a7af8db4e4a08059a377c0bde10d2ca": "2026-11-24T17:04:08.573Z",
@@ -21842,11 +21117,11 @@
       "id": "domain-modeling",
       "repo": "mattpocock/skills",
       "pinned": "984a2c023c9fb42bb6ea40c70a652284a109dc05",
-      "latest": "2b7ab8c9471fad3fca0a9c0c9e1f52153408172b",
+      "latest": "8755a4c96542ff9da36645553da16948ca9f77f1",
       "status": "updated",
-      "aheadBy": 71,
-      "changedFiles": 90,
-      "note": "domain-modeling: express term relationships inside definitions"
+      "aheadBy": 77,
+      "changedFiles": 94,
+      "note": "domain-modeling: say what happens to an ADR when the code moves on (#1507)"
     },
     {
       "id": "codebase-design",
@@ -22051,6 +21326,11 @@
       "note": "pin already contains the latest path change"
     }
   ],
-  "httpCache": {},
+  "httpCache": {
+    "https://skillsmp.com/robots.txt": {
+      "etag": "W/\"bf00714b2dcf67aae4c5fe49334b178b\"",
+      "body": "# SkillsMP - AI Agent Friendly Robots.txt\n\n# Advertising crawlers - full access\nUser-Agent: Mediapartners-Google\nUser-Agent: AdsBot-Google\nUser-Agent: GoogleAdSenseInfeed\nUser-Agent: Google-Display-Ads-Bot\nAllow: /\n\n# Slow ClaudeBot training crawls while preserving access to public pages.\nUser-Agent: ClaudeBot\nAllow: /\nAllow: /api/llms.txt\nDisallow: /api/github-contents\nDisallow: /api/\nDisallow: /auth/\nCrawl-delay: 5\n\n# AI and answer-engine crawlers - allowed for public pages and blocked from API endpoints\nUser-Agent: GPTBot\nUser-Agent: ChatGPT-User\nUser-Agent: Claude-User\nUser-Agent: Claude-SearchBot\nUser-Agent: Google-Extended\nUser-Agent: PerplexityBot\nUser-Agent: Perplexity-User\nUser-Agent: DeepSeekBot\nUser-Agent: Applebot-Extended\nUser-Agent: OAI-SearchBot\nUser-Agent: cohere-ai\nUser-Agent: CCBot\nUser-Agent: ByteSpider\nUser-Agent: Bytespider\nUser-Agent: anthropic-ai\nUser-Agent: Diffbot\nUser-Agent: Meta-ExternalAgent\nUser-Agent: Meta-ExternalFetcher\nAllow: /\nAllow: /api/llms.txt\nDisallow: /api/github-contents\nDisallow: /api/\nDisallow: /auth/\n\n# General crawlers\nUser-Agent: *\nAllow: /\nAllow: /api/llms.txt\nDisallow: /api/github-contents\nDisallow: /api/\nDisallow: /auth/\nCrawl-delay: 1\n\nContent-Signal: ai-train=yes, search=yes, ai-input=yes\n\nAgentmap: https://skillsmp.com/.well-known/ai-catalog.json\nSchemamap: https://skillsmp.com/schemamap.xml\nSitemap: https://skillsmp.com/sitemap.xml\n"
+    }
+  },
   "issueNumber": 9
 }
