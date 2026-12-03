@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "scannedAt": "2026-12-02T01:26:21.630Z",
+  "scannedAt": "2026-12-03T06:25:48.755Z",
   "sources": {
     "upstream:mattpocock/skills": {
       "repository": "mattpocock/skills",
@@ -22095,6 +22095,11 @@
       "note": "pin already contains the latest path change"
     }
   ],
-  "httpCache": {},
+  "httpCache": {
+    "https://skillsmp.com/robots.txt": {
+      "etag": "W/\"8c73f415167be0670d55a77249655bb2\"",
+      "body": "# SkillsMP - Search Friendly, Strict AI Training Protection\n\n# Advertising crawlers - full access\nUser-Agent: Mediapartners-Google\nUser-Agent: AdsBot-Google\nUser-Agent: GoogleAdSenseInfeed\nUser-Agent: Google-Display-Ads-Bot\nAllow: /\n\n# User-triggered AI assistants - allow on-demand public fetches, block private APIs\nUser-Agent: ChatGPT-User\nUser-Agent: Claude-User\nUser-Agent: Perplexity-User\nUser-Agent: ExaUser\nAllow: /\nAllow: /api/llms.txt\nDisallow: /api/github-contents\nDisallow: /api/\nDisallow: /auth/\nDisallow: /download/\nDisallow: /ar/download/\nDisallow: /de/download/\nDisallow: /en/download/\nDisallow: /es/download/\nDisallow: /fr/download/\nDisallow: /ja/download/\nDisallow: /ko/download/\nDisallow: /pt/download/\nDisallow: /zh/download/\n\n# AI search indexers - unprefixed pages and published Chinese community content\nUser-Agent: OAI-SearchBot\nUser-Agent: PerplexityBot\nUser-Agent: Claude-SearchBot\nUser-Agent: LinkupBot\nUser-Agent: KeenableBot\nAllow: /\nAllow: /api/llms.txt\nDisallow: /ar$\nDisallow: /ar?\nDisallow: /ar/\nDisallow: /de$\nDisallow: /de?\nDisallow: /de/\nDisallow: /en$\nDisallow: /en?\nDisallow: /en/\nDisallow: /es$\nDisallow: /es?\nDisallow: /es/\nDisallow: /fr$\nDisallow: /fr?\nDisallow: /fr/\nDisallow: /ja$\nDisallow: /ja?\nDisallow: /ja/\nDisallow: /ko$\nDisallow: /ko?\nDisallow: /ko/\nDisallow: /pt$\nDisallow: /pt?\nDisallow: /pt/\nDisallow: /zh$\nDisallow: /zh?\nDisallow: /zh/\n# The Chinese hub and Skill detail pages can have published Chinese editorials.\n# Skill metadata selects the canonical locale by publication for each detail.\nAllow: /zh/community$\nAllow: /zh/creators/*/*/\nDisallow: /zh/creators/*/*/*/\nDisallow: /zh/creators/*/*/*?\nDisallow: /community?\nDisallow: /api/github-contents\nDisallow: /api/\nDisallow: /auth/\nDisallow: /download/\nCrawl-delay: 5\n\n# AI training and bulk-harvesting crawlers - strictly disallowed\nUser-Agent: GPTBot\nUser-Agent: Reflectionbot\nUser-Agent: ClaudeBot\nUser-Agent: ExaSearchBot\nUser-Agent: anthropic-ai\nUser-Agent: Google-Extended\nUser-Agent: Applebot-Extended\nUser-Agent: Meta-ExternalAgent\nUser-Agent: Meta-ExternalFetcher\nUser-Agent: meta-webindexer\nUser-Agent: Amazonbot\nUser-Agent: Bytespider\nUser-Agent: ByteSpider\nUser-Agent: CCBot\nUser-Agent: cohere-ai\nUser-Agent: Diffbot\nUser-Agent: DeepSeekBot\nUser-Agent: PetalBot\nUser-Agent: Sogou web spider\nDisallow: /\n\n# General search engine crawlers\nUser-Agent: *\nAllow: /\nAllow: /api/llms.txt\nDisallow: /api/github-contents\nDisallow: /api/\nDisallow: /auth/\nDisallow: /download/\nDisallow: /ar/download/\nDisallow: /de/download/\nDisallow: /en/download/\nDisallow: /es/download/\nDisallow: /fr/download/\nDisallow: /ja/download/\nDisallow: /ko/download/\nDisallow: /pt/download/\nDisallow: /zh/download/\nCrawl-delay: 1\n\nContent-Signal: ai-train=no, search=yes, ai-input=no\n\nAgentmap: https://skillsmp.com/.well-known/ai-catalog.json\nSchemamap: https://skillsmp.com/schemamap.xml\nSitemap: https://skillsmp.com/sitemap.xml\n"
+    }
+  },
   "issueNumber": 9
 }
