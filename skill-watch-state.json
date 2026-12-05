@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "scannedAt": "2026-12-04T14:25:40.397Z",
+  "scannedAt": "2026-12-05T15:18:04.287Z",
   "sources": {
     "upstream:mattpocock/skills": {
       "repository": "mattpocock/skills",
@@ -10702,6 +10702,286 @@
       "detail": "implement-spec: comment the review reports on the PR (#1537)"
     },
     {
+      "id": "462cb80b92724ff35395cc94cd92fb8b17b59701973f69cdc8075d68a5486bd9",
+      "kind": "content-changed",
+      "key": "1148788086:skills/engineering/domain-modeling/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:mattpocock/skills",
+      "name": "domain-modeling",
+      "url": "https://github.com/mattpocock/skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/skills/engineering/domain-modeling/SKILL.md",
+      "observedAt": "2026-12-05T15:18:04.287Z",
+      "detail": "Content changed; semantic significance requires review.",
+      "approved": true,
+      "repo": "mattpocock/skills",
+      "path": "skills/engineering/domain-modeling/SKILL.md",
+      "aliases": [
+        "1148788086:skills/engineering/domain-modeling/SKILL.md",
+        "mattpocock/skills:skills/engineering/domain-modeling/SKILL.md",
+        "lead:mattpocock/skills:domain-modeling",
+        "lead:mattpocock/skills:skills/engineering/domain-modeling/SKILL.md"
+      ]
+    },
+    {
+      "id": "365de1015e398148fa85c91e4f7ba9f365b8b5949b6a6657160ad6fe2e13fe7e",
+      "kind": "content-changed",
+      "key": "1148788086:skills/engineering/implement-spec/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:mattpocock/skills",
+      "name": "implement-spec",
+      "url": "https://github.com/mattpocock/skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/skills/engineering/implement-spec/SKILL.md",
+      "observedAt": "2026-12-05T15:18:04.287Z",
+      "detail": "Content changed; semantic significance requires review.",
+      "approved": true,
+      "repo": "mattpocock/skills",
+      "path": "skills/engineering/implement-spec/SKILL.md",
+      "aliases": [
+        "1148788086:skills/engineering/implement-spec/SKILL.md",
+        "mattpocock/skills:skills/engineering/implement-spec/SKILL.md",
+        "lead:mattpocock/skills:implement-spec",
+        "lead:mattpocock/skills:skills/engineering/implement-spec/SKILL.md"
+      ]
+    },
+    {
+      "id": "a88c59ac636d9a745110df39dd48b533964200e5f68fa801f2a98802ba5a3c44",
+      "kind": "content-changed",
+      "key": "1148788086:skills/engineering/prototype/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:mattpocock/skills",
+      "name": "prototype",
+      "url": "https://github.com/mattpocock/skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/skills/engineering/prototype/SKILL.md",
+      "observedAt": "2026-12-05T15:18:04.287Z",
+      "detail": "Content changed; semantic significance requires review.",
+      "approved": true,
+      "repo": "mattpocock/skills",
+      "path": "skills/engineering/prototype/SKILL.md",
+      "aliases": [
+        "1148788086:skills/engineering/prototype/SKILL.md",
+        "mattpocock/skills:skills/engineering/prototype/SKILL.md",
+        "lead:mattpocock/skills:prototype",
+        "lead:mattpocock/skills:skills/engineering/prototype/SKILL.md"
+      ]
+    },
+    {
+      "id": "acf857cb7311aa548194af4ce745384f90d0c9eab6f1755e471bc7b0a9741eef",
+      "kind": "content-changed",
+      "key": "1148788086:skills/engineering/retro/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:mattpocock/skills",
+      "name": "retro",
+      "url": "https://github.com/mattpocock/skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/skills/engineering/retro/SKILL.md",
+      "observedAt": "2026-12-05T15:18:04.287Z",
+      "detail": "Content changed; semantic significance requires review.",
+      "approved": true,
+      "repo": "mattpocock/skills",
+      "path": "skills/engineering/retro/SKILL.md",
+      "aliases": [
+        "1148788086:skills/engineering/retro/SKILL.md",
+        "mattpocock/skills:skills/engineering/retro/SKILL.md",
+        "lead:mattpocock/skills:retro",
+        "lead:mattpocock/skills:skills/engineering/retro/SKILL.md"
+      ]
+    },
+    {
+      "id": "ac99fa3a39b14d48db6d8dade5a4dd55a34acc23734ba2da8d8618f15fc95135",
+      "kind": "content-changed",
+      "key": "1148788086:skills/productivity/grilling/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:mattpocock/skills",
+      "name": "grilling",
+      "url": "https://github.com/mattpocock/skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/skills/productivity/grilling/SKILL.md",
+      "observedAt": "2026-12-05T15:18:04.287Z",
+      "detail": "Content changed; semantic significance requires review.",
+      "approved": true,
+      "repo": "mattpocock/skills",
+      "path": "skills/productivity/grilling/SKILL.md",
+      "aliases": [
+        "1148788086:skills/productivity/grilling/SKILL.md",
+        "mattpocock/skills:skills/productivity/grilling/SKILL.md",
+        "lead:mattpocock/skills:grilling",
+        "lead:mattpocock/skills:skills/productivity/grilling/SKILL.md"
+      ]
+    },
+    {
+      "id": "eaa6b0df68da072e01f6480c8055643a0806d880dfabfb61051c43db20b111d0",
+      "kind": "content-changed",
+      "key": "1148788086:skills/engineering/ask-matt/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:mattpocock/skills",
+      "name": "ask-matt",
+      "url": "https://github.com/mattpocock/skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/skills/engineering/ask-matt/SKILL.md",
+      "observedAt": "2026-12-05T15:18:04.287Z",
+      "detail": "Content changed; semantic significance requires review.",
+      "approved": false,
+      "repo": "mattpocock/skills",
+      "path": "skills/engineering/ask-matt/SKILL.md",
+      "aliases": [
+        "1148788086:skills/engineering/ask-matt/SKILL.md",
+        "mattpocock/skills:skills/engineering/ask-matt/SKILL.md",
+        "lead:mattpocock/skills:ask-matt",
+        "lead:mattpocock/skills:skills/engineering/ask-matt/SKILL.md"
+      ]
+    },
+    {
+      "id": "b8be51232584c21bfaabd6a551740c005c676e277f539391b6f8c65c4fc45b18",
+      "kind": "content-changed",
+      "key": "1148788086:skills/engineering/implement/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:mattpocock/skills",
+      "name": "implement",
+      "url": "https://github.com/mattpocock/skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/skills/engineering/implement/SKILL.md",
+      "observedAt": "2026-12-05T15:18:04.287Z",
+      "detail": "Content changed; semantic significance requires review.",
+      "approved": false,
+      "repo": "mattpocock/skills",
+      "path": "skills/engineering/implement/SKILL.md",
+      "aliases": [
+        "1148788086:skills/engineering/implement/SKILL.md",
+        "mattpocock/skills:skills/engineering/implement/SKILL.md",
+        "lead:mattpocock/skills:implement",
+        "lead:mattpocock/skills:skills/engineering/implement/SKILL.md"
+      ]
+    },
+    {
+      "id": "8bd976f80756469feabc815a870a206e7e07f360b9e0bf274275d117558063da",
+      "kind": "content-changed",
+      "key": "1148788086:skills/engineering/setup-matt-pocock-skills/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:mattpocock/skills",
+      "name": "setup-matt-pocock-skills",
+      "url": "https://github.com/mattpocock/skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/skills/engineering/setup-matt-pocock-skills/SKILL.md",
+      "observedAt": "2026-12-05T15:18:04.287Z",
+      "detail": "Content changed; semantic significance requires review.",
+      "approved": false,
+      "repo": "mattpocock/skills",
+      "path": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
+      "aliases": [
+        "1148788086:skills/engineering/setup-matt-pocock-skills/SKILL.md",
+        "mattpocock/skills:skills/engineering/setup-matt-pocock-skills/SKILL.md",
+        "lead:mattpocock/skills:setup-matt-pocock-skills",
+        "lead:mattpocock/skills:skills/engineering/setup-matt-pocock-skills/SKILL.md"
+      ]
+    },
+    {
+      "id": "342c8366b70fe4ca4e022307bc198cf8bea747123a713c88fd4b7d068bc75757",
+      "kind": "content-changed",
+      "key": "1148788086:skills/engineering/wayfinder/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:mattpocock/skills",
+      "name": "wayfinder",
+      "url": "https://github.com/mattpocock/skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/skills/engineering/wayfinder/SKILL.md",
+      "observedAt": "2026-12-05T15:18:04.287Z",
+      "detail": "Content changed; semantic significance requires review.",
+      "approved": false,
+      "repo": "mattpocock/skills",
+      "path": "skills/engineering/wayfinder/SKILL.md",
+      "aliases": [
+        "1148788086:skills/engineering/wayfinder/SKILL.md",
+        "mattpocock/skills:skills/engineering/wayfinder/SKILL.md",
+        "lead:mattpocock/skills:wayfinder",
+        "lead:mattpocock/skills:skills/engineering/wayfinder/SKILL.md"
+      ]
+    },
+    {
+      "id": "ea6ebfdef9342f3b77959193476ecba7f71bf83539d8a01a8b47b96742e9bcae",
+      "kind": "content-changed",
+      "key": "1148788086:skills/productivity/handoff/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:mattpocock/skills",
+      "name": "handoff",
+      "url": "https://github.com/mattpocock/skills/blob/f72828b1963140a33111a18bb3c4c64ebac305bc/skills/productivity/handoff/SKILL.md",
+      "observedAt": "2026-12-05T15:18:04.287Z",
+      "detail": "Content changed; semantic significance requires review.",
+      "approved": false,
+      "repo": "mattpocock/skills",
+      "path": "skills/productivity/handoff/SKILL.md",
+      "aliases": [
+        "1148788086:skills/productivity/handoff/SKILL.md",
+        "mattpocock/skills:skills/productivity/handoff/SKILL.md",
+        "lead:mattpocock/skills:handoff",
+        "lead:mattpocock/skills:skills/productivity/handoff/SKILL.md"
+      ]
+    },
+    {
+      "id": "baec8b32acd122a08f8f31a294af3f580bce402385fd5b15a3ab0af13898d378",
+      "kind": "content-changed",
+      "key": "1061953414:skills/claude-api/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:anthropics/skills",
+      "name": "claude-api",
+      "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/claude-api/SKILL.md",
+      "observedAt": "2026-12-05T15:18:04.287Z",
+      "detail": "Content changed; semantic significance requires review.",
+      "approved": false,
+      "repo": "anthropics/skills",
+      "path": "skills/claude-api/SKILL.md",
+      "aliases": [
+        "1061953414:skills/claude-api/SKILL.md",
+        "anthropics/skills:skills/claude-api/SKILL.md",
+        "lead:anthropics/skills:claude-api",
+        "lead:anthropics/skills:skills/claude-api/SKILL.md"
+      ]
+    },
+    {
+      "id": "d1a08fedb09881ab46568ed558c0b0916be202016cc7cf5742531b9e0e4ac90b",
+      "kind": "pin-updated",
+      "key": "pin:grilling",
+      "name": "grilling",
+      "priority": "medium",
+      "approved": true,
+      "observedAt": "2026-12-05T15:18:04.287Z",
+      "source": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "detail": "grilling: stop asking questions while sub-agents explore (#1553)"
+    },
+    {
+      "id": "edee505cbf7a247deb146559346bd2b3a50e1226caf1d6b670ae2b2611289b0c",
+      "kind": "pin-updated",
+      "key": "pin:domain-modeling",
+      "name": "domain-modeling",
+      "priority": "medium",
+      "approved": true,
+      "observedAt": "2026-12-05T15:18:04.287Z",
+      "source": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "detail": "domain-modeling, setup: link to Fowler's bounded context page (#1551)"
+    },
+    {
+      "id": "c35006f7abdc5f61d547dbce91ce4b45c631e69d4af9d55def2991168d6d21c8",
+      "kind": "pin-updated",
+      "key": "pin:prototype",
+      "name": "prototype",
+      "priority": "medium",
+      "approved": true,
+      "observedAt": "2026-12-05T15:18:04.287Z",
+      "source": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "detail": "prototype: cut the branch summaries so the agent reads the branch file (#1545)"
+    },
+    {
+      "id": "7a846c666dc8403f1d85f2fca6552cb1ba6122e4d1b3f0f6e22da78c57b984cb",
+      "kind": "pin-updated",
+      "key": "pin:implement-spec",
+      "name": "implement-spec",
+      "priority": "medium",
+      "approved": true,
+      "observedAt": "2026-12-05T15:18:04.287Z",
+      "source": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "detail": "implement-spec: delegate all hands-on work, including debugging (#1556)"
+    },
+    {
+      "id": "0ecee3bf08e58cca5e48ee7db4edfdc0c5433122a05b5cd5cccf23c52c792ce5",
+      "kind": "pin-updated",
+      "key": "pin:retro",
+      "name": "retro",
+      "priority": "medium",
+      "approved": true,
+      "observedAt": "2026-12-05T15:18:04.287Z",
+      "source": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "detail": "retro: scope the style guide to steering files (#1547)"
+    },
+    {
       "id": "78f379e16d0d8336f4c81919a6d682da94ec8d1c5419e216c315f71145e37927",
       "kind": "new",
       "key": "lead:5d280e336002f9a292f9f9fb6e2e233f7b9859a93b9fd52d622bc4cf46bdad72",
@@ -19740,311 +20020,6 @@
         "lead:chromedevtools/chrome-devtools-mcp:memory-leak-debugging",
         "lead:chromedevtools/chrome-devtools-mcp:skills/memory-leak-debugging/SKILL.md"
       ]
-    },
-    {
-      "id": "ed3704be05abfd8314c6fd8e64b43c2ca9328d10a49d9312bbbe3f10cc13cc78",
-      "kind": "new",
-      "key": "1145744625:skills/coderabbit-review/SKILL.md",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "coderabbit-review",
-      "url": "https://github.com/coderabbitai/skills/blob/52ba2a6c12d765d2c9caecb468b53f7eac5c477a/skills/coderabbit-review/SKILL.md",
-      "observedAt": "2026-12-02T01:26:21.630Z",
-      "detail": "",
-      "approved": false,
-      "repo": "coderabbitai/skills",
-      "path": "skills/coderabbit-review/SKILL.md",
-      "aliases": [
-        "1145744625:skills/coderabbit-review/SKILL.md",
-        "coderabbitai/skills:skills/coderabbit-review/SKILL.md",
-        "lead:coderabbitai/skills:coderabbit-review",
-        "lead:coderabbitai/skills:skills/coderabbit-review/SKILL.md"
-      ]
-    },
-    {
-      "id": "d6c7f542fadc4673f244fae7e6d8c7aa788bfa04780f910e2f143aedd6268dcf",
-      "kind": "new",
-      "key": "lead:2eac219a8906a9fe1e93d9d1b2d7e1aec38ccdddac78107fb6208cf34e64ff50",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "pair-review",
-      "url": "https://skills.sh/hexsis-llc/skills/pair-review",
-      "observedAt": "2026-12-02T01:26:21.630Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "hexsis-llc/skills",
-      "path": null,
-      "aliases": [
-        "lead:2eac219a8906a9fe1e93d9d1b2d7e1aec38ccdddac78107fb6208cf34e64ff50",
-        "hexsis-llc/skills:pair-review",
-        "lead:hexsis-llc/skills:pair-review"
-      ]
-    },
-    {
-      "id": "74e3e440cae7c32d7a85b568fca123ed8f9f6698be8a2391e683a706b9a30868",
-      "kind": "new",
-      "key": "lead:cdffda170656b2d66a6bc5d57901d7d56a08ca236bbe3ef7cdcedb4f842ab902",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "code-testing-agent",
-      "url": "https://skills.sh/dotnet/skills/code-testing-agent",
-      "observedAt": "2026-12-02T01:26:21.630Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "dotnet/skills",
-      "path": null,
-      "aliases": [
-        "lead:cdffda170656b2d66a6bc5d57901d7d56a08ca236bbe3ef7cdcedb4f842ab902",
-        "dotnet/skills:code-testing-agent",
-        "lead:dotnet/skills:code-testing-agent"
-      ]
-    },
-    {
-      "id": "783233889cca8388f1ebd45215f370fc71f55b2fa14694ad0c21f18e6cf854a0",
-      "kind": "new",
-      "key": "lead:a71f25f970bd75ad4aa95bdb43f54c6a1eaa119b125bf2719c86e2082311d550",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "bmad-review",
-      "url": "https://skills.sh/bmad-code-org/bmad-method/bmad-review",
-      "observedAt": "2026-12-02T01:26:21.630Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "bmad-code-org/bmad-method",
-      "path": null,
-      "aliases": [
-        "lead:a71f25f970bd75ad4aa95bdb43f54c6a1eaa119b125bf2719c86e2082311d550",
-        "bmad-code-org/bmad-method:bmad-review",
-        "lead:bmad-code-org/bmad-method:bmad-review"
-      ]
-    },
-    {
-      "id": "3c8ec09279fb2e81c48b01b40ce565f15052b4ef222cc9dc874ce31192c2d79c",
-      "kind": "new",
-      "key": "lead:b9c7d5ec09469cffcdc19edf9375e4e5b1bda498a7458ba9296a3e3502b4696c",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "ui-design",
-      "url": "https://skills.sh/uxpilot-ai/frontend-design-skill/ui-design",
-      "observedAt": "2026-12-02T01:26:21.630Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "uxpilot-ai/frontend-design-skill",
-      "path": null,
-      "aliases": [
-        "lead:b9c7d5ec09469cffcdc19edf9375e4e5b1bda498a7458ba9296a3e3502b4696c",
-        "uxpilot-ai/frontend-design-skill:ui-design",
-        "lead:uxpilot-ai/frontend-design-skill:ui-design"
-      ]
-    },
-    {
-      "id": "31560a609122456809bf53a8319ec7a46fef84ee1436dbe2830f804c587201e5",
-      "kind": "rising",
-      "key": "lead:b9c7d5ec09469cffcdc19edf9375e4e5b1bda498a7458ba9296a3e3502b4696c",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "ui-design",
-      "url": "https://skills.sh/uxpilot-ai/frontend-design-skill/ui-design",
-      "observedAt": "2026-12-02T01:26:21.630Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "uxpilot-ai/frontend-design-skill",
-      "path": null,
-      "aliases": [
-        "lead:b9c7d5ec09469cffcdc19edf9375e4e5b1bda498a7458ba9296a3e3502b4696c",
-        "uxpilot-ai/frontend-design-skill:ui-design",
-        "lead:uxpilot-ai/frontend-design-skill:ui-design"
-      ]
-    },
-    {
-      "id": "ce7e69004c6fa4a254fe235dff991a1e1f3c0c6a79d8699afc9238036cfe766b",
-      "kind": "new",
-      "key": "lead:9150f120847ed387c5fa087b588d987c8bd82a04d70c3101dbfda5cbad639026",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "no-mistakes",
-      "url": "https://skills.sh/kunchenguid/no-mistakes/no-mistakes",
-      "observedAt": "2026-12-02T01:26:21.630Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "kunchenguid/no-mistakes",
-      "path": null,
-      "aliases": [
-        "lead:9150f120847ed387c5fa087b588d987c8bd82a04d70c3101dbfda5cbad639026",
-        "kunchenguid/no-mistakes:no-mistakes",
-        "lead:kunchenguid/no-mistakes:no-mistakes"
-      ]
-    },
-    {
-      "id": "fe9b926a7501c19a49354adbc7b1911eb95515625f71ddbb334d2651c6e4c62b",
-      "kind": "rising",
-      "key": "lead:9150f120847ed387c5fa087b588d987c8bd82a04d70c3101dbfda5cbad639026",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "no-mistakes",
-      "url": "https://skills.sh/kunchenguid/no-mistakes/no-mistakes",
-      "observedAt": "2026-12-02T01:26:21.630Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "kunchenguid/no-mistakes",
-      "path": null,
-      "aliases": [
-        "lead:9150f120847ed387c5fa087b588d987c8bd82a04d70c3101dbfda5cbad639026",
-        "kunchenguid/no-mistakes:no-mistakes",
-        "lead:kunchenguid/no-mistakes:no-mistakes"
-      ]
-    },
-    {
-      "id": "cb452c74bdcec4ba62135656d963ea14ee4b722467c4c389dc5a4f712eb33e11",
-      "kind": "new",
-      "key": "lead:292e5e10d02c948f0df4ea6a214f9bcfa047ff23f6f2ec18c72c86161b488608",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "gh-axi",
-      "url": "https://skills.sh/kunchenguid/gh-axi/gh-axi",
-      "observedAt": "2026-12-02T01:26:21.630Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "kunchenguid/gh-axi",
-      "path": null,
-      "aliases": [
-        "lead:292e5e10d02c948f0df4ea6a214f9bcfa047ff23f6f2ec18c72c86161b488608",
-        "kunchenguid/gh-axi:gh-axi",
-        "lead:kunchenguid/gh-axi:gh-axi"
-      ]
-    },
-    {
-      "id": "3846ce53745b87f59a12ac35a4349d4ab3131b408e1e3c7ff13433a8a7eb496e",
-      "kind": "rising",
-      "key": "lead:292e5e10d02c948f0df4ea6a214f9bcfa047ff23f6f2ec18c72c86161b488608",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "gh-axi",
-      "url": "https://skills.sh/kunchenguid/gh-axi/gh-axi",
-      "observedAt": "2026-12-02T01:26:21.630Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "kunchenguid/gh-axi",
-      "path": null,
-      "aliases": [
-        "lead:292e5e10d02c948f0df4ea6a214f9bcfa047ff23f6f2ec18c72c86161b488608",
-        "kunchenguid/gh-axi:gh-axi",
-        "lead:kunchenguid/gh-axi:gh-axi"
-      ]
-    },
-    {
-      "id": "89a5e0a275559f2fd69fd1122bcc243afb74be687e9a381da0865478fe56ad30",
-      "kind": "new",
-      "key": "lead:d9ef6746d8b1fc82eae10022403fbd432196922f40f1edb3433c8b814316a1f8",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "chrome-devtools-axi",
-      "url": "https://skills.sh/kunchenguid/chrome-devtools-axi/chrome-devtools-axi",
-      "observedAt": "2026-12-02T01:26:21.630Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "kunchenguid/chrome-devtools-axi",
-      "path": null,
-      "aliases": [
-        "lead:d9ef6746d8b1fc82eae10022403fbd432196922f40f1edb3433c8b814316a1f8",
-        "kunchenguid/chrome-devtools-axi:chrome-devtools-axi",
-        "lead:kunchenguid/chrome-devtools-axi:chrome-devtools-axi"
-      ]
-    },
-    {
-      "id": "6c07dd350ab5962da5e223464e9745a3ff0d809d10549a18daa8702bc6de3b33",
-      "kind": "rising",
-      "key": "lead:d9ef6746d8b1fc82eae10022403fbd432196922f40f1edb3433c8b814316a1f8",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "chrome-devtools-axi",
-      "url": "https://skills.sh/kunchenguid/chrome-devtools-axi/chrome-devtools-axi",
-      "observedAt": "2026-12-02T01:26:21.630Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "kunchenguid/chrome-devtools-axi",
-      "path": null,
-      "aliases": [
-        "lead:d9ef6746d8b1fc82eae10022403fbd432196922f40f1edb3433c8b814316a1f8",
-        "kunchenguid/chrome-devtools-axi:chrome-devtools-axi",
-        "lead:kunchenguid/chrome-devtools-axi:chrome-devtools-axi"
-      ]
-    },
-    {
-      "id": "4e44643ac39140fd548ccd63e90588f5d53f7cd5d5d77ae3f445bf188bc4ba6c",
-      "kind": "new",
-      "key": "lead:69bfd884d1f6077d8988b67e9a372dde9e03c53fe5e9782b753fb22a5e083d8e",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "gemini-api-dev",
-      "url": "https://skills.sh/google-gemini/gemini-skills/gemini-api-dev",
-      "observedAt": "2026-12-02T01:26:21.630Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "google-gemini/gemini-skills",
-      "path": null,
-      "aliases": [
-        "lead:69bfd884d1f6077d8988b67e9a372dde9e03c53fe5e9782b753fb22a5e083d8e",
-        "google-gemini/gemini-skills:gemini-api-dev",
-        "lead:google-gemini/gemini-skills:gemini-api-dev"
-      ]
-    },
-    {
-      "id": "65bd1aac2999520514561500e2a1a0e5a97c30d1b3ddd62ee17632db3a7215c2",
-      "kind": "rising",
-      "key": "lead:69bfd884d1f6077d8988b67e9a372dde9e03c53fe5e9782b753fb22a5e083d8e",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "gemini-api-dev",
-      "url": "https://skills.sh/google-gemini/gemini-skills/gemini-api-dev",
-      "observedAt": "2026-12-02T01:26:21.630Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "google-gemini/gemini-skills",
-      "path": null,
-      "aliases": [
-        "lead:69bfd884d1f6077d8988b67e9a372dde9e03c53fe5e9782b753fb22a5e083d8e",
-        "google-gemini/gemini-skills:gemini-api-dev",
-        "lead:google-gemini/gemini-skills:gemini-api-dev"
-      ]
-    },
-    {
-      "id": "4df196af80d976ded8a51f5f5fa74b73396c74829b20bf3db4763e17c8d3e05c",
-      "kind": "new",
-      "key": "lead:b50de0b0b043fac1ef8e0aa9f352418e7158698add72044069de93789a03c0f1",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "application-form-filler",
-      "url": "https://skills.sh/paramchoudhary/resumeskills/application-form-filler",
-      "observedAt": "2026-12-02T01:26:21.630Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "paramchoudhary/resumeskills",
-      "path": null,
-      "aliases": [
-        "lead:b50de0b0b043fac1ef8e0aa9f352418e7158698add72044069de93789a03c0f1",
-        "paramchoudhary/resumeskills:application-form-filler",
-        "lead:paramchoudhary/resumeskills:application-form-filler"
-      ]
-    },
-    {
-      "id": "3513561e49219dbf51b1edafee448fb09064dc72d5c7a4850398ec40b0da7d19",
-      "kind": "rising",
-      "key": "lead:b50de0b0b043fac1ef8e0aa9f352418e7158698add72044069de93789a03c0f1",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "application-form-filler",
-      "url": "https://skills.sh/paramchoudhary/resumeskills/application-form-filler",
-      "observedAt": "2026-12-02T01:26:21.630Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "paramchoudhary/resumeskills",
-      "path": null,
-      "aliases": [
-        "lead:b50de0b0b043fac1ef8e0aa9f352418e7158698add72044069de93789a03c0f1",
-        "paramchoudhary/resumeskills:application-form-filler",
-        "lead:paramchoudhary/resumeskills:application-form-filler"
-      ]
     }
   ],
   "notified": [
@@ -21859,21 +21834,21 @@
       "id": "grilling",
       "repo": "mattpocock/skills",
       "pinned": "984a2c023c9fb42bb6ea40c70a652284a109dc05",
-      "latest": "7739eaed7f8f3915437a8def198a6d0d7206dbc7",
+      "latest": "72188b29f453b07d5759c56e303e1542cb1cea92",
       "status": "updated",
-      "aheadBy": 55,
-      "changedFiles": 92,
-      "note": "Start subagents with a fresh context window, not a fork (#1341)"
+      "aheadBy": 96,
+      "changedFiles": 123,
+      "note": "grilling: stop asking questions while sub-agents explore (#1553)"
     },
     {
       "id": "domain-modeling",
       "repo": "mattpocock/skills",
       "pinned": "984a2c023c9fb42bb6ea40c70a652284a109dc05",
-      "latest": "8755a4c96542ff9da36645553da16948ca9f77f1",
+      "latest": "64dedfb8f9e7fa11ecdac4d0a3d11f26feabb390",
       "status": "updated",
-      "aheadBy": 77,
-      "changedFiles": 94,
-      "note": "domain-modeling: say what happens to an ADR when the code moves on (#1507)"
+      "aheadBy": 94,
+      "changedFiles": 122,
+      "note": "domain-modeling, setup: link to Fowler's bounded context page (#1551)"
     },
     {
       "id": "codebase-design",
@@ -21889,9 +21864,11 @@
       "id": "prototype",
       "repo": "mattpocock/skills",
       "pinned": "984a2c023c9fb42bb6ea40c70a652284a109dc05",
-      "latest": "321658273cb1d20b76026717d027d505790106d4",
-      "status": "current",
-      "note": "pin already contains the latest path change"
+      "latest": "328fd0e646d0e2dc2dc3ed9cbee6d88bf99be9c7",
+      "status": "updated",
+      "aheadBy": 88,
+      "changedFiles": 114,
+      "note": "prototype: cut the branch summaries so the agent reads the branch file (#1545)"
     },
     {
       "id": "tdd",
@@ -21945,19 +21922,21 @@
       "id": "implement-spec",
       "repo": "mattpocock/skills",
       "pinned": "984a2c023c9fb42bb6ea40c70a652284a109dc05",
-      "latest": "58af1d77d729302e277e034758973e42561a63f8",
+      "latest": "f72828b1963140a33111a18bb3c4c64ebac305bc",
       "status": "updated",
-      "aheadBy": 85,
-      "changedFiles": 110,
-      "note": "implement-spec: comment the review reports on the PR (#1537)"
+      "aheadBy": 98,
+      "changedFiles": 125,
+      "note": "implement-spec: delegate all hands-on work, including debugging (#1556)"
     },
     {
       "id": "retro",
       "repo": "mattpocock/skills",
       "pinned": "984a2c023c9fb42bb6ea40c70a652284a109dc05",
-      "latest": "a7d038f6bf7f01b516408e95e2fb56e0b338fa6f",
-      "status": "current",
-      "note": "pin already contains the latest path change"
+      "latest": "b6bfc4e8dc8520259ea3f8a396e37a36bc85deb6",
+      "status": "updated",
+      "aheadBy": 90,
+      "changedFiles": 117,
+      "note": "retro: scope the style guide to steering files (#1547)"
     },
     {
       "id": "writing-for-agents",
@@ -22080,6 +22059,11 @@
       "note": "pin already contains the latest path change"
     }
   ],
-  "httpCache": {},
+  "httpCache": {
+    "https://skillsmp.com/robots.txt": {
+      "etag": "W/\"8c73f415167be0670d55a77249655bb2\"",
+      "body": "# SkillsMP - Search Friendly, Strict AI Training Protection\n\n# Advertising crawlers - full access\nUser-Agent: Mediapartners-Google\nUser-Agent: AdsBot-Google\nUser-Agent: GoogleAdSenseInfeed\nUser-Agent: Google-Display-Ads-Bot\nAllow: /\n\n# User-triggered AI assistants - allow on-demand public fetches, block private APIs\nUser-Agent: ChatGPT-User\nUser-Agent: Claude-User\nUser-Agent: Perplexity-User\nUser-Agent: ExaUser\nAllow: /\nAllow: /api/llms.txt\nDisallow: /api/github-contents\nDisallow: /api/\nDisallow: /auth/\nDisallow: /download/\nDisallow: /ar/download/\nDisallow: /de/download/\nDisallow: /en/download/\nDisallow: /es/download/\nDisallow: /fr/download/\nDisallow: /ja/download/\nDisallow: /ko/download/\nDisallow: /pt/download/\nDisallow: /zh/download/\n\n# AI search indexers - unprefixed pages and published Chinese community content\nUser-Agent: OAI-SearchBot\nUser-Agent: PerplexityBot\nUser-Agent: Claude-SearchBot\nUser-Agent: LinkupBot\nUser-Agent: KeenableBot\nAllow: /\nAllow: /api/llms.txt\nDisallow: /ar$\nDisallow: /ar?\nDisallow: /ar/\nDisallow: /de$\nDisallow: /de?\nDisallow: /de/\nDisallow: /en$\nDisallow: /en?\nDisallow: /en/\nDisallow: /es$\nDisallow: /es?\nDisallow: /es/\nDisallow: /fr$\nDisallow: /fr?\nDisallow: /fr/\nDisallow: /ja$\nDisallow: /ja?\nDisallow: /ja/\nDisallow: /ko$\nDisallow: /ko?\nDisallow: /ko/\nDisallow: /pt$\nDisallow: /pt?\nDisallow: /pt/\nDisallow: /zh$\nDisallow: /zh?\nDisallow: /zh/\n# The Chinese hub and Skill detail pages can have published Chinese editorials.\n# Skill metadata selects the canonical locale by publication for each detail.\nAllow: /zh/community$\nAllow: /zh/creators/*/*/\nDisallow: /zh/creators/*/*/*/\nDisallow: /zh/creators/*/*/*?\nDisallow: /community?\nDisallow: /api/github-contents\nDisallow: /api/\nDisallow: /auth/\nDisallow: /download/\nCrawl-delay: 5\n\n# AI training and bulk-harvesting crawlers - strictly disallowed\nUser-Agent: GPTBot\nUser-Agent: Reflectionbot\nUser-Agent: ClaudeBot\nUser-Agent: ExaSearchBot\nUser-Agent: anthropic-ai\nUser-Agent: Google-Extended\nUser-Agent: Applebot-Extended\nUser-Agent: Meta-ExternalAgent\nUser-Agent: Meta-ExternalFetcher\nUser-Agent: meta-webindexer\nUser-Agent: Amazonbot\nUser-Agent: Bytespider\nUser-Agent: ByteSpider\nUser-Agent: CCBot\nUser-Agent: cohere-ai\nUser-Agent: Diffbot\nUser-Agent: DeepSeekBot\nUser-Agent: PetalBot\nUser-Agent: Sogou web spider\nDisallow: /\n\n# General search engine crawlers\nUser-Agent: *\nAllow: /\nAllow: /api/llms.txt\nDisallow: /api/github-contents\nDisallow: /api/\nDisallow: /auth/\nDisallow: /download/\nDisallow: /ar/download/\nDisallow: /de/download/\nDisallow: /en/download/\nDisallow: /es/download/\nDisallow: /fr/download/\nDisallow: /ja/download/\nDisallow: /ko/download/\nDisallow: /pt/download/\nDisallow: /zh/download/\nCrawl-delay: 1\n\nContent-Signal: ai-train=no, search=yes, ai-input=no\n\nAgentmap: https://skillsmp.com/.well-known/ai-catalog.json\nSchemamap: https://skillsmp.com/schemamap.xml\nSitemap: https://skillsmp.com/sitemap.xml\n"
+    }
+  },
   "issueNumber": 9
 }
