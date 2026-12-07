@@ -71,6 +71,32 @@ evidence pointers. It suggests environment improvements and is not a new lifecyc
 or prerequisite to completion. Recurring environment friction may justify suggesting it,
 but it is never loaded recursively.
 
+For explicitly requested stale-PR reassessment/rebase, return `needs-human` with
+`recommended_user_skill: modernize`, the target and known head/base/intent/context,
+granted actions and `resume_with`. Never load it recursively or suggest it solely because
+a branch is behind. Its default is assessment, not publication or merge authority.
+When the user returns changed work, inspect the actual original/current/base identities,
+range-diff and results, then route to `itp-review` and fresh `itp-verify` before separately
+authorized delivery. REWORK/CLOSE are evidence-backed recommendations, not automatic
+rewrite or closure actions. Missing skill/tool/context yields a named human handoff.
+
+After verification/body preparation, requested PR creation/update returns `needs-human`
+with `recommended_user_skill: file-pr`, current review/verification and prepared-body
+pointers, full target/head/base identities and the explicitly granted operation/status.
+The user invokes file-pr; never recursively load it or equate a body draft with publication.
+Existing `pr` remains the single formatter. On return, record actual publication separately;
+uncertain/blocked delivery is not complete. Comments/monitoring need separate grants and
+their existing `itp-verify` specialists; merge and branch push are never implied.
+
+For explicitly requested takeover of a PR, branch or agent thread, return `needs-human`
+with `recommended_user_skill: takeover`, source/current/base identities, original goal,
+later corrections, known contributors, requested continuation/finish, grants and resume
+context. Never invoke it recursively or suggest it for an ordinary fix/behind branch.
+Returned inherited work needs actual diff/credit inspection, `itp-review` and fresh
+`itp-verify`; upstream claims and PR creation alone do not complete requested delivery.
+Modernize/file-pr remain explicit user handoffs; pending separately granted observation
+and replies keep their existing itp-verify owners. Missing source/tool yields a named gap.
+
 ## Greenfield projects
 
 A repo with no application code yet is never `small`: greenfield work creates interfaces and

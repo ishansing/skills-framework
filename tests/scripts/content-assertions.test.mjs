@@ -116,6 +116,78 @@ test("PR formatting is gated on verification and does not authorize publication"
   assert.match(text, /Formatting a body does not authorize creating,[\s\S]*publishing, merging, or deploying/);
 });
 
+test("authorized PR-comment close-out uses the pinned conditional hygiene specialist", () => {
+  const registry = JSON.parse(read("dependency.json"));
+  const lock = JSON.parse(read("skills.lock.json"));
+  assert.deepEqual(registry.capabilities["authorized PR-comment hygiene"], ["leaving-pr-comments"]);
+  assert.equal(registry.skills["leaving-pr-comments"].invocation_class, "model");
+  const entry = lock.skills.find(s => s.id === "leaving-pr-comments");
+  assert.equal(entry.vendored, true);
+  assert.equal(entry.updateMode, "manual");
+  const verify = read(".agents/skills/itp-verify/SKILL.md");
+  assert.match(verify, /conditional_children: \[[^\]]*leaving-pr-comments/);
+  assert.match(verify, /After `pass`[\s\S]*`leaving-pr-comments`/);
+  assert.match(read(".agents/skills/leaving-pr-comments/SKILL.md"), /Verification status and delivery status are separate/);
+});
+
+test("bounded PR observation has a manual pin and conditional verification owner", () => {
+  const registry = JSON.parse(read("dependency.json"));
+  assert.deepEqual(registry.capabilities["bounded PR observation"], ["babysit-pr"]);
+  assert.deepEqual(registry.skills["babysit-pr"].used_by, ["itp-verify"]);
+  const entry = JSON.parse(read("skills.lock.json")).skills.find(s => s.id === "babysit-pr");
+  assert.equal(entry.vendored, true);
+  assert.equal(entry.updateMode, "manual");
+  assert.match(read(".agents/skills/itp-verify/SKILL.md"), /conditional_children: \[[^\]]*babysit-pr/);
+  const skill = read(".agents/skills/babysit-pr/SKILL.md");
+  assert.match(skill, /observe\/report/);
+  assert.match(skill, /merge readiness unknown/);
+  assert.match(skill, /Verification status and monitoring status are separate/);
+});
+
+test("stale PR modernization is a manually pinned user handoff, never an adapter child", () => {
+  const registry = JSON.parse(read("dependency.json"));
+  assert.deepEqual(registry.capabilities["stale PR reassessment"], ["modernize"]);
+  assert.equal(registry.skills.modernize.invocation_class, "user");
+  assert.ok(registry.user_entry.includes("modernize"));
+  const entry = JSON.parse(read("skills.lock.json")).skills.find(s => s.id === "modernize");
+  assert.equal(entry.invocationClass, "user");
+  assert.equal(entry.vendored, true);
+  assert.equal(entry.updateMode, "manual");
+  assert.match(read(".agents/skills/idea-to-production/references/lifecycle.md"), /recommended_user_skill: modernize/);
+  const skill = read(".agents/skills/modernize/SKILL.md");
+  assert.match(skill, /Invocation class: \*\*user entry\*\*/);
+  assert.match(skill, /--force-with-lease=<full-ref>:<observed-head>/);
+  assert.match(skill, /git range-diff/);
+});
+
+test("file-pr is a manual publication user entry while pr remains the body owner", () => {
+  const registry = JSON.parse(read("dependency.json"));
+  assert.deepEqual(registry.capabilities["authorized PR-body close-out"], ["pr"]);
+  assert.deepEqual(registry.capabilities["authorized PR publication (user handoff)"], ["file-pr"]);
+  assert.equal(registry.skills["file-pr"].invocation_class, "user");
+  assert.ok(registry.user_entry.includes("file-pr"));
+  const entry = JSON.parse(read("skills.lock.json")).skills.find(s => s.id === "file-pr");
+  assert.equal(entry.invocationClass, "user");
+  assert.equal(entry.vendored, true);
+  assert.equal(entry.updateMode, "manual");
+  const verify = read(".agents/skills/itp-verify/SKILL.md");
+  assert.match(verify, /recommended_user_skill: file-pr/);
+  assert.doesNotMatch(verify, /conditional_children: \[[^\]]*file-pr/);
+  assert.match(read(".agents/skills/file-pr/SKILL.md"), /Invocation class: \*\*user entry\*\*/);
+});
+
+test("takeover is a manual user handoff retaining existing continuation and delivery owners", () => {
+  const registry = JSON.parse(read("dependency.json"));
+  assert.deepEqual(registry.capabilities["inherited work continuation (user handoff)"], ["takeover"]);
+  assert.equal(registry.skills.takeover.invocation_class, "user");
+  assert.ok(registry.user_entry.includes("takeover"));
+  const entry = JSON.parse(read("skills.lock.json")).skills.find(s => s.id === "takeover");
+  assert.equal(entry.invocationClass, "user");
+  assert.equal(entry.vendored, true);
+  assert.equal(entry.updateMode, "manual");
+  assert.match(read(".agents/skills/idea-to-production/references/lifecycle.md"), /recommended_user_skill: takeover/);
+});
+
 test("threat modeling is a conditional architecture specialist with a precise trigger", () => {
   const registry = JSON.parse(read("dependency.json"));
   const lock = JSON.parse(read("skills.lock.json"));

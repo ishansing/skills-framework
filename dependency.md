@@ -29,6 +29,11 @@ upstream skills, their invocation classes, and installation status; adapters and
 | agent trust-boundary review | `agent-owasp-compliance`, `agentic-actions-auditor` |
 | completion evidence | `verification-before-completion` |
 | authorized PR-body close-out | `pr` |
+| authorized PR publication (user handoff) | `file-pr` |
+| inherited work continuation (user handoff) | `takeover` |
+| authorized PR-comment hygiene | `leaving-pr-comments` |
+| bounded PR observation | `babysit-pr` |
+| stale PR reassessment | `modernize` |
 | whole-spec parallel implementation (user handoff) | `implement-spec` |
 | session retrospective (user entry) | `retro` |
 
@@ -62,6 +67,11 @@ upstream skills, their invocation classes, and installation status; adapters and
 | agent-owasp-compliance | github/awesome-copilot | model | installed-global | itp-review |
 | agentic-actions-auditor | trailofbits/skills | model | installed-global | itp-review, itp-incident |
 | security-threat-model | openai/skills | model | installed-global | itp-architecture |
+| leaving-pr-comments | t3dotgg/tstack (pinned local adaptation) | model | vendored-pinned | itp-verify |
+| babysit-pr | t3dotgg/tstack (pinned local adaptation) | model | vendored-pinned | itp-verify |
+| modernize | t3dotgg/tstack (pinned local adaptation) | user | vendored-pinned | user handoff only |
+| file-pr | t3dotgg/tstack (pinned local adaptation) | user | vendored-pinned | user handoff only |
+| takeover | t3dotgg/tstack (pinned local adaptation) | user | vendored-pinned | user handoff only |
 
 Status values: `installed-global` (discovered from a global skill source), `installed-local`
 (installed into the project's own `.agents/skills/`; self-contained, location verified by
@@ -86,6 +96,8 @@ must be pinned before Phase 5 validation; curation debt), `not-installed`.
 | agentic-actions-auditor | AI GitHub Actions workflow changed |
 | security-threat-model | architecture touches auth, credentials, PII, trust boundaries, or external exposure; not for general summaries, code review, or non-security design |
 | pr | after verification passes, when a PR body is requested or an explicitly authorized delivery workflow requires one; never create or publish a PR without authorization |
+| leaving-pr-comments | after verification passes, explicitly authorized PR-comment/review-reply delivery; not PR descriptions, commit messages, draft-only work or explicitly verbatim unattributed text; formatting/verification never grants posting or resolution authority |
+| babysit-pr | after verification passes, explicitly requested bounded PR observation with target, full head/base and finite budget; not automatic fixes, comments, resolution, rebase, push or merge; monitoring and verification outcomes stay separate |
 
 Trigger rows state positive conditions; when ambiguous, do not load - record as
 considered-not-triggered.
@@ -94,12 +106,24 @@ considered-not-triggered.
 
 `grill-with-docs`, `grill-me`, `to-spec`, `to-tickets`, `implement`, `triage`,
 `improve-codebase-architecture`, `setup-matt-pocock-skills`, `ask-matt`, `wayfinder`,
-`handoff`, `teach`, `to-questionnaire`, `wait-what`, `implement-spec`, `retro`.
+`handoff`, `teach`, `to-questionnaire`, `wait-what`, `implement-spec`, `retro`, `modernize`, `file-pr`, `takeover`.
 
 The `implement-spec` workflow is an optional parallel alternative for an approved spec with a ticket
 dependency graph. Return a user handoff, not a child invocation. Its integration branch
 must return through `itp-review` and fresh `itp-verify` before framework completion.
 `retro` is optional post-session work on the agent environment, not a completion gate.
+`modernize` is an explicit stale-PR assessment/rebase user entry, never an adapter child
+or automatic behind-branch response. Establish separate local-rewrite/test/publication
+grants, preserve work and original intent, and return changed work through review/fresh
+verification. See the lifecycle user-handoff reference; assessment never grants merging.
+`file-pr` consumes current verification, the prepared `pr` body and a scoped publication
+grant as an explicit user entry. It does not replace the formatter or become an adapter
+child; body-only requests never grant creation/update. Publication/verification and later
+comments/monitoring have separate outcomes. See the lifecycle publication handoff.
+`takeover` is explicit inherited-work continuation, not an automatic child or new phase.
+It reconciles source/current work and credit, then returns to existing implementation/
+review/verification and modernize/file-pr user handoffs. Delivery and bounded observation
+remain separately granted outcomes; an inherited report or PR receipt is not completion.
 
 If a user-entry workflow is preferable, return `needs-human` with
 `recommended_user_skill`, a reason, and `resume_with` (artifact or next step).
@@ -129,4 +153,18 @@ If a user-entry workflow is preferable, return `needs-human` with
     with `needs-human`; do not improvise the adversarial phase.
   - `web-design-guidelines` is a local pinned adapter (`.agents/skills/web-design-guidelines/`)
     over the vendored `command.md` snapshot; never fetch upstream `main`.
+  - `leaving-pr-comments` is a vendored local adaptation over unchanged `upstream.md`
+    and UI metadata, with the upstream MIT notice retained. It adds authorization,
+    untrusted-input, receipt and delivery-status guards. `updateMode: manual` refuses
+    explicit repin and is skipped by bulk repin; compare upstream deliberately and update the adapted bundle/hash
+    together. The source path/revision tracks upstream, the hash covers installed bytes.
+  - `babysit-pr` is likewise a manual vendored adaptation: its original guide/helper and
+    MIT notice are archival, while the adapted helper enforces a finite observe-only watch,
+    context binding and private local state. No ready/green or automatic-action authority.
+  - `modernize` is a manual vendored user-entry adaptation with original guide/UI metadata
+    and MIT notice retained. It separates assessment, local rewrite and remote-update
+    grants and keeps the existing review/verification/publication ownership boundaries.
+  - `file-pr` is a manual vendored user-entry publication adaptation, with original guide
+    and MIT notice retained. Existing `pr` owns body formatting; create/update, draft state,
+    fallback authority, target receipt and follow-up grants are explicit delivery concerns.
 - Do not let a running skill modify `skills.lock.json` or this file.

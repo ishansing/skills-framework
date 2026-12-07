@@ -19,8 +19,17 @@
     "ambiguity discovery": [
       "grilling"
     ],
+    "authorized PR publication (user handoff)": [
+      "file-pr"
+    ],
     "authorized PR-body close-out": [
       "pr"
+    ],
+    "authorized PR-comment hygiene": [
+      "leaving-pr-comments"
+    ],
+    "bounded PR observation": [
+      "babysit-pr"
     ],
     "browser/end-to-end verification": [
       "webapp-testing",
@@ -44,6 +53,9 @@
     "human-performed operations": [
       "wizard"
     ],
+    "inherited work continuation (user handoff)": [
+      "takeover"
+    ],
     "module / interface design": [
       "codebase-design"
     ],
@@ -55,6 +67,9 @@
     ],
     "session retrospective (user entry)": [
       "retro"
+    ],
+    "stale PR reassessment": [
+      "modernize"
     ],
     "standards + spec review": [
       "code-review"
@@ -94,6 +109,14 @@
       "status": "installed-global",
       "used_by": [
         "itp-review"
+      ]
+    },
+    "babysit-pr": {
+      "source": "t3dotgg/tstack (pinned local adaptation)",
+      "invocation_class": "model",
+      "status": "vendored-pinned",
+      "used_by": [
+        "itp-verify"
       ]
     },
     "code-review": {
@@ -143,6 +166,14 @@
         "itp-architecture"
       ]
     },
+    "file-pr": {
+      "source": "t3dotgg/tstack (pinned local adaptation)",
+      "invocation_class": "user",
+      "status": "vendored-pinned",
+      "used_by": [
+        "user handoff only"
+      ]
+    },
     "frontend-design": {
       "source": "anthropics/skills",
       "invocation_class": "model",
@@ -164,6 +195,22 @@
       "source": "mattpocock/skills",
       "invocation_class": "user",
       "status": "installed-global",
+      "used_by": [
+        "user handoff only"
+      ]
+    },
+    "leaving-pr-comments": {
+      "source": "t3dotgg/tstack (pinned local adaptation)",
+      "invocation_class": "model",
+      "status": "vendored-pinned",
+      "used_by": [
+        "itp-verify"
+      ]
+    },
+    "modernize": {
+      "source": "t3dotgg/tstack (pinned local adaptation)",
+      "invocation_class": "user",
+      "status": "vendored-pinned",
       "used_by": [
         "user handoff only"
       ]
@@ -233,6 +280,14 @@
         "itp-architecture"
       ]
     },
+    "takeover": {
+      "source": "t3dotgg/tstack (pinned local adaptation)",
+      "invocation_class": "user",
+      "status": "vendored-pinned",
+      "used_by": [
+        "user handoff only"
+      ]
+    },
     "tdd": {
       "source": "mattpocock/skills",
       "invocation_class": "model",
@@ -294,8 +349,10 @@
     "agent-owasp-compliance": "agent/tool/prompt trust boundary changed",
     "agentic-actions-auditor": "AI GitHub Actions workflow changed",
     "agentic-eval": "agent/harness behavior changed; not for trust-boundary changes (that's agent-owasp-compliance)",
+    "babysit-pr": "after verification passes, explicitly requested bounded PR observation with target, full head/base and finite budget; not automatic fixes, comments, resolution, rebase, push or merge; monitoring and verification outcomes stay separate",
     "differential-review": "medium/high-risk or security-sensitive diff; security regression; do not trigger for low-risk diffs (typos, formatting, message text) with no security surface",
     "frontend-design": "new UI or visual redesign",
+    "leaving-pr-comments": "after verification passes, explicitly authorized PR-comment/review-reply delivery; not PR descriptions, commit messages, draft-only work or explicitly verbatim unattributed text; formatting/verification never grants posting or resolution authority",
     "playwright-generate-test": "a durable Playwright test is required",
     "poka-yoke": "high-consequence design where a mistake is costly; do not trigger for reversible, low-stakes choices",
     "postgresql-code-review": "PostgreSQL schema, query, or migration behavior changed",
@@ -321,6 +378,9 @@
     "to-questionnaire",
     "wait-what",
     "implement-spec",
-    "retro"
+    "retro",
+    "modernize",
+    "file-pr",
+    "takeover"
   ]
 }

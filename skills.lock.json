@@ -4,6 +4,56 @@
   "contentHashMethod": "sha256 over sorted (relative path + NUL + file bytes + NUL) for every file in the skill directory",
   "skills": [
     {
+      "id": "takeover",
+      "repo": "t3dotgg/tstack",
+      "commit": "7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd",
+      "path": "skills/takeover",
+      "contentSha256": "636c9a7fdef803f3e971e2c52e1348e0ad0f2c645fb36a02227bb69db41aeb8f",
+      "invocationClass": "user",
+      "vendored": true,
+      "updateMode": "manual"
+    },
+    {
+      "id": "file-pr",
+      "repo": "t3dotgg/tstack",
+      "commit": "7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd",
+      "path": "skills/file-pr",
+      "contentSha256": "69c81e9d3ef7182bed7ea6e136db522abe499a52d61b08f2b967078d4316ad80",
+      "invocationClass": "user",
+      "vendored": true,
+      "updateMode": "manual"
+    },
+    {
+      "id": "modernize",
+      "repo": "t3dotgg/tstack",
+      "commit": "7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd",
+      "path": "skills/modernize",
+      "contentSha256": "3a1f30f138f020abfe3b38f5d218056273f0ec27e007458e1c5aa978bc28d4b3",
+      "invocationClass": "user",
+      "vendored": true,
+      "updateMode": "manual"
+    },
+    {
+      "id": "babysit-pr",
+      "repo": "t3dotgg/tstack",
+      "commit": "7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd",
+      "path": "skills/babysit-pr",
+      "contentSha256": "51d46c684b7bbae1dd753aaa048f0fd0769d56e099c6f613a84afcf57b40463b",
+      "invocationClass": "model",
+      "vendored": true,
+      "updateMode": "manual"
+    },
+    {
+      "id": "leaving-pr-comments",
+      "repo": "t3dotgg/tstack",
+      "commit": "7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd",
+      "path": "skills/leaving-pr-comments",
+      "contentSha256": "ab6028ba3939e3bdc2620a7c91ab92d45eb45cf8d4d8c4309a8c5ff9f10e2909",
+      "invocationClass": "model",
+      "vendored": true,
+      "updateMode": "manual"
+    },
+    {
       "id": "research",
       "repo": "mattpocock/skills",
       "commit": "984a2c023c9fb42bb6ea40c70a652284a109dc05",
@@ -14,9 +64,9 @@
     {
       "id": "grilling",
       "repo": "mattpocock/skills",
-      "commit": "984a2c023c9fb42bb6ea40c70a652284a109dc05",
+      "commit": "5beb35b040e3de97e54fa9e386d7e42d15c295c2",
       "path": "skills/productivity/grilling",
-      "contentSha256": "0ca4cfe5105d79c6ef6755491492e056c43e88b82666376d8ecd7fac695d96e6",
+      "contentSha256": "04048111246542c9b3fee36aeae96af607255bf3d3310207e4f37e831619f1b3",
       "invocationClass": "model"
     },
     {
@@ -46,17 +96,17 @@
     {
       "id": "tdd",
       "repo": "mattpocock/skills",
-      "commit": "984a2c023c9fb42bb6ea40c70a652284a109dc05",
+      "commit": "5beb35b040e3de97e54fa9e386d7e42d15c295c2",
       "path": "skills/engineering/tdd",
-      "contentSha256": "dc17f0fd4eb735cef8810d1a9e025cb3cd291f8f6551cf0adec1c93b5ea1ebd2",
+      "contentSha256": "b86dc370fd2ff43ba9c21e54fba9b1f4927f838177ff314a9528fc7243eb624c",
       "invocationClass": "model"
     },
     {
       "id": "diagnosing-bugs",
       "repo": "mattpocock/skills",
-      "commit": "984a2c023c9fb42bb6ea40c70a652284a109dc05",
+      "commit": "5beb35b040e3de97e54fa9e386d7e42d15c295c2",
       "path": "skills/engineering/diagnosing-bugs",
-      "contentSha256": "797393d3767d1fcfa35472cf0d6c99b475e2e0726829f402a2e0a62f940d9ea4",
+      "contentSha256": "bccb1855753ec4d07a1c0df85476a383b5a89d33d7726e9bb5d8014121307874",
       "invocationClass": "model"
     },
     {

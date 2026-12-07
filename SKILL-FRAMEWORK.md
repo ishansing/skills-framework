@@ -468,7 +468,7 @@ change intent, with checks before finishing the merge/rebase. No conflict skill 
 required. Domain vocabulary uses `GLOSSARY.md` / `GLOSSARY-MAP.md`; session handoffs
 remain separate artifacts.
 
-### 7.2 Matt user-entry workflows
+### 7.2 User-entry workflows
 
 The following should NOT be recursive dependencies of framework adapters:
 
@@ -485,6 +485,9 @@ improve-codebase-architecture
 setup-matt-pocock-skills
 ask-matt
 wayfinder
+modernize
+file-pr
+takeover
 ```
 
 If one of these is preferable, the framework should tell the human:
@@ -495,6 +498,27 @@ recommended_user_skill: to-spec
 reason: "Use Matt's native interactive spec workflow for this decision-heavy request."
 resume_with: docs/product/spec.md
 ```
+
+`modernize` is the pinned tstack user entry for explicitly requested stale-PR
+reassessment. Return its user handoff, never a recursive adapter invocation or automatic
+behind-branch response. It recommends MODERNIZE/REWORK/CLOSE before rewriting, preserves
+dirty work and original intent, separates local-rewrite/test/publication grants and
+requires observed-SHA lease protection for any separately authorized remote update.
+Returned changes still pass `itp-review` and fresh `itp-verify`; assessment or a clean
+rebase is not verification, publication, closure or merge authorization.
+
+`file-pr` is explicit PR publication, not a replacement body-writing process. Existing
+`pr` owns the verified body template. After verification/body preparation, the adapter
+returns the file-pr user handoff with current target/head/base, prepared artifacts and
+scoped operation/status grants; it never recursively invokes this user entry. Publication,
+verification and separately requested comments/monitoring retain distinct outcomes.
+Uncertain writes or mismatched receipts require reconciliation/handoff, not blind retry.
+
+`takeover` is the user-entry owner for inherited PR/branch/thread continuation. Preserve
+the corrected goal, original series/authors/co-authors and unrelated work; new fixes stay
+separate. Its modernize/file-pr dependencies remain explicit user handoffs, while changed
+code returns through existing implementation/review/fresh-verification gates. Source drift,
+missing credit/proof and pending bounded observation cannot become delivery completion.
 
 ### 7.3 Specialist layer
 
@@ -680,10 +704,25 @@ Review should use a fresh reading of the current diff/spec rather than simply ac
 
 ```text
 itp-verify
-  └── verification-before-completion
+  ├── verification-before-completion
+  ├── pr                              [authorized PR-body close-out]
+  ├── leaving-pr-comments              [authorized PR-comment close-out]
+  └── babysit-pr                       [explicit bounded observe/report close-out]
 ```
 
 The verification adapter requires fresh evidence before the root skill claims completion.
+After verification passes, PR-comment delivery uses the pinned `leaving-pr-comments`
+specialist only when posting is explicitly authorized. It does not own descriptions,
+commit messages, draft-only requests or explicitly verbatim unattributed text. Publishing,
+resolving and dismissing require their own grants; verification is not such a grant.
+Record delivery separately: missing capability, unsafe content or failed/uncertain receipt
+requires a named handoff and cannot satisfy a requested delivery outcome.
+
+Explicitly requested PR monitoring uses `babysit-pr` after verification, with one target,
+current full head/base SHAs and a finite budget. Its result is observation, not refreshed
+verification or merge approval; monitoring status stays separate. Drift returns to fresh
+review/verification. Repairs, publication and merge remain separately granted work owned
+outside monitoring. Missing runtime/context yields a named handoff, not an ad hoc watcher.
 
 Evidence may include:
 
