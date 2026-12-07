@@ -1,9 +1,8 @@
 # Adopt tstack sol-loop — bounded exact-model second opinion
 
-Status: locally verified for bounded adoption; commit authorized, merge pending. Base `c1da159`,
-branch `integration/tstack-sol-loop`. Takeover is committed; five of nine integrations
-are locally verified. Continuing all-nine adoption does not authorize this slice's
-framework commit, push, real PR writes or personal-global refresh.
+Status: shelved on 2026-12-07 and removed from release inputs. The prior implementation
+and its fixtures are preserved at `574b88a`. The proposal below is historical.
+Base: `c1da159`.
 Scale: standard (delegation, code disclosure, evidence and action-authority boundaries).
 
 ## Source and ownership decision

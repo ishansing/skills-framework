@@ -951,3 +951,14 @@ runtime acceptance for this documentation-only commit. Architecture/ADR/threat a
 runtime implementation, independent review, native/golden evidence and full adoption
 acceptance remain pending. This is a documentation commit gate, not a full-stop pass.
 No push, real PR/setting write, network Git, merge or personal-global refresh performed.
+
+### Multi-model release removal — 2026-12-07
+
+`TMPDIR=/tmp/opencode npm test`: 127 passed. `node tests/skills/check-contracts.mjs`:
+80 passed. Shell syntax and `git diff --check` passed. Built the 4.0.0 install bundle
+locally, verified both asset checksums, and checked that the bundled runtime, lockfile,
+registry and manifest contain no `sol-loop`, `full-stop` or `full-send`. Fresh strict
+repo and global-scope installs in isolated homes passed 128 and 80 contracts respectively
+and installed none of those skills. No assets were published, and no existing
+installations were modified. This verifies release exclusion; the shelved adoption
+reviews were not resumed.

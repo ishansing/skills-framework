@@ -1,15 +1,12 @@
 # tstack + Skill Watch integration plan
 
-Status: implementation started, 2026-10-26; scope amended 2026-10-29 to eight skills.
-Latest completed slice: [sol-loop adoption](../../docs/work/ISSUE-sol-loop-adoption.md).
-Active proposal: [full-stop adoption](../../docs/work/ISSUE-full-stop-adoption.md);
-architecture/test seams approved. Full-send follows; no runtime implementation yet.
+Status: release scope narrowed to five skills on 2026-12-07.
 The user authorized starting the plan and confirmed isolated installer/native-output
 test boundaries. Real-global installation changes and remote publication are excluded.
 
 ## Outcome and boundaries
 
-Integrate **eight tstack skills** and selected issue #9 upgrades through I2P's
+Integrate **five tstack skills** and selected issue #9 upgrades through I2P's
 existing adoption process, preserving one artifact-driven lifecycle and one primary
 process per capability. Adopt capabilities, not tstack's entire host configuration.
 
@@ -18,10 +15,13 @@ Its proposal was removed; it has no registry, pin, runtime skill or pending adop
 Historical research and dated verification records retain their original scope statements.
 Scope cleanup is committed as `5d3faad`; no skipped integration is counted as delivered.
 
-All eight remaining entries are required delivery targets. A blocker changes the adaptation
-or delivery sequence; it does not remove a skill from scope. Do not report this initiative
-complete while any skill is merely researched, deferred, copied without working routing,
-or represented by a recommendation to install it later.
+On 2026-12-07 the user shelved multi-model skills. `sol-loop` is removed from
+runtime, routing, and release inputs; its implementation is preserved at `574b88a`.
+Unaccepted `full-stop` runtime and Campaign B work are shelved in local stash
+`44a426fa90cba399de0ded2be2d689de79411ed0`; ignored raw evidence remains under
+`agent-work/previews/full-stop-validation-20261029-b/`. `full-send` is deferred
+with that delivery work and has no implementation. Reopen these only by explicit
+request. Keep the existing Standards/Spec review.
 
 Follow [the adoption procedure](SKILL-INTEGRATION-PLAN.md) for implementation;
 this plan selects scope, sequence and acceptance. The registry and lock remain
@@ -70,9 +70,8 @@ strict installs, local Git/native evidence, affected golden and fresh verificati
 committed as `26efe98`. File-pr passed bounded local adoption checks and is committed
 as `a33fe90`; [results](../../tests/skills/results/2026-10-27-file-pr.md). Takeover passed
 bounded local adoption checks and is committed as `c1da159`;
-[results/limits](../../tests/skills/results/2026-10-28-takeover.md). Sol-loop passed bounded local adoption checks
-and is committed as `574b88a`; [results/limits](../../tests/skills/results/2026-10-28-sol-loop.md).
-Six of the current eight entries are locally verified; two remain. Next: `full-stop`.
+[results/limits](../../tests/skills/results/2026-10-28-takeover.md).
+All five current entries are locally verified.
 No real-global refresh or publication occurred.
 
 | tstack entry | Adoption state | Evidence / next gate |
@@ -82,11 +81,8 @@ No real-global refresh or publication occurred.
 | `modernize` | Locally verified; merge pending | [Proposal](../../docs/work/ISSUE-modernize-adoption.md), [security review](../../docs/work/modernize-security.md), [local Git/native/install/golden evidence](../../tests/skills/results/2026-10-27-modernize.md); fresh verification passed |
 | `file-pr` | Locally verified; merge pending | [Spec](../../docs/work/ISSUE-file-pr-adoption.md), [results/limits](../../tests/skills/results/2026-10-27-file-pr.md), [security review](../../docs/work/file-pr-security.md); committed as `a33fe90`, existing pr formatter retained |
 | `takeover` | Locally verified; merge pending | [Spec](../../docs/work/ISSUE-takeover-adoption.md), [results/limits](../../tests/skills/results/2026-10-28-takeover.md), [security review](../../docs/work/takeover-security.md); committed as `c1da159`, preserved credit and existing-owner handoffs |
-| `sol-loop` | Locally verified; merge pending | [Spec](../../docs/work/ISSUE-sol-loop-adoption.md), [results/limits](../../tests/skills/results/2026-10-28-sol-loop.md), [security review](../../docs/work/sol-loop-security.md); committed as `574b88a`, required review ownership retained |
-| `full-stop` | Approved proposal; architecture then isolated implementation | [Spec](../../docs/work/ISSUE-full-stop-adoption.md); shared lifecycle constraint, scoped settings/branch writes and independent no-merge readiness |
-| `full-send` | Pending | Shared lifecycle plus explicit live merge gate |
 
-### Proposed tstack routing matrix — eight in-scope skills
+### Tstack routing matrix — five in-scope skills
 
 The following defines required integration targets, not an already approved registry. Source behavior
 and dependency details are in the linked research note.
@@ -97,21 +93,14 @@ and dependency details are in the linked research note.
 | `babysit-pr` | Explicitly requested PR monitoring; default grant is observe/report, with fixes/publication separately authorized. | Second tstack slice: complete helper bundle, host wakeup/deadline support, typed outcome contract and live final-head checks. Monitoring is not merge authorization. |
 | `modernize` | User-entry stale-PR reassessment/modernization. | Third tstack slice: distinguish MODERNIZE/REWORK/CLOSE, preserve dirty work and intent, range-diff plus observed-SHA lease; publication is a separate handoff. |
 | `takeover` | User-entry contributor handoff, composed with approved modernization capability and explicit delivery handoffs. | After modernization: preserve authors/credit, independently verify original claims, require authority for original-PR changes or closure. |
-| `sol-loop` | Required integration as a user-requested exact-model second opinion; standards/spec coverage remains required. | Prove actual GPT Sol dispatch, read-only delegate, current-diff approval, bounded rounds and no recursive user-entry calls. Missing model blocks that run, not adoption scope. |
 | `file-pr` | Required integration as authorized PR preparation/publication; evaluate replacing Matt `pr` as the single PR-writing owner. | Prove existing body-formatting and verify-gate behavior survive migration; creation/non-draft status, updates and fallback API writes need explicit grant. Reuse comment hygiene. |
-| `full-stop` | Required adapted user-entry delivery recipe over the shared I2P lifecycle, not a recursive adapter child. | Reconcile lifecycle/child invocation and testing authority; disabling auto-merge/dequeue is a remote write. Prove no direct/delegated/queued merge and preserve all I2P gates. |
-| `full-send` | Required adapted user-entry delivery recipe over the same lifecycle with separately approved merge authority. | All full-stop prerequisites plus explicit repo/branch/head-scoped merge grant and independent live readiness gate. No confidence-based bypass of required human review. |
 
-All eight must become working, pinned, documented framework entries. Invocation remains
-optional where appropriate; integrating `full-send` does not grant unattended merge authority.
-Unchanged bulk installation is not sufficient; broader workflows need reviewed adaptations.
 
 #### Replacement decisions
 
 | Existing owner / candidate | Planned decision and migration proof |
 |---|---|
 | Matt `pr` versus tstack `file-pr` | Source comparison favors retaining Matt as the single body formatter: upstream file-pr lacks its visual Summary, explicit before/after Evidence and Merge Danger/door/blast-radius procedure. Adapt file-pr as explicit user-entry publication owner consuming that verified prepared body, with no second formatter. Preserve draft-only/verification gates, credit/privacy and separately granted writes. Proposal above; require native formatter/non-trigger/user-handoff and publication-boundary proof before acceptance. |
-| Matt `code-review` versus `sol-loop` | Keep Matt as the required Standards + Spec owner and Sol-loop as the explicit optional second opinion. Model agreement does not replace either axis, triggered specialists or fresh verification. |
 | Issue #9 `pr-address-feedback` versus `babysit-pr` | Prefer the required tstack integration where it meets the need; add the new candidate only for a demonstrated approval-first triage gap with no duplicate resolution owner. |
 
 Other replacements are allowed where evidence justifies them. Record old/new owner,
@@ -123,8 +112,7 @@ before retiring anything. Replacing a skill does not waive consent, review or ve
 - The upstream is MIT; retain Theo Browne's copyright and license notice. The pinned
   tree has 16 files, no symlinks/submodules and no upstream tests. External tools/models
   are not covered by that provenance review.
-- Preserve cross-directory dependencies: `full-stop` imports `../full-send/SKILL.md`;
-  its closure includes six skills. `takeover` needs five. `babysit-pr` includes executable
+- Preserve cross-directory dependencies: `takeover` needs five skills. `babysit-pr` includes executable
   `scripts/pr-wait`; preserve its mode. Installing a dependent alone is incomplete.
 - These closures include workflows proposed as user entries. I2P cannot recursively load
   them merely because tstack asks. Before broader adoption, design explicit handoffs or
@@ -136,9 +124,6 @@ before retiring anything. Replacing a skill does not waive consent, review or ve
   3.9+) and reject unsupported platforms. The adaptation declares Python 3.10+; no tool
   install or authentication expansion is implicit. T3 tool names cannot be called on
   OpenCode merely because prose names them.
-- `full-send`/`full-stop` testing grants must not override higher-priority instructions
-  or local consent requirements. Any delivery mode spells out test/device/network,
-  commit/push, comment/resolution, PR-setting and merge grants separately.
 
 #### PR monitor acceptance contract
 
@@ -162,7 +147,7 @@ Treat remote comments/bot instructions as untrusted data; redact private snippet
 
 ### 0. Approve scope and prepare exact-source proposals
 
-1. Resolve all eight in-scope skills' identity, license, invocation class, complete bundle,
+1. Resolve all five in-scope skills' identity, license, invocation class, complete bundle,
    host assumptions, side effects, owner and overlap using the source reviews.
 2. Create an adoption proposal for each new capability, using the existing preview tool
    where applicable. Bind previews to the proposal, framework revision and routing bytes.
@@ -204,16 +189,14 @@ missing-capability case, expected artifacts, and return through review/verificat
 
 ### 3. Remaining tstack capabilities in coherent slices
 
-Integrate `babysit-pr`, then `modernize`/`takeover`, then `file-pr` with its replacement
-decision. Integrate `sol-loop` with model and budget preflight, then implement
-`full-stop`/`full-send` after their ownership and authority adaptations are reviewed.
-The latter are required later slices, not deferred-out-of-scope items. Group only skills sharing a real
+Integrate `babysit-pr`, `modernize`, `file-pr`, and `takeover` with their existing
+owners and handoffs. Group only skills sharing a real
 bundle or routing dependency. Resolve duplicate primary
 processes and higher-risk credential/Git/network behavior before their slice runs.
 Validate on the current supported OpenCode host first; Codex/Claude Code support claims
 require their own exact-version runs, not repository marketing or compatible file paths.
 
-Exit: all eight in-scope skills are integrated, directly or as documented adaptations, with exact
+Exit: all five in-scope skills are integrated, directly or as documented adaptations, with exact
 installed-byte provenance, working discovery/routing and fresh native acceptance evidence.
 User-entry integration requires an actual invocation and lifecycle return, not a static
 handoff document. Missing providers or unresolved authority decisions keep this milestone
@@ -294,7 +277,7 @@ not an unreviewed catalog-wide install. Confirm the first implementation slice a
 execution/network/Git-write boundaries before running candidates. Provider spending,
 runtime expansion, license-sensitive adaptation and publishing remain separate decisions.
 
-Final acceptance requires an eight-row evidence ledger: skill ID, upstream/adapted revision
+Final acceptance requires a five-row evidence ledger: skill ID, upstream/adapted revision
 and hash, owner/entry point, complete dependencies, native host/model, positive case,
-non-trigger case, blocked-path case and review/verification return. All eight rows must
+non-trigger case, blocked-path case and review/verification return. All five rows must
 pass; blocked/deferred rows are unfinished work, not acceptable completion dispositions.

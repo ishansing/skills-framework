@@ -97,15 +97,7 @@ Returned inherited work needs actual diff/credit inspection, `itp-review` and fr
 Modernize/file-pr remain explicit user handoffs; pending separately granted observation
 and replies keep their existing itp-verify owners. Missing source/tool yields a named gap.
 
-For explicitly requested Sol-loop second opinion, return `needs-human` with
-`recommended_user_skill: sol-loop`, trusted repo/base/scoped diff/untracked context,
-existing review/check pointers and granted model/provider/data/round resources. Never
-invoke it recursively or replace required Standards/Spec review or fresh verification.
-Returned fixes resume existing implementation/review/verification owners. Missing exact
-model/route or uncertain live delegate yields a named frozen-scope handoff, not substitution.
-
 ## Greenfield projects
-
 
 A repo with no application code yet is never `small`: greenfield work creates interfaces and
 boundaries, so classify it `standard` or `full` until structure and tooling exist.

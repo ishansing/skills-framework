@@ -1,9 +1,9 @@
 # Adopt tstack full-stop — deliver through I2P, leave merging to the user
 
-Status: approved for architecture and isolated implementation; test/action seams confirmed.
-Base `5d3faad`, branch `integration/tstack-full-stop`. Current target is eight skills;
-six locally verified, full-stop/full-send remaining. No framework commit, network Git
-write, real PR/setting change, personal-global refresh or production operation authorized.
+Status: shelved on 2026-12-07. The unaccepted implementation and Campaign B records
+are preserved in the local stash recorded in the
+[integration plan](../../agent-work/plans/TSTACK-SKILL-WATCH-INTEGRATION.md).
+The proposal below is historical. Base: `5d3faad`.
 Scale: standard (cross-phase delivery, external writes and no-merge authority boundaries).
 
 ## Source and retained behavior
