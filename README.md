@@ -130,6 +130,8 @@ Try a small task and tell us where setup or the workflow became unclear. Open a
 [setup/bug report or feature proposal](https://github.com/ishansing/skills-framework/issues/new/choose),
 or follow the [contribution guide](https://github.com/ishansing/skills-framework/blob/master/CONTRIBUTING.md)
 for documentation, examples, tests and skill-integration changes.
+Repository stewards can use the [maintainer guide](https://github.com/ishansing/skills-framework/blob/master/MAINTAINERS.md)
+for review, dependency updates, release and rollback procedures.
 
 ## Credits and license
 

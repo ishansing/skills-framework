@@ -65,3 +65,5 @@ Preserve upstream credit and license notices; the framework is MIT licensed.
 
 Releases are maintainer-dispatched through the Release workflow after review and checks.
 Do not manually tag/publish or assume a code contribution authorizes deployment.
+For triage, review gates, release side effects and rollback, see
+[the maintainer guide](MAINTAINERS.md).
