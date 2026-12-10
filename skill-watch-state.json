@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "scannedAt": "2026-12-09T20:05:02.590Z",
+  "scannedAt": "2026-12-10T22:02:44.705Z",
   "sources": {
     "upstream:mattpocock/skills": {
       "repository": "mattpocock/skills",
@@ -10738,6 +10738,158 @@
       "detail": "grilling: done means every fact looked up (#1574)"
     },
     {
+      "id": "308e38c57adc4cb40498f80b9024b4c3e763e51fb5e6f73ec962b4306311c26c",
+      "kind": "content-changed",
+      "key": "1148788086:skills/engineering/ask-matt/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:mattpocock/skills",
+      "name": "ask-matt",
+      "url": "https://github.com/mattpocock/skills/blob/de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e/skills/engineering/ask-matt/SKILL.md",
+      "observedAt": "2026-12-10T22:02:44.705Z",
+      "detail": "Content changed; semantic significance requires review.",
+      "approved": false,
+      "repo": "mattpocock/skills",
+      "path": "skills/engineering/ask-matt/SKILL.md",
+      "aliases": [
+        "1148788086:skills/engineering/ask-matt/SKILL.md",
+        "mattpocock/skills:skills/engineering/ask-matt/SKILL.md",
+        "lead:mattpocock/skills:ask-matt",
+        "lead:mattpocock/skills:skills/engineering/ask-matt/SKILL.md"
+      ]
+    },
+    {
+      "id": "066aed5dae2c6e028a10e8f268e198885e7a8e22f2faf86ccebfc1a78cddea47",
+      "kind": "new",
+      "key": "1134447175:plugins/migrate-orjson-to-meteorjson/skills/migrate-orjson-to-meteorjson/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:trailofbits/skills",
+      "name": "migrate-orjson-to-meteorjson",
+      "url": "https://github.com/trailofbits/skills/blob/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5/plugins/migrate-orjson-to-meteorjson/skills/migrate-orjson-to-meteorjson/SKILL.md",
+      "observedAt": "2026-12-10T22:02:44.705Z",
+      "detail": "",
+      "approved": false,
+      "repo": "trailofbits/skills",
+      "path": "plugins/migrate-orjson-to-meteorjson/skills/migrate-orjson-to-meteorjson/SKILL.md",
+      "aliases": [
+        "1134447175:plugins/migrate-orjson-to-meteorjson/skills/migrate-orjson-to-meteorjson/SKILL.md",
+        "trailofbits/skills:plugins/migrate-orjson-to-meteorjson/skills/migrate-orjson-to-meteorjson/SKILL.md",
+        "lead:trailofbits/skills:migrate-orjson-to-meteorjson",
+        "lead:trailofbits/skills:plugins/migrate-orjson-to-meteorjson/skills/migrate-orjson-to-meteorjson/SKILL.md"
+      ]
+    },
+    {
+      "id": "cfcee60447d52c22cc1af361cff7efaad001ef8b14c5ebcb17f2855ed02e4dc6",
+      "kind": "content-changed",
+      "key": "1000362065:.github/skills/awesome-copilot-plugin-review/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:github/awesome-copilot",
+      "name": "awesome-copilot-plugin-review",
+      "url": "https://github.com/github/awesome-copilot/blob/fd7ed59cc7f06e827716d93460fd830fab64a4ac/.github/skills/awesome-copilot-plugin-review/SKILL.md",
+      "observedAt": "2026-12-10T22:02:44.705Z",
+      "detail": "Content changed; semantic significance requires review.",
+      "approved": false,
+      "repo": "github/awesome-copilot",
+      "path": ".github/skills/awesome-copilot-plugin-review/SKILL.md",
+      "aliases": [
+        "1000362065:.github/skills/awesome-copilot-plugin-review/SKILL.md",
+        "github/awesome-copilot:.github/skills/awesome-copilot-plugin-review/SKILL.md",
+        "lead:github/awesome-copilot:awesome-copilot-plugin-review",
+        "lead:github/awesome-copilot:.github/skills/awesome-copilot-plugin-review/SKILL.md"
+      ]
+    },
+    {
+      "id": "f2b8c341011b93b423505d29641ebe91e2658b0dfb2ad8e84fb01d3f281e53cd",
+      "kind": "new",
+      "key": "1000362065:skills/copilot-studio-agent-review/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:github/awesome-copilot",
+      "name": "copilot-studio-agent-review",
+      "url": "https://github.com/github/awesome-copilot/blob/fd7ed59cc7f06e827716d93460fd830fab64a4ac/skills/copilot-studio-agent-review/SKILL.md",
+      "observedAt": "2026-12-10T22:02:44.705Z",
+      "detail": "",
+      "approved": false,
+      "repo": "github/awesome-copilot",
+      "path": "skills/copilot-studio-agent-review/SKILL.md",
+      "aliases": [
+        "1000362065:skills/copilot-studio-agent-review/SKILL.md",
+        "github/awesome-copilot:skills/copilot-studio-agent-review/SKILL.md",
+        "lead:github/awesome-copilot:copilot-studio-agent-review",
+        "lead:github/awesome-copilot:skills/copilot-studio-agent-review/SKILL.md"
+      ]
+    },
+    {
+      "id": "630cf506bc379f7b96b84018f1ad83e7cea5613b367e1607f88a9f8f10100489",
+      "kind": "content-changed",
+      "key": "1000362065:skills/webapp-testing/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:github/awesome-copilot",
+      "name": "webapp-testing",
+      "url": "https://github.com/github/awesome-copilot/blob/fd7ed59cc7f06e827716d93460fd830fab64a4ac/skills/webapp-testing/SKILL.md",
+      "observedAt": "2026-12-10T22:02:44.705Z",
+      "detail": "Content changed; semantic significance requires review.",
+      "approved": false,
+      "repo": "github/awesome-copilot",
+      "path": "skills/webapp-testing/SKILL.md",
+      "aliases": [
+        "1000362065:skills/webapp-testing/SKILL.md",
+        "github/awesome-copilot:skills/webapp-testing/SKILL.md",
+        "lead:github/awesome-copilot:webapp-testing",
+        "lead:github/awesome-copilot:skills/webapp-testing/SKILL.md"
+      ]
+    },
+    {
+      "id": "20bbdc746890321b1a2bf0fb94510ffa787eb83e1d31e12ee04f02908a470c5b",
+      "kind": "content-changed",
+      "key": "1273427276:skills/security-audit/SKILL.md",
+      "priority": "medium",
+      "source": "discovery:skills-sh",
+      "name": "security-audit",
+      "url": "https://github.com/cloudflare/security-audit-skill/blob/b76cf16b6b6b9d386f37ca15dbc8b4d292c9a7f6/skills/security-audit/SKILL.md",
+      "observedAt": "2026-12-10T22:02:44.705Z",
+      "detail": "Content changed; semantic significance requires review.",
+      "approved": false,
+      "repo": "cloudflare/security-audit-skill",
+      "path": "skills/security-audit/SKILL.md",
+      "aliases": [
+        "1273427276:skills/security-audit/SKILL.md",
+        "cloudflare/security-audit-skill:skills/security-audit/SKILL.md",
+        "lead:cloudflare/security-audit-skill:security-audit",
+        "lead:cloudflare/security-audit-skill:skills/security-audit/SKILL.md"
+      ]
+    },
+    {
+      "id": "01d8979593f18ed34eef73902fdd0683de522bc95dee5a3ce4fb12ebc172991a",
+      "kind": "content-changed",
+      "key": "1183325896:skills/review-animations/SKILL.md",
+      "priority": "medium",
+      "source": "discovery:skills-sh",
+      "name": "review-animations",
+      "url": "https://github.com/emilkowalski/skills/blob/8191efe18fc813cc77854c0b7dc10960d18130fa/skills/review-animations/SKILL.md",
+      "observedAt": "2026-12-10T22:02:44.705Z",
+      "detail": "Content changed; semantic significance requires review.",
+      "approved": false,
+      "repo": "emilkowalski/skills",
+      "path": "skills/review-animations/SKILL.md",
+      "aliases": [
+        "1183325896:skills/review-animations/SKILL.md",
+        "emilkowalski/skills:skills/review-animations/SKILL.md",
+        "lead:emilkowalski/skills:review-animations",
+        "lead:emilkowalski/skills:skills/review-animations/SKILL.md"
+      ]
+    },
+    {
+      "id": "1efc9894ba598cf26d3c930805b8de9488f4d2c1bbb3050350cc6368dc087590",
+      "kind": "pin-updated",
+      "key": "pin:domain-modeling",
+      "name": "domain-modeling",
+      "priority": "medium",
+      "approved": true,
+      "observedAt": "2026-12-10T22:02:44.705Z",
+      "source": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "detail": "Revert #1577; out-of-scope entry for when docs land relative to code (#1578)"
+    },
+    {
       "id": "78f379e16d0d8336f4c81919a6d682da94ec8d1c5419e216c315f71145e37927",
       "kind": "new",
       "key": "lead:5d280e336002f9a292f9f9fb6e2e233f7b9859a93b9fd52d622bc4cf46bdad72",
@@ -19964,163 +20116,6 @@
         "site/evlog.dev:analyze-logs",
         "lead:site/evlog.dev:analyze-logs"
       ]
-    },
-    {
-      "id": "adeb0a82233eb1db36acdcca76c0803eebf77b651a637b201805cc997422d5d6",
-      "kind": "new",
-      "key": "lead:3336e9cae4981c3e6417192174b216508334386616dd69d9628809f9a092e9ed",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "build-audit-logs",
-      "url": "https://skills.sh/site/evlog.dev/build-audit-logs",
-      "observedAt": "2026-12-08T17:45:59.658Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "site/evlog.dev",
-      "path": null,
-      "aliases": [
-        "lead:3336e9cae4981c3e6417192174b216508334386616dd69d9628809f9a092e9ed",
-        "site/evlog.dev:build-audit-logs",
-        "lead:site/evlog.dev:build-audit-logs"
-      ]
-    },
-    {
-      "id": "e9d368e44e1be06cafddd6c33e3d793e549fc213c2e76e5ac093aafe196d1cdf",
-      "kind": "new",
-      "key": "lead:c500a11376aaa4036bd8e0c080dc38be2bb40268ba011ed146416f262ff583db",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "firebase-ai-logic-basics",
-      "url": "https://skills.sh/firebase/agent-skills/firebase-ai-logic-basics",
-      "observedAt": "2026-12-08T17:45:59.658Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "firebase/agent-skills",
-      "path": null,
-      "aliases": [
-        "lead:c500a11376aaa4036bd8e0c080dc38be2bb40268ba011ed146416f262ff583db",
-        "firebase/agent-skills:firebase-ai-logic-basics",
-        "lead:firebase/agent-skills:firebase-ai-logic-basics"
-      ]
-    },
-    {
-      "id": "cc4e8d0c883700fe5f8e7c45f4dbc244fcd65ba9e769847c39f622006c50cdef",
-      "kind": "new",
-      "key": "lead:ff733b1e550fa77c62652d971227288d04ed7c1c01a773ea6b66f1e6a3da377a",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "recipe-create-feedback-form",
-      "url": "https://skills.sh/googleworkspace/cli/recipe-create-feedback-form",
-      "observedAt": "2026-12-08T17:45:59.658Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "googleworkspace/cli",
-      "path": null,
-      "aliases": [
-        "lead:ff733b1e550fa77c62652d971227288d04ed7c1c01a773ea6b66f1e6a3da377a",
-        "googleworkspace/cli:recipe-create-feedback-form",
-        "lead:googleworkspace/cli:recipe-create-feedback-form"
-      ]
-    },
-    {
-      "id": "de7ea4ba87b0515df4d03d95df46451fbe3744c310faf87939d780faed48a768",
-      "kind": "new",
-      "key": "1032808806:skills/api-security-testing/SKILL.md",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "api-security-testing",
-      "url": "https://github.com/usestrix/strix/blob/3ff18754375a68d5dc8a9898a169a52d39702498/skills/api-security-testing/SKILL.md",
-      "observedAt": "2026-12-09T20:05:02.590Z",
-      "detail": "",
-      "approved": false,
-      "repo": "usestrix/strix",
-      "path": "skills/api-security-testing/SKILL.md",
-      "aliases": [
-        "1032808806:skills/api-security-testing/SKILL.md",
-        "usestrix/strix:skills/api-security-testing/SKILL.md",
-        "lead:usestrix/strix:api-security-testing",
-        "lead:usestrix/strix:skills/api-security-testing/SKILL.md"
-      ]
-    },
-    {
-      "id": "9e1db22cf738910424099bd0c26cd3501344a9615667dbd89cc9fce7584932b0",
-      "kind": "new",
-      "key": "1136588929:skills/bmad-tea-teach-me-testing/SKILL.md",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "bmad-tea-teach-me-testing",
-      "url": "https://github.com/bmad-code-org/bmad-method-test-architecture-enterprise/blob/bd8a25f701103bd2e4804068477f20ce35aa2599/skills/bmad-tea-teach-me-testing/SKILL.md",
-      "observedAt": "2026-12-09T20:05:02.590Z",
-      "detail": "",
-      "approved": false,
-      "repo": "bmad-code-org/bmad-method-test-architecture-enterprise",
-      "path": "skills/bmad-tea-teach-me-testing/SKILL.md",
-      "aliases": [
-        "1136588929:skills/bmad-tea-teach-me-testing/SKILL.md",
-        "bmad-code-org/bmad-method-test-architecture-enterprise:skills/bmad-tea-teach-me-testing/SKILL.md",
-        "lead:bmad-code-org/bmad-method-test-architecture-enterprise:bmad-tea-teach-me-testing",
-        "lead:bmad-code-org/bmad-method-test-architecture-enterprise:skills/bmad-tea-teach-me-testing/SKILL.md"
-      ]
-    },
-    {
-      "id": "192a827190e496c0b1aa17ebe10ba814e096e60536ee7f9d85723141922c1d6f",
-      "kind": "new",
-      "key": "1032808806:skills/find-security-vulnerabilities-in-code/SKILL.md",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "find-security-vulnerabilities-in-code",
-      "url": "https://github.com/usestrix/strix/blob/3ff18754375a68d5dc8a9898a169a52d39702498/skills/find-security-vulnerabilities-in-code/SKILL.md",
-      "observedAt": "2026-12-09T20:05:02.590Z",
-      "detail": "",
-      "approved": false,
-      "repo": "usestrix/strix",
-      "path": "skills/find-security-vulnerabilities-in-code/SKILL.md",
-      "aliases": [
-        "1032808806:skills/find-security-vulnerabilities-in-code/SKILL.md",
-        "usestrix/strix:skills/find-security-vulnerabilities-in-code/SKILL.md",
-        "lead:usestrix/strix:find-security-vulnerabilities-in-code",
-        "lead:usestrix/strix:skills/find-security-vulnerabilities-in-code/SKILL.md"
-      ]
-    },
-    {
-      "id": "77c698a10763d388f2c2190f4789eb831a5e22060ea1adb4a5ebe9b90deab350",
-      "kind": "new",
-      "key": "1032808806:skills/penetration-testing-with-strix/SKILL.md",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "penetration-testing-with-strix",
-      "url": "https://github.com/usestrix/strix/blob/3ff18754375a68d5dc8a9898a169a52d39702498/skills/penetration-testing-with-strix/SKILL.md",
-      "observedAt": "2026-12-09T20:05:02.590Z",
-      "detail": "",
-      "approved": false,
-      "repo": "usestrix/strix",
-      "path": "skills/penetration-testing-with-strix/SKILL.md",
-      "aliases": [
-        "1032808806:skills/penetration-testing-with-strix/SKILL.md",
-        "usestrix/strix:skills/penetration-testing-with-strix/SKILL.md",
-        "lead:usestrix/strix:penetration-testing-with-strix",
-        "lead:usestrix/strix:skills/penetration-testing-with-strix/SKILL.md"
-      ]
-    },
-    {
-      "id": "1de57925ff67c8f8ebf3ed7bdbebedb9071b37d699ebac08c80f5a6b5aff0bdd",
-      "kind": "new",
-      "key": "1032808806:skills/fix-security-vulnerabilities-with-strix/SKILL.md",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "fix-security-vulnerabilities-with-strix",
-      "url": "https://github.com/usestrix/strix/blob/3ff18754375a68d5dc8a9898a169a52d39702498/skills/fix-security-vulnerabilities-with-strix/SKILL.md",
-      "observedAt": "2026-12-09T20:05:02.590Z",
-      "detail": "",
-      "approved": false,
-      "repo": "usestrix/strix",
-      "path": "skills/fix-security-vulnerabilities-with-strix/SKILL.md",
-      "aliases": [
-        "1032808806:skills/fix-security-vulnerabilities-with-strix/SKILL.md",
-        "usestrix/strix:skills/fix-security-vulnerabilities-with-strix/SKILL.md",
-        "lead:usestrix/strix:fix-security-vulnerabilities-with-strix",
-        "lead:usestrix/strix:skills/fix-security-vulnerabilities-with-strix/SKILL.md"
-      ]
     }
   ],
   "notified": [
@@ -22086,11 +22081,11 @@
       "id": "domain-modeling",
       "repo": "mattpocock/skills",
       "pinned": "984a2c023c9fb42bb6ea40c70a652284a109dc05",
-      "latest": "64dedfb8f9e7fa11ecdac4d0a3d11f26feabb390",
+      "latest": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
       "status": "updated",
-      "aheadBy": 94,
-      "changedFiles": 122,
-      "note": "domain-modeling, setup: link to Fowler's bounded context page (#1551)"
+      "aheadBy": 108,
+      "changedFiles": 138,
+      "note": "Revert #1577; out-of-scope entry for when docs land relative to code (#1578)"
     },
     {
       "id": "codebase-design",
@@ -22297,11 +22292,6 @@
       "note": "pin already contains the latest path change"
     }
   ],
-  "httpCache": {
-    "https://skillsmp.com/robots.txt": {
-      "etag": "W/\"8c73f415167be0670d55a77249655bb2\"",
-      "body": "# SkillsMP - Search Friendly, Strict AI Training Protection\n\n# Advertising crawlers - full access\nUser-Agent: Mediapartners-Google\nUser-Agent: AdsBot-Google\nUser-Agent: GoogleAdSenseInfeed\nUser-Agent: Google-Display-Ads-Bot\nAllow: /\n\n# User-triggered AI assistants - allow on-demand public fetches, block private APIs\nUser-Agent: ChatGPT-User\nUser-Agent: Claude-User\nUser-Agent: Perplexity-User\nUser-Agent: ExaUser\nAllow: /\nAllow: /api/llms.txt\nDisallow: /api/github-contents\nDisallow: /api/\nDisallow: /auth/\nDisallow: /download/\nDisallow: /ar/download/\nDisallow: /de/download/\nDisallow: /en/download/\nDisallow: /es/download/\nDisallow: /fr/download/\nDisallow: /ja/download/\nDisallow: /ko/download/\nDisallow: /pt/download/\nDisallow: /zh/download/\n\n# AI search indexers - unprefixed pages and published Chinese community content\nUser-Agent: OAI-SearchBot\nUser-Agent: PerplexityBot\nUser-Agent: Claude-SearchBot\nUser-Agent: LinkupBot\nUser-Agent: KeenableBot\nAllow: /\nAllow: /api/llms.txt\nDisallow: /ar$\nDisallow: /ar?\nDisallow: /ar/\nDisallow: /de$\nDisallow: /de?\nDisallow: /de/\nDisallow: /en$\nDisallow: /en?\nDisallow: /en/\nDisallow: /es$\nDisallow: /es?\nDisallow: /es/\nDisallow: /fr$\nDisallow: /fr?\nDisallow: /fr/\nDisallow: /ja$\nDisallow: /ja?\nDisallow: /ja/\nDisallow: /ko$\nDisallow: /ko?\nDisallow: /ko/\nDisallow: /pt$\nDisallow: /pt?\nDisallow: /pt/\nDisallow: /zh$\nDisallow: /zh?\nDisallow: /zh/\n# The Chinese hub and Skill detail pages can have published Chinese editorials.\n# Skill metadata selects the canonical locale by publication for each detail.\nAllow: /zh/community$\nAllow: /zh/creators/*/*/\nDisallow: /zh/creators/*/*/*/\nDisallow: /zh/creators/*/*/*?\nDisallow: /community?\nDisallow: /api/github-contents\nDisallow: /api/\nDisallow: /auth/\nDisallow: /download/\nCrawl-delay: 5\n\n# AI training and bulk-harvesting crawlers - strictly disallowed\nUser-Agent: GPTBot\nUser-Agent: Reflectionbot\nUser-Agent: ClaudeBot\nUser-Agent: ExaSearchBot\nUser-Agent: anthropic-ai\nUser-Agent: Google-Extended\nUser-Agent: Applebot-Extended\nUser-Agent: Meta-ExternalAgent\nUser-Agent: Meta-ExternalFetcher\nUser-Agent: meta-webindexer\nUser-Agent: Amazonbot\nUser-Agent: Bytespider\nUser-Agent: ByteSpider\nUser-Agent: CCBot\nUser-Agent: cohere-ai\nUser-Agent: Diffbot\nUser-Agent: DeepSeekBot\nUser-Agent: PetalBot\nUser-Agent: Sogou web spider\nDisallow: /\n\n# General search engine crawlers\nUser-Agent: *\nAllow: /\nAllow: /api/llms.txt\nDisallow: /api/github-contents\nDisallow: /api/\nDisallow: /auth/\nDisallow: /download/\nDisallow: /ar/download/\nDisallow: /de/download/\nDisallow: /en/download/\nDisallow: /es/download/\nDisallow: /fr/download/\nDisallow: /ja/download/\nDisallow: /ko/download/\nDisallow: /pt/download/\nDisallow: /zh/download/\nCrawl-delay: 1\n\nContent-Signal: ai-train=no, search=yes, ai-input=no\n\nAgentmap: https://skillsmp.com/.well-known/ai-catalog.json\nSchemamap: https://skillsmp.com/schemamap.xml\nSitemap: https://skillsmp.com/sitemap.xml\n"
-    }
-  },
+  "httpCache": {},
   "issueNumber": 9
 }
