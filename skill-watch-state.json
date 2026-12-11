@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "scannedAt": "2026-12-10T22:02:44.705Z",
+  "scannedAt": "2026-12-11T22:57:23.989Z",
   "sources": {
     "upstream:mattpocock/skills": {
       "repository": "mattpocock/skills",
@@ -10890,6 +10890,188 @@
       "detail": "Revert #1577; out-of-scope entry for when docs land relative to code (#1578)"
     },
     {
+      "id": "ed93ec3d914b8a880c7332f3ceb30b40c936591abc20a6f3d31ee53fa554491c",
+      "kind": "content-changed",
+      "key": "1431830406:skills/full-stop/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:t3dotgg/tstack",
+      "name": "full-stop",
+      "url": "https://github.com/t3dotgg/tstack/blob/1b7c50ecfdd85154180fa0282a75a7f635ea451e/skills/full-stop/SKILL.md",
+      "observedAt": "2026-12-11T22:57:23.989Z",
+      "detail": "Content changed; semantic significance requires review.",
+      "approved": false,
+      "repo": "t3dotgg/tstack",
+      "path": "skills/full-stop/SKILL.md",
+      "aliases": [
+        "1431830406:skills/full-stop/SKILL.md",
+        "t3dotgg/tstack:skills/full-stop/SKILL.md",
+        "lead:t3dotgg/tstack:full-stop",
+        "lead:t3dotgg/tstack:skills/full-stop/SKILL.md"
+      ]
+    },
+    {
+      "id": "e9b7d95a568189820d6346c4fde974594cde52328a15f6eac50dcf7a596ca05d",
+      "kind": "content-changed",
+      "key": "1148788086:skills/engineering/tdd/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:mattpocock/skills",
+      "name": "tdd",
+      "url": "https://github.com/mattpocock/skills/blob/26fa27ad68141638ee4bc87a99b37dbca79a13da/skills/engineering/tdd/SKILL.md",
+      "observedAt": "2026-12-11T22:57:23.989Z",
+      "detail": "Content changed; semantic significance requires review.",
+      "approved": true,
+      "repo": "mattpocock/skills",
+      "path": "skills/engineering/tdd/SKILL.md",
+      "aliases": [
+        "1148788086:skills/engineering/tdd/SKILL.md",
+        "mattpocock/skills:skills/engineering/tdd/SKILL.md",
+        "lead:mattpocock/skills:tdd",
+        "lead:mattpocock/skills:skills/engineering/tdd/SKILL.md"
+      ]
+    },
+    {
+      "id": "53d0ddf961424ae73f27a9ddd017bdc252aeb7e08036d48f07c904c7bb9d830f",
+      "kind": "content-changed",
+      "key": "1112540808:skills/react-best-practices/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:vercel-labs/agent-skills",
+      "name": "vercel-react-best-practices",
+      "url": "https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/react-best-practices/SKILL.md",
+      "observedAt": "2026-12-11T22:57:23.989Z",
+      "detail": "Content changed; semantic significance requires review.",
+      "approved": true,
+      "repo": "vercel-labs/agent-skills",
+      "path": "skills/react-best-practices/SKILL.md",
+      "aliases": [
+        "1112540808:skills/react-best-practices/SKILL.md",
+        "vercel-labs/agent-skills:skills/react-best-practices/SKILL.md",
+        "lead:vercel-labs/agent-skills:vercel-react-best-practices",
+        "lead:vercel-labs/agent-skills:skills/react-best-practices/SKILL.md"
+      ]
+    },
+    {
+      "id": "17dfd17ba8b9b9d5adc681b2a47c63442243c248e8195930c44511838ce451c6",
+      "kind": "content-changed",
+      "key": "1112540808:skills/composition-patterns/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:vercel-labs/agent-skills",
+      "name": "vercel-composition-patterns",
+      "url": "https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/composition-patterns/SKILL.md",
+      "observedAt": "2026-12-11T22:57:23.989Z",
+      "detail": "Content changed; semantic significance requires review.",
+      "approved": false,
+      "repo": "vercel-labs/agent-skills",
+      "path": "skills/composition-patterns/SKILL.md",
+      "aliases": [
+        "1112540808:skills/composition-patterns/SKILL.md",
+        "vercel-labs/agent-skills:skills/composition-patterns/SKILL.md",
+        "lead:vercel-labs/agent-skills:vercel-composition-patterns",
+        "lead:vercel-labs/agent-skills:skills/composition-patterns/SKILL.md"
+      ]
+    },
+    {
+      "id": "b8cc4b89906f8cfe429e1b6686fdfa2d332bb9e1390637225933946d06cbfe10",
+      "kind": "content-changed",
+      "key": "1112540808:skills/react-native-skills/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:vercel-labs/agent-skills",
+      "name": "vercel-react-native-skills",
+      "url": "https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/react-native-skills/SKILL.md",
+      "observedAt": "2026-12-11T22:57:23.989Z",
+      "detail": "Content changed; semantic significance requires review.",
+      "approved": false,
+      "repo": "vercel-labs/agent-skills",
+      "path": "skills/react-native-skills/SKILL.md",
+      "aliases": [
+        "1112540808:skills/react-native-skills/SKILL.md",
+        "vercel-labs/agent-skills:skills/react-native-skills/SKILL.md",
+        "lead:vercel-labs/agent-skills:vercel-react-native-skills",
+        "lead:vercel-labs/agent-skills:skills/react-native-skills/SKILL.md"
+      ]
+    },
+    {
+      "id": "5f6761f8a3f496e11520332b356bd3ff008f1e2dc7edcc1f3c6dfff9f1355ba3",
+      "kind": "content-changed",
+      "key": "1112540808:skills/react-view-transitions/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:vercel-labs/agent-skills",
+      "name": "vercel-react-view-transitions",
+      "url": "https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/react-view-transitions/SKILL.md",
+      "observedAt": "2026-12-11T22:57:23.989Z",
+      "detail": "Content changed; semantic significance requires review.",
+      "approved": false,
+      "repo": "vercel-labs/agent-skills",
+      "path": "skills/react-view-transitions/SKILL.md",
+      "aliases": [
+        "1112540808:skills/react-view-transitions/SKILL.md",
+        "vercel-labs/agent-skills:skills/react-view-transitions/SKILL.md",
+        "lead:vercel-labs/agent-skills:vercel-react-view-transitions",
+        "lead:vercel-labs/agent-skills:skills/react-view-transitions/SKILL.md"
+      ]
+    },
+    {
+      "id": "1f71cb2aab645e00a922af4a7a7628bd95df8bfa3b67a090424ea060fcef0d1b",
+      "kind": "release",
+      "key": "release:1112540808:478154037",
+      "priority": "medium",
+      "source": "upstream:vercel-labs/agent-skills",
+      "name": "vercel-labs/agent-skills agent-skills-18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "url": "https://github.com/vercel-labs/agent-skills/releases/tag/agent-skills-18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "observedAt": "2026-12-11T22:57:23.989Z",
+      "detail": "Automated Agent Skills discovery release for 18e8440f8e9eebe072fe1617bf19af957e942a97.",
+      "approved": false,
+      "repo": "vercel-labs/agent-skills",
+      "path": null,
+      "aliases": [
+        "release:1112540808:478154037",
+        "vercel-labs/agent-skills:vercel-labs/agent-skills agent-skills-18e8440f8e9eebe072fe1617bf19af957e942a97",
+        "lead:vercel-labs/agent-skills:vercel-labs/agent-skills agent-skills-18e8440f8e9eebe072fe1617bf19af957e942a97"
+      ]
+    },
+    {
+      "id": "da36b14930055eaf12a168b75a1f274f800457c1a1b309a6a0cad7554acb65b1",
+      "kind": "removed",
+      "key": "1000362065:skills/sap-cloud-integration/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:github/awesome-copilot",
+      "name": "skills/sap-cloud-integration/SKILL.md",
+      "url": "https://github.com/github/awesome-copilot/blob/ddc1b0bf3722e2e08edf8178bf9a53b7b72f3268/skills/sap-cloud-integration/SKILL.md",
+      "observedAt": "2026-12-11T22:57:23.989Z",
+      "detail": "",
+      "approved": false,
+      "repo": "github/awesome-copilot",
+      "path": "skills/sap-cloud-integration/SKILL.md",
+      "aliases": [
+        "1000362065:skills/sap-cloud-integration/SKILL.md",
+        "github/awesome-copilot:skills/sap-cloud-integration/SKILL.md",
+        "lead:github/awesome-copilot:skills/sap-cloud-integration/SKILL.md"
+      ]
+    },
+    {
+      "id": "ff5ace9dc7f843ec577a4ef7cd8eba48e0cfc46c02de9ce6af34710d24510689",
+      "kind": "pin-updated",
+      "key": "pin:tdd",
+      "name": "tdd",
+      "priority": "medium",
+      "approved": true,
+      "observedAt": "2026-12-11T22:57:23.989Z",
+      "source": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "detail": "tdd: mock drift anti-pattern (#1580)"
+    },
+    {
+      "id": "e85838fcedaa0f3401fba96216696d20b448fb7f6186042f04e69e2edd9395f0",
+      "kind": "pin-updated",
+      "key": "pin:vercel-react-best-practices",
+      "name": "vercel-react-best-practices",
+      "priority": "medium",
+      "approved": true,
+      "observedAt": "2026-12-11T22:57:23.989Z",
+      "source": "vercel-labs/agent-skills",
+      "url": "https://github.com/vercel-labs/agent-skills",
+      "detail": "fix: Use REFERENCE.md files instead of AGENTS.md to not leak tokens (#388)"
+    },
+    {
       "id": "78f379e16d0d8336f4c81919a6d682da94ec8d1c5419e216c315f71145e37927",
       "kind": "new",
       "key": "lead:5d280e336002f9a292f9f9fb6e2e233f7b9859a93b9fd52d622bc4cf46bdad72",
@@ -19926,196 +20108,6 @@
         "matlab/matlab-agentic-toolkit:matlab-review-code",
         "lead:matlab/matlab-agentic-toolkit:matlab-review-code"
       ]
-    },
-    {
-      "id": "ac8a50a822fef2283307ad70056835f9cbdddf641b3e466b321cfd4ffc8d7adc",
-      "kind": "new",
-      "key": "lead:7817f0b70050d22ea4587d14b4cbba839b9493060fb158fe6e06cca753196b5e",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "programmable-flow-protection",
-      "url": "https://skills.sh/cloudflare/skills/programmable-flow-protection",
-      "observedAt": "2026-12-08T17:45:59.658Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "cloudflare/skills",
-      "path": null,
-      "aliases": [
-        "lead:7817f0b70050d22ea4587d14b4cbba839b9493060fb158fe6e06cca753196b5e",
-        "cloudflare/skills:programmable-flow-protection",
-        "lead:cloudflare/skills:programmable-flow-protection"
-      ]
-    },
-    {
-      "id": "873db6e26a7ac482511289e5bac33df1888ecb83bfaf0cf8f364422b8c58808d",
-      "kind": "rising",
-      "key": "lead:7817f0b70050d22ea4587d14b4cbba839b9493060fb158fe6e06cca753196b5e",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "programmable-flow-protection",
-      "url": "https://skills.sh/cloudflare/skills/programmable-flow-protection",
-      "observedAt": "2026-12-08T17:45:59.658Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "cloudflare/skills",
-      "path": null,
-      "aliases": [
-        "lead:7817f0b70050d22ea4587d14b4cbba839b9493060fb158fe6e06cca753196b5e",
-        "cloudflare/skills:programmable-flow-protection",
-        "lead:cloudflare/skills:programmable-flow-protection"
-      ]
-    },
-    {
-      "id": "c2290d0db8949188cc51b2742d333dcca2c2f2ef95e7138afea319af476c7310",
-      "kind": "new",
-      "key": "lead:0f921b863e0b50f1d54b905aa5c937e8ea72a698bd4501326de6c0238558fe60",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "viewport-audit",
-      "url": "https://skills.sh/jakubkrehel/skills/viewport-audit",
-      "observedAt": "2026-12-08T17:45:59.658Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "jakubkrehel/skills",
-      "path": null,
-      "aliases": [
-        "lead:0f921b863e0b50f1d54b905aa5c937e8ea72a698bd4501326de6c0238558fe60",
-        "jakubkrehel/skills:viewport-audit",
-        "lead:jakubkrehel/skills:viewport-audit"
-      ]
-    },
-    {
-      "id": "6f4ecd6c5b861468ad43c4d67a42998ec128a60cb405a9d379f059232d815c2d",
-      "kind": "rising",
-      "key": "lead:0f921b863e0b50f1d54b905aa5c937e8ea72a698bd4501326de6c0238558fe60",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "viewport-audit",
-      "url": "https://skills.sh/jakubkrehel/skills/viewport-audit",
-      "observedAt": "2026-12-08T17:45:59.658Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "jakubkrehel/skills",
-      "path": null,
-      "aliases": [
-        "lead:0f921b863e0b50f1d54b905aa5c937e8ea72a698bd4501326de6c0238558fe60",
-        "jakubkrehel/skills:viewport-audit",
-        "lead:jakubkrehel/skills:viewport-audit"
-      ]
-    },
-    {
-      "id": "8f4cd3e6b923f1a814c7f0bcea6907381ce4ab595318a14ac6e4f0d94f4c1380",
-      "kind": "new",
-      "key": "lead:bb2d0c2756df4a728952a7b68e091de5912392fb8afe778050c4b8883d90dc29",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "deepline-feedback",
-      "url": "https://skills.sh/site/code.deepline.com/deepline-feedback",
-      "observedAt": "2026-12-08T17:45:59.658Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "site/code.deepline.com",
-      "path": null,
-      "aliases": [
-        "lead:bb2d0c2756df4a728952a7b68e091de5912392fb8afe778050c4b8883d90dc29",
-        "site/code.deepline.com:deepline-feedback",
-        "lead:site/code.deepline.com:deepline-feedback"
-      ]
-    },
-    {
-      "id": "4285fba752ad8b178db0a43c3376e1e091d2ca4abcf60d1af3c1b651cf478838",
-      "kind": "rising",
-      "key": "lead:bb2d0c2756df4a728952a7b68e091de5912392fb8afe778050c4b8883d90dc29",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "deepline-feedback",
-      "url": "https://skills.sh/site/code.deepline.com/deepline-feedback",
-      "observedAt": "2026-12-08T17:45:59.658Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "site/code.deepline.com",
-      "path": null,
-      "aliases": [
-        "lead:bb2d0c2756df4a728952a7b68e091de5912392fb8afe778050c4b8883d90dc29",
-        "site/code.deepline.com:deepline-feedback",
-        "lead:site/code.deepline.com:deepline-feedback"
-      ]
-    },
-    {
-      "id": "ab440fa474aeb7b3589bd9f929ba130d96aea559771a973b494e28a593268b1d",
-      "kind": "new",
-      "key": "lead:0581764b707ef372ba4333962fbfd02e8b2a275c8793e5cab7536c8226ed593f",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "remotion-render",
-      "url": "https://skills.sh/remotion-dev/skills/remotion-render",
-      "observedAt": "2026-12-08T17:45:59.658Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "remotion-dev/skills",
-      "path": null,
-      "aliases": [
-        "lead:0581764b707ef372ba4333962fbfd02e8b2a275c8793e5cab7536c8226ed593f",
-        "remotion-dev/skills:remotion-render",
-        "lead:remotion-dev/skills:remotion-render"
-      ]
-    },
-    {
-      "id": "eb3e5cdeee39414d09960428fe471ff8b55bd4e4917de7d01eabfc8fa6275fde",
-      "kind": "new",
-      "key": "lead:295c28e354b83a1d7a3c5f5774b3dddf80acb3752654917eb12c0957c517d23e",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "k2f-worksheet",
-      "url": "https://skills.sh/suzheng/k2f/k2f-worksheet",
-      "observedAt": "2026-12-08T17:45:59.658Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "suzheng/k2f",
-      "path": null,
-      "aliases": [
-        "lead:295c28e354b83a1d7a3c5f5774b3dddf80acb3752654917eb12c0957c517d23e",
-        "suzheng/k2f:k2f-worksheet",
-        "lead:suzheng/k2f:k2f-worksheet"
-      ]
-    },
-    {
-      "id": "28452157b41fec699564abd8e2087bb00acc7c368ace84ed2d79b4bc1a0aa241",
-      "kind": "new",
-      "key": "lead:40c4390242987b24b6f3275206a9bd0507379c23d42a61388786af4625fa549f",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "k2f-exam-paper",
-      "url": "https://skills.sh/suzheng/k2f/k2f-exam-paper",
-      "observedAt": "2026-12-08T17:45:59.658Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "suzheng/k2f",
-      "path": null,
-      "aliases": [
-        "lead:40c4390242987b24b6f3275206a9bd0507379c23d42a61388786af4625fa549f",
-        "suzheng/k2f:k2f-exam-paper",
-        "lead:suzheng/k2f:k2f-exam-paper"
-      ]
-    },
-    {
-      "id": "f563f8e731d9f7a23eaba546fcb2f1fcac644200ae5c836291c10dfc05d30879",
-      "kind": "new",
-      "key": "lead:f51ae7567f31223325668b6213d5437168d26ed268e2786441257d730f90fde5",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "analyze-logs",
-      "url": "https://skills.sh/site/evlog.dev/analyze-logs",
-      "observedAt": "2026-12-08T17:45:59.658Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "site/evlog.dev",
-      "path": null,
-      "aliases": [
-        "lead:f51ae7567f31223325668b6213d5437168d26ed268e2786441257d730f90fde5",
-        "site/evlog.dev:analyze-logs",
-        "lead:site/evlog.dev:analyze-logs"
-      ]
     }
   ],
   "notified": [
@@ -22111,9 +22103,11 @@
       "id": "tdd",
       "repo": "mattpocock/skills",
       "pinned": "5beb35b040e3de97e54fa9e386d7e42d15c295c2",
-      "latest": "3f599139104dfceabc7754eeb91319802f85e042",
-      "status": "current",
-      "note": "pin already contains the latest path change"
+      "latest": "5bcbabacf49c8158152a05ce361e0b5b846dd888",
+      "status": "updated",
+      "aheadBy": 57,
+      "changedFiles": 119,
+      "note": "tdd: mock drift anti-pattern (#1580)"
     },
     {
       "id": "diagnosing-bugs",
@@ -22227,9 +22221,11 @@
       "id": "vercel-react-best-practices",
       "repo": "vercel-labs/agent-skills",
       "pinned": "063bee94c3f4df8453406c830b0a7df0f2860278",
-      "latest": "dc8367e6f91c022d83361f03c3313fa05e848ee5",
-      "status": "current",
-      "note": "pin already contains the latest path change"
+      "latest": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "status": "updated",
+      "aheadBy": 10,
+      "changedFiles": 25,
+      "note": "fix: Use REFERENCE.md files instead of AGENTS.md to not leak tokens (#388)"
     },
     {
       "id": "poka-yoke",
@@ -22292,6 +22288,11 @@
       "note": "pin already contains the latest path change"
     }
   ],
-  "httpCache": {},
+  "httpCache": {
+    "https://skillsmp.com/robots.txt": {
+      "etag": "W/\"8c73f415167be0670d55a77249655bb2\"",
+      "body": "# SkillsMP - Search Friendly, Strict AI Training Protection\n\n# Advertising crawlers - full access\nUser-Agent: Mediapartners-Google\nUser-Agent: AdsBot-Google\nUser-Agent: GoogleAdSenseInfeed\nUser-Agent: Google-Display-Ads-Bot\nAllow: /\n\n# User-triggered AI assistants - allow on-demand public fetches, block private APIs\nUser-Agent: ChatGPT-User\nUser-Agent: Claude-User\nUser-Agent: Perplexity-User\nUser-Agent: ExaUser\nAllow: /\nAllow: /api/llms.txt\nDisallow: /api/github-contents\nDisallow: /api/\nDisallow: /auth/\nDisallow: /download/\nDisallow: /ar/download/\nDisallow: /de/download/\nDisallow: /en/download/\nDisallow: /es/download/\nDisallow: /fr/download/\nDisallow: /ja/download/\nDisallow: /ko/download/\nDisallow: /pt/download/\nDisallow: /zh/download/\n\n# AI search indexers - unprefixed pages and published Chinese community content\nUser-Agent: OAI-SearchBot\nUser-Agent: PerplexityBot\nUser-Agent: Claude-SearchBot\nUser-Agent: LinkupBot\nUser-Agent: KeenableBot\nAllow: /\nAllow: /api/llms.txt\nDisallow: /ar$\nDisallow: /ar?\nDisallow: /ar/\nDisallow: /de$\nDisallow: /de?\nDisallow: /de/\nDisallow: /en$\nDisallow: /en?\nDisallow: /en/\nDisallow: /es$\nDisallow: /es?\nDisallow: /es/\nDisallow: /fr$\nDisallow: /fr?\nDisallow: /fr/\nDisallow: /ja$\nDisallow: /ja?\nDisallow: /ja/\nDisallow: /ko$\nDisallow: /ko?\nDisallow: /ko/\nDisallow: /pt$\nDisallow: /pt?\nDisallow: /pt/\nDisallow: /zh$\nDisallow: /zh?\nDisallow: /zh/\n# The Chinese hub and Skill detail pages can have published Chinese editorials.\n# Skill metadata selects the canonical locale by publication for each detail.\nAllow: /zh/community$\nAllow: /zh/creators/*/*/\nDisallow: /zh/creators/*/*/*/\nDisallow: /zh/creators/*/*/*?\nDisallow: /community?\nDisallow: /api/github-contents\nDisallow: /api/\nDisallow: /auth/\nDisallow: /download/\nCrawl-delay: 5\n\n# AI training and bulk-harvesting crawlers - strictly disallowed\nUser-Agent: GPTBot\nUser-Agent: Reflectionbot\nUser-Agent: ClaudeBot\nUser-Agent: ExaSearchBot\nUser-Agent: anthropic-ai\nUser-Agent: Google-Extended\nUser-Agent: Applebot-Extended\nUser-Agent: Meta-ExternalAgent\nUser-Agent: Meta-ExternalFetcher\nUser-Agent: meta-webindexer\nUser-Agent: Amazonbot\nUser-Agent: Bytespider\nUser-Agent: ByteSpider\nUser-Agent: CCBot\nUser-Agent: cohere-ai\nUser-Agent: Diffbot\nUser-Agent: DeepSeekBot\nUser-Agent: PetalBot\nUser-Agent: Sogou web spider\nDisallow: /\n\n# General search engine crawlers\nUser-Agent: *\nAllow: /\nAllow: /api/llms.txt\nDisallow: /api/github-contents\nDisallow: /api/\nDisallow: /auth/\nDisallow: /download/\nDisallow: /ar/download/\nDisallow: /de/download/\nDisallow: /en/download/\nDisallow: /es/download/\nDisallow: /fr/download/\nDisallow: /ja/download/\nDisallow: /ko/download/\nDisallow: /pt/download/\nDisallow: /zh/download/\nCrawl-delay: 1\n\nContent-Signal: ai-train=no, search=yes, ai-input=no\n\nAgentmap: https://skillsmp.com/.well-known/ai-catalog.json\nSchemamap: https://skillsmp.com/schemamap.xml\nSitemap: https://skillsmp.com/sitemap.xml\n"
+    }
+  },
   "issueNumber": 9
 }
