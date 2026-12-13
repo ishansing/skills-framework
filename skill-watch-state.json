@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "scannedAt": "2026-12-12T21:41:58.633Z",
+  "scannedAt": "2026-12-13T20:59:34.074Z",
   "sources": {
     "upstream:mattpocock/skills": {
       "repository": "mattpocock/skills",
@@ -11311,6 +11311,46 @@
       ]
     },
     {
+      "id": "eb49a13ab925b3f14b82ac9c16219e83fb6c6fcff02aacca69347c630e1374ef",
+      "kind": "content-changed",
+      "key": "1148788086:skills/engineering/setup-matt-pocock-skills/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:mattpocock/skills",
+      "name": "setup-matt-pocock-skills",
+      "url": "https://github.com/mattpocock/skills/blob/dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf/skills/engineering/setup-matt-pocock-skills/SKILL.md",
+      "observedAt": "2026-12-13T20:59:34.074Z",
+      "detail": "Content changed; semantic significance requires review.",
+      "approved": false,
+      "repo": "mattpocock/skills",
+      "path": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
+      "aliases": [
+        "1148788086:skills/engineering/setup-matt-pocock-skills/SKILL.md",
+        "mattpocock/skills:skills/engineering/setup-matt-pocock-skills/SKILL.md",
+        "lead:mattpocock/skills:setup-matt-pocock-skills",
+        "lead:mattpocock/skills:skills/engineering/setup-matt-pocock-skills/SKILL.md"
+      ]
+    },
+    {
+      "id": "d4fd342bf8bd87ef1680f9dc06a5121920e9a2c5e8728f7a2ea1f0373e16f5e4",
+      "kind": "content-changed",
+      "key": "1183325896:skills/review-animations/SKILL.md",
+      "priority": "medium",
+      "source": "discovery:skills-sh",
+      "name": "review-animations",
+      "url": "https://github.com/emilkowalski/skills/blob/8660acef2380863cd8a6f40febd208e4f396d0d2/skills/review-animations/SKILL.md",
+      "observedAt": "2026-12-13T20:59:34.074Z",
+      "detail": "Content changed; semantic significance requires review.",
+      "approved": false,
+      "repo": "emilkowalski/skills",
+      "path": "skills/review-animations/SKILL.md",
+      "aliases": [
+        "1183325896:skills/review-animations/SKILL.md",
+        "emilkowalski/skills:skills/review-animations/SKILL.md",
+        "lead:emilkowalski/skills:review-animations",
+        "lead:emilkowalski/skills:skills/review-animations/SKILL.md"
+      ]
+    },
+    {
       "id": "78f379e16d0d8336f4c81919a6d682da94ec8d1c5419e216c315f71145e37927",
       "kind": "new",
       "key": "lead:5d280e336002f9a292f9f9fb6e2e233f7b9859a93b9fd52d622bc4cf46bdad72",
@@ -20074,46 +20114,6 @@
         "lllllllama/rigorpilot-skills:analyze-project",
         "lead:lllllllama/rigorpilot-skills:analyze-project"
       ]
-    },
-    {
-      "id": "59fb75d1fb84927c1814922467de55e4db0c2bc06b9413a09584e42a7dfc31d1",
-      "kind": "new",
-      "key": "1107189962:skills/sf-ai-agentscript/SKILL.md",
-      "priority": "low",
-      "source": "discovery:awesomeskill",
-      "name": "sf-ai-agentscript",
-      "url": "https://github.com/Jaganpro/sf-skills/blob/53c9956c4279f8e9abda51164a3e9444811f0e8e/skills/sf-ai-agentscript/SKILL.md",
-      "observedAt": "2026-12-08T17:45:59.658Z",
-      "detail": "",
-      "approved": false,
-      "repo": "Jaganpro/sf-skills",
-      "path": "skills/sf-ai-agentscript/SKILL.md",
-      "aliases": [
-        "1107189962:skills/sf-ai-agentscript/SKILL.md",
-        "jaganpro/sf-skills:skills/sf-ai-agentscript/SKILL.md",
-        "lead:jaganpro/sf-skills:sf-ai-agentscript",
-        "lead:jaganpro/sf-skills:skills/sf-ai-agentscript/SKILL.md"
-      ]
-    },
-    {
-      "id": "89cee5deecac4b18cc36c1ed04c376fbe54227f7b08543cf3869f45a3842f186",
-      "kind": "new",
-      "key": "1345139321:agentic-security/pipeline/agentic-sdlc-controls/SKILL.md",
-      "priority": "low",
-      "source": "discovery:awesomeskill",
-      "name": "agentic-sdlc-controls",
-      "url": "https://github.com/securityskills/skills/blob/b2b6b5200ee91a249816df209a0b89ff01ae450a/agentic-security/pipeline/agentic-sdlc-controls/SKILL.md",
-      "observedAt": "2026-12-08T17:45:59.658Z",
-      "detail": "",
-      "approved": false,
-      "repo": "securityskills/skills",
-      "path": "agentic-security/pipeline/agentic-sdlc-controls/SKILL.md",
-      "aliases": [
-        "1345139321:agentic-security/pipeline/agentic-sdlc-controls/SKILL.md",
-        "securityskills/skills:agentic-security/pipeline/agentic-sdlc-controls/SKILL.md",
-        "lead:securityskills/skills:agentic-sdlc-controls",
-        "lead:securityskills/skills:agentic-security/pipeline/agentic-sdlc-controls/SKILL.md"
-      ]
     }
   ],
   "notified": [
@@ -22294,6 +22294,11 @@
       "note": "pin already contains the latest path change"
     }
   ],
-  "httpCache": {},
+  "httpCache": {
+    "https://skillsmp.com/robots.txt": {
+      "etag": "W/\"8c73f415167be0670d55a77249655bb2\"",
+      "body": "# SkillsMP - Search Friendly, Strict AI Training Protection\n\n# Advertising crawlers - full access\nUser-Agent: Mediapartners-Google\nUser-Agent: AdsBot-Google\nUser-Agent: GoogleAdSenseInfeed\nUser-Agent: Google-Display-Ads-Bot\nAllow: /\n\n# User-triggered AI assistants - allow on-demand public fetches, block private APIs\nUser-Agent: ChatGPT-User\nUser-Agent: Claude-User\nUser-Agent: Perplexity-User\nUser-Agent: ExaUser\nAllow: /\nAllow: /api/llms.txt\nDisallow: /api/github-contents\nDisallow: /api/\nDisallow: /auth/\nDisallow: /download/\nDisallow: /ar/download/\nDisallow: /de/download/\nDisallow: /en/download/\nDisallow: /es/download/\nDisallow: /fr/download/\nDisallow: /ja/download/\nDisallow: /ko/download/\nDisallow: /pt/download/\nDisallow: /zh/download/\n\n# AI search indexers - unprefixed pages and published Chinese community content\nUser-Agent: OAI-SearchBot\nUser-Agent: PerplexityBot\nUser-Agent: Claude-SearchBot\nUser-Agent: LinkupBot\nUser-Agent: KeenableBot\nAllow: /\nAllow: /api/llms.txt\nDisallow: /ar$\nDisallow: /ar?\nDisallow: /ar/\nDisallow: /de$\nDisallow: /de?\nDisallow: /de/\nDisallow: /en$\nDisallow: /en?\nDisallow: /en/\nDisallow: /es$\nDisallow: /es?\nDisallow: /es/\nDisallow: /fr$\nDisallow: /fr?\nDisallow: /fr/\nDisallow: /ja$\nDisallow: /ja?\nDisallow: /ja/\nDisallow: /ko$\nDisallow: /ko?\nDisallow: /ko/\nDisallow: /pt$\nDisallow: /pt?\nDisallow: /pt/\nDisallow: /zh$\nDisallow: /zh?\nDisallow: /zh/\n# The Chinese hub and Skill detail pages can have published Chinese editorials.\n# Skill metadata selects the canonical locale by publication for each detail.\nAllow: /zh/community$\nAllow: /zh/creators/*/*/\nDisallow: /zh/creators/*/*/*/\nDisallow: /zh/creators/*/*/*?\nDisallow: /community?\nDisallow: /api/github-contents\nDisallow: /api/\nDisallow: /auth/\nDisallow: /download/\nCrawl-delay: 5\n\n# AI training and bulk-harvesting crawlers - strictly disallowed\nUser-Agent: GPTBot\nUser-Agent: Reflectionbot\nUser-Agent: ClaudeBot\nUser-Agent: ExaSearchBot\nUser-Agent: anthropic-ai\nUser-Agent: Google-Extended\nUser-Agent: Applebot-Extended\nUser-Agent: Meta-ExternalAgent\nUser-Agent: Meta-ExternalFetcher\nUser-Agent: meta-webindexer\nUser-Agent: Amazonbot\nUser-Agent: Bytespider\nUser-Agent: ByteSpider\nUser-Agent: CCBot\nUser-Agent: cohere-ai\nUser-Agent: Diffbot\nUser-Agent: DeepSeekBot\nUser-Agent: PetalBot\nUser-Agent: Sogou web spider\nDisallow: /\n\n# General search engine crawlers\nUser-Agent: *\nAllow: /\nAllow: /api/llms.txt\nDisallow: /api/github-contents\nDisallow: /api/\nDisallow: /auth/\nDisallow: /download/\nDisallow: /ar/download/\nDisallow: /de/download/\nDisallow: /en/download/\nDisallow: /es/download/\nDisallow: /fr/download/\nDisallow: /ja/download/\nDisallow: /ko/download/\nDisallow: /pt/download/\nDisallow: /zh/download/\nCrawl-delay: 1\n\nContent-Signal: ai-train=no, search=yes, ai-input=no\n\nAgentmap: https://skillsmp.com/.well-known/ai-catalog.json\nSchemamap: https://skillsmp.com/schemamap.xml\nSitemap: https://skillsmp.com/sitemap.xml\n"
+    }
+  },
   "issueNumber": 9
 }
