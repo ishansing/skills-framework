@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "scannedAt": "2026-12-15T00:47:07.946Z",
+  "scannedAt": "2026-12-16T01:58:28.395Z",
   "sources": {
     "upstream:mattpocock/skills": {
       "repository": "mattpocock/skills",
@@ -11706,6 +11706,86 @@
       "detail": "code-review: drop the 400-word cap on sub-agent reports (#1605)"
     },
     {
+      "id": "6fba2940c31324b3d900c3ace5d1287766c2206d4fd2e753c6a8db7ce1d59cac",
+      "kind": "content-changed",
+      "key": "1148788086:skills/engineering/implement/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:mattpocock/skills",
+      "name": "implement",
+      "url": "https://github.com/mattpocock/skills/blob/4cf254eb8ad1036500595515332f8b3030c25cce/skills/engineering/implement/SKILL.md",
+      "observedAt": "2026-12-16T01:58:28.395Z",
+      "detail": "Content changed; semantic significance requires review.",
+      "approved": false,
+      "repo": "mattpocock/skills",
+      "path": "skills/engineering/implement/SKILL.md",
+      "aliases": [
+        "1148788086:skills/engineering/implement/SKILL.md",
+        "mattpocock/skills:skills/engineering/implement/SKILL.md",
+        "lead:mattpocock/skills:implement",
+        "lead:mattpocock/skills:skills/engineering/implement/SKILL.md"
+      ]
+    },
+    {
+      "id": "43489719a0bccf570783ba281d3accf6be7dafdf980f1d7ebf0767bb2b9a0c04",
+      "kind": "new",
+      "key": "1148788086:skills/in-progress/ea/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:mattpocock/skills",
+      "name": "ea",
+      "url": "https://github.com/mattpocock/skills/blob/4cf254eb8ad1036500595515332f8b3030c25cce/skills/in-progress/ea/SKILL.md",
+      "observedAt": "2026-12-16T01:58:28.395Z",
+      "detail": "",
+      "approved": false,
+      "repo": "mattpocock/skills",
+      "path": "skills/in-progress/ea/SKILL.md",
+      "aliases": [
+        "1148788086:skills/in-progress/ea/SKILL.md",
+        "mattpocock/skills:skills/in-progress/ea/SKILL.md",
+        "lead:mattpocock/skills:ea",
+        "lead:mattpocock/skills:skills/in-progress/ea/SKILL.md"
+      ]
+    },
+    {
+      "id": "32dc4da9c07aa035a37aee190bfd2549a62f173dcbb2f225fb88212798922717",
+      "kind": "removed",
+      "key": "1148788086:skills/in-progress/chief-of-staff/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:mattpocock/skills",
+      "name": "chief-of-staff",
+      "url": "https://github.com/mattpocock/skills/blob/9169c92c5e536f285f006f878095963b4afc675e/skills/in-progress/chief-of-staff/SKILL.md",
+      "observedAt": "2026-12-16T01:58:28.395Z",
+      "detail": "",
+      "approved": false,
+      "repo": "mattpocock/skills",
+      "path": "skills/in-progress/chief-of-staff/SKILL.md",
+      "aliases": [
+        "1148788086:skills/in-progress/chief-of-staff/SKILL.md",
+        "mattpocock/skills:skills/in-progress/chief-of-staff/SKILL.md",
+        "lead:mattpocock/skills:chief-of-staff",
+        "lead:mattpocock/skills:skills/in-progress/chief-of-staff/SKILL.md"
+      ]
+    },
+    {
+      "id": "27321e35faeb13f6713627753c2e0f13dae88945ce05a3b484aaaac566ddd502",
+      "kind": "new",
+      "key": "1000362065:skills/chromium-tab-visibility/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:github/awesome-copilot",
+      "name": "chromium-tab-visibility",
+      "url": "https://github.com/github/awesome-copilot/blob/fb98e998b20657015b60e633b6102c16ec2ff4a4/skills/chromium-tab-visibility/SKILL.md",
+      "observedAt": "2026-12-16T01:58:28.395Z",
+      "detail": "",
+      "approved": false,
+      "repo": "github/awesome-copilot",
+      "path": "skills/chromium-tab-visibility/SKILL.md",
+      "aliases": [
+        "1000362065:skills/chromium-tab-visibility/SKILL.md",
+        "github/awesome-copilot:skills/chromium-tab-visibility/SKILL.md",
+        "lead:github/awesome-copilot:chromium-tab-visibility",
+        "lead:github/awesome-copilot:skills/chromium-tab-visibility/SKILL.md"
+      ]
+    },
+    {
       "id": "78f379e16d0d8336f4c81919a6d682da94ec8d1c5419e216c315f71145e37927",
       "kind": "new",
       "key": "lead:5d280e336002f9a292f9f9fb6e2e233f7b9859a93b9fd52d622bc4cf46bdad72",
@@ -20023,63 +20103,6 @@
         "chakra-ui/chakra-ui:chakra-ui-refactor",
         "lead:chakra-ui/chakra-ui:chakra-ui-refactor"
       ]
-    },
-    {
-      "id": "a509d1313bd3e0d105281f4a8fe297381418bfae55f411ece950fa5ab256cbc7",
-      "kind": "new",
-      "key": "lead:49aaf19fb51f7710a69b9a9720a5ee61bb86e231c811a779e340365906e6546c",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "chakra-ui-migrate",
-      "url": "https://skills.sh/chakra-ui/chakra-ui/chakra-ui-migrate",
-      "observedAt": "2026-11-17T15:36:30.255Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "chakra-ui/chakra-ui",
-      "path": null,
-      "aliases": [
-        "lead:49aaf19fb51f7710a69b9a9720a5ee61bb86e231c811a779e340365906e6546c",
-        "chakra-ui/chakra-ui:chakra-ui-migrate",
-        "lead:chakra-ui/chakra-ui:chakra-ui-migrate"
-      ]
-    },
-    {
-      "id": "d26b54fa049961d4fb9b193574c9b646240df43692e86552af6fc4aa28e0d708",
-      "kind": "rising",
-      "key": "lead:49aaf19fb51f7710a69b9a9720a5ee61bb86e231c811a779e340365906e6546c",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "chakra-ui-migrate",
-      "url": "https://skills.sh/chakra-ui/chakra-ui/chakra-ui-migrate",
-      "observedAt": "2026-11-17T15:36:30.255Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "chakra-ui/chakra-ui",
-      "path": null,
-      "aliases": [
-        "lead:49aaf19fb51f7710a69b9a9720a5ee61bb86e231c811a779e340365906e6546c",
-        "chakra-ui/chakra-ui:chakra-ui-migrate",
-        "lead:chakra-ui/chakra-ui:chakra-ui-migrate"
-      ]
-    },
-    {
-      "id": "84ec162e41e1879862b95da8a652496f610547774a76b9b90424ae176adbb7f7",
-      "kind": "new",
-      "key": "lead:456e26ff839d53948e33542f0229a72979ad4a21667fc66c75deda340e248d1f",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "chakra-ui-builder",
-      "url": "https://skills.sh/chakra-ui/chakra-ui/chakra-ui-builder",
-      "observedAt": "2026-11-17T15:36:30.255Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "chakra-ui/chakra-ui",
-      "path": null,
-      "aliases": [
-        "lead:456e26ff839d53948e33542f0229a72979ad4a21667fc66c75deda340e248d1f",
-        "chakra-ui/chakra-ui:chakra-ui-builder",
-        "lead:chakra-ui/chakra-ui:chakra-ui-builder"
-      ]
     }
   ],
   "notified": [
@@ -22263,6 +22286,11 @@
       "note": "pin already contains the latest path change"
     }
   ],
-  "httpCache": {},
+  "httpCache": {
+    "https://skillsmp.com/robots.txt": {
+      "etag": "W/\"22a4d0a90d855f5a532a84b3edfb16e1\"",
+      "body": "# SkillsMP - Search Friendly, Strict AI Training Protection\n\n# Advertising crawlers - full access\nUser-Agent: Mediapartners-Google\nUser-Agent: AdsBot-Google\nUser-Agent: GoogleAdSenseInfeed\nUser-Agent: Google-Display-Ads-Bot\nAllow: /\n\n# User-triggered AI assistants - allow on-demand public fetches, block private APIs\nUser-Agent: ChatGPT-User\nUser-Agent: Claude-User\nUser-Agent: Perplexity-User\nUser-Agent: ExaUser\nUser-Agent: Meta-ExternalFetcher\nAllow: /\nAllow: /api/llms.txt\nDisallow: /api/github-contents\nDisallow: /api/\nDisallow: /auth/\nDisallow: /download/\nDisallow: /ar/download/\nDisallow: /de/download/\nDisallow: /en/download/\nDisallow: /es/download/\nDisallow: /fr/download/\nDisallow: /ja/download/\nDisallow: /ko/download/\nDisallow: /pt/download/\nDisallow: /zh/download/\n\n# AI search indexers - unprefixed pages and published Chinese community content\nUser-Agent: OAI-SearchBot\nUser-Agent: PerplexityBot\nUser-Agent: Claude-SearchBot\nUser-Agent: LinkupBot\nUser-Agent: KeenableBot\nAllow: /\nAllow: /api/llms.txt\nDisallow: /ar$\nDisallow: /ar?\nDisallow: /ar/\nDisallow: /de$\nDisallow: /de?\nDisallow: /de/\nDisallow: /en$\nDisallow: /en?\nDisallow: /en/\nDisallow: /es$\nDisallow: /es?\nDisallow: /es/\nDisallow: /fr$\nDisallow: /fr?\nDisallow: /fr/\nDisallow: /ja$\nDisallow: /ja?\nDisallow: /ja/\nDisallow: /ko$\nDisallow: /ko?\nDisallow: /ko/\nDisallow: /pt$\nDisallow: /pt?\nDisallow: /pt/\nDisallow: /zh$\nDisallow: /zh?\nDisallow: /zh/\n# The Chinese hub and Skill detail pages can have published Chinese editorials.\n# Skill metadata selects the canonical locale by publication for each detail.\nAllow: /zh/community$\nAllow: /zh/creators/*/*/\nDisallow: /zh/creators/*/*/*/\nDisallow: /zh/creators/*/*/*?\nDisallow: /community?\nDisallow: /api/github-contents\nDisallow: /api/\nDisallow: /auth/\nDisallow: /download/\nCrawl-delay: 5\n\n# AI training and bulk-harvesting crawlers - strictly disallowed\n# Exception: Google-Extended inherits User-Agent: * below so public pages remain\n# eligible for Gemini grounding (Google uses one token for grounding and training);\n# global Content-Signal preferences below remain ai-train=no, search=yes, ai-input=no.\nUser-Agent: GPTBot\nUser-Agent: Reflectionbot\nUser-Agent: ClaudeBot\nUser-Agent: ExaSearchBot\nUser-Agent: anthropic-ai\nUser-Agent: Applebot-Extended\nUser-Agent: Meta-ExternalAgent\nUser-Agent: meta-webindexer\nUser-Agent: Amazonbot\nUser-Agent: Bytespider\nUser-Agent: ByteSpider\nUser-Agent: CCBot\nUser-Agent: cohere-ai\nUser-Agent: Diffbot\nUser-Agent: DeepSeekBot\nUser-Agent: PetalBot\nUser-Agent: Sogou web spider\nDisallow: /\n\n# General search engine crawlers\nUser-Agent: *\nAllow: /\nAllow: /api/llms.txt\nDisallow: /api/github-contents\nDisallow: /api/\nDisallow: /auth/\nDisallow: /download/\nDisallow: /ar/download/\nDisallow: /de/download/\nDisallow: /en/download/\nDisallow: /es/download/\nDisallow: /fr/download/\nDisallow: /ja/download/\nDisallow: /ko/download/\nDisallow: /pt/download/\nDisallow: /zh/download/\nCrawl-delay: 1\n\nContent-Signal: ai-train=no, search=yes, ai-input=no\n\nAgentmap: https://skillsmp.com/.well-known/ai-catalog.json\nSchemamap: https://skillsmp.com/schemamap.xml\nSitemap: https://skillsmp.com/sitemap.xml\n"
+    }
+  },
   "issueNumber": 9
 }
