@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "scannedAt": "2026-12-16T01:58:28.395Z",
+  "scannedAt": "2026-12-16T16:46:57.454Z",
   "sources": {
     "upstream:mattpocock/skills": {
       "repository": "mattpocock/skills",
@@ -11786,6 +11786,26 @@
       ]
     },
     {
+      "id": "3fdd8a0be4f81c9ffd3a6cedb991be9b24b651511b401285715dcdd4a81df042",
+      "kind": "content-changed",
+      "key": "1148788086:skills/engineering/setup-matt-pocock-skills/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:mattpocock/skills",
+      "name": "setup-matt-pocock-skills",
+      "url": "https://github.com/mattpocock/skills/blob/0cf239c83ccd814b53e8d526dd7bef0e9a49aca3/skills/engineering/setup-matt-pocock-skills/SKILL.md",
+      "observedAt": "2026-12-16T16:46:57.454Z",
+      "detail": "Content changed; semantic significance requires review.",
+      "approved": false,
+      "repo": "mattpocock/skills",
+      "path": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
+      "aliases": [
+        "1148788086:skills/engineering/setup-matt-pocock-skills/SKILL.md",
+        "mattpocock/skills:skills/engineering/setup-matt-pocock-skills/SKILL.md",
+        "lead:mattpocock/skills:setup-matt-pocock-skills",
+        "lead:mattpocock/skills:skills/engineering/setup-matt-pocock-skills/SKILL.md"
+      ]
+    },
+    {
       "id": "78f379e16d0d8336f4c81919a6d682da94ec8d1c5419e216c315f71145e37927",
       "kind": "new",
       "key": "lead:5d280e336002f9a292f9f9fb6e2e233f7b9859a93b9fd52d622bc4cf46bdad72",
@@ -20084,25 +20104,6 @@
         "chakra-ui/chakra-ui:chakra-ui-refactor",
         "lead:chakra-ui/chakra-ui:chakra-ui-refactor"
       ]
-    },
-    {
-      "id": "8fb29ddfbb98d7ce34d464bbb2d6e1ec5dde1d695f1c571ec7c8d19fe1033ade",
-      "kind": "rising",
-      "key": "lead:0d8ad477460dc35d63995e13df870d5b73eca87717c3da0809f2f7f06eb8c3d2",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "chakra-ui-refactor",
-      "url": "https://skills.sh/chakra-ui/chakra-ui/chakra-ui-refactor",
-      "observedAt": "2026-11-17T15:36:30.255Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "chakra-ui/chakra-ui",
-      "path": null,
-      "aliases": [
-        "lead:0d8ad477460dc35d63995e13df870d5b73eca87717c3da0809f2f7f06eb8c3d2",
-        "chakra-ui/chakra-ui:chakra-ui-refactor",
-        "lead:chakra-ui/chakra-ui:chakra-ui-refactor"
-      ]
     }
   ],
   "notified": [
@@ -22286,11 +22287,6 @@
       "note": "pin already contains the latest path change"
     }
   ],
-  "httpCache": {
-    "https://skillsmp.com/robots.txt": {
-      "etag": "W/\"22a4d0a90d855f5a532a84b3edfb16e1\"",
-      "body": "# SkillsMP - Search Friendly, Strict AI Training Protection\n\n# Advertising crawlers - full access\nUser-Agent: Mediapartners-Google\nUser-Agent: AdsBot-Google\nUser-Agent: GoogleAdSenseInfeed\nUser-Agent: Google-Display-Ads-Bot\nAllow: /\n\n# User-triggered AI assistants - allow on-demand public fetches, block private APIs\nUser-Agent: ChatGPT-User\nUser-Agent: Claude-User\nUser-Agent: Perplexity-User\nUser-Agent: ExaUser\nUser-Agent: Meta-ExternalFetcher\nAllow: /\nAllow: /api/llms.txt\nDisallow: /api/github-contents\nDisallow: /api/\nDisallow: /auth/\nDisallow: /download/\nDisallow: /ar/download/\nDisallow: /de/download/\nDisallow: /en/download/\nDisallow: /es/download/\nDisallow: /fr/download/\nDisallow: /ja/download/\nDisallow: /ko/download/\nDisallow: /pt/download/\nDisallow: /zh/download/\n\n# AI search indexers - unprefixed pages and published Chinese community content\nUser-Agent: OAI-SearchBot\nUser-Agent: PerplexityBot\nUser-Agent: Claude-SearchBot\nUser-Agent: LinkupBot\nUser-Agent: KeenableBot\nAllow: /\nAllow: /api/llms.txt\nDisallow: /ar$\nDisallow: /ar?\nDisallow: /ar/\nDisallow: /de$\nDisallow: /de?\nDisallow: /de/\nDisallow: /en$\nDisallow: /en?\nDisallow: /en/\nDisallow: /es$\nDisallow: /es?\nDisallow: /es/\nDisallow: /fr$\nDisallow: /fr?\nDisallow: /fr/\nDisallow: /ja$\nDisallow: /ja?\nDisallow: /ja/\nDisallow: /ko$\nDisallow: /ko?\nDisallow: /ko/\nDisallow: /pt$\nDisallow: /pt?\nDisallow: /pt/\nDisallow: /zh$\nDisallow: /zh?\nDisallow: /zh/\n# The Chinese hub and Skill detail pages can have published Chinese editorials.\n# Skill metadata selects the canonical locale by publication for each detail.\nAllow: /zh/community$\nAllow: /zh/creators/*/*/\nDisallow: /zh/creators/*/*/*/\nDisallow: /zh/creators/*/*/*?\nDisallow: /community?\nDisallow: /api/github-contents\nDisallow: /api/\nDisallow: /auth/\nDisallow: /download/\nCrawl-delay: 5\n\n# AI training and bulk-harvesting crawlers - strictly disallowed\n# Exception: Google-Extended inherits User-Agent: * below so public pages remain\n# eligible for Gemini grounding (Google uses one token for grounding and training);\n# global Content-Signal preferences below remain ai-train=no, search=yes, ai-input=no.\nUser-Agent: GPTBot\nUser-Agent: Reflectionbot\nUser-Agent: ClaudeBot\nUser-Agent: ExaSearchBot\nUser-Agent: anthropic-ai\nUser-Agent: Applebot-Extended\nUser-Agent: Meta-ExternalAgent\nUser-Agent: meta-webindexer\nUser-Agent: Amazonbot\nUser-Agent: Bytespider\nUser-Agent: ByteSpider\nUser-Agent: CCBot\nUser-Agent: cohere-ai\nUser-Agent: Diffbot\nUser-Agent: DeepSeekBot\nUser-Agent: PetalBot\nUser-Agent: Sogou web spider\nDisallow: /\n\n# General search engine crawlers\nUser-Agent: *\nAllow: /\nAllow: /api/llms.txt\nDisallow: /api/github-contents\nDisallow: /api/\nDisallow: /auth/\nDisallow: /download/\nDisallow: /ar/download/\nDisallow: /de/download/\nDisallow: /en/download/\nDisallow: /es/download/\nDisallow: /fr/download/\nDisallow: /ja/download/\nDisallow: /ko/download/\nDisallow: /pt/download/\nDisallow: /zh/download/\nCrawl-delay: 1\n\nContent-Signal: ai-train=no, search=yes, ai-input=no\n\nAgentmap: https://skillsmp.com/.well-known/ai-catalog.json\nSchemamap: https://skillsmp.com/schemamap.xml\nSitemap: https://skillsmp.com/sitemap.xml\n"
-    }
-  },
+  "httpCache": {},
   "issueNumber": 9
 }
