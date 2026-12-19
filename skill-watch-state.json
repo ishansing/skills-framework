@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "scannedAt": "2026-12-18T12:06:00.790Z",
+  "scannedAt": "2026-12-19T11:35:33.692Z",
   "sources": {
     "upstream:mattpocock/skills": {
       "repository": "mattpocock/skills",
@@ -11865,6 +11865,18 @@
       ]
     },
     {
+      "id": "422893d6ab09be964aa623b7719107f869b6d85947ebdd0f194e3526265294ad",
+      "kind": "pin-updated",
+      "key": "pin:wizard",
+      "name": "wizard",
+      "priority": "medium",
+      "approved": true,
+      "observedAt": "2026-12-19T11:35:33.692Z",
+      "source": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "detail": "wizard: re-prompt on an undecodable .env value instead of wiping it (#1504)"
+    },
+    {
       "id": "78f379e16d0d8336f4c81919a6d682da94ec8d1c5419e216c315f71145e37927",
       "kind": "new",
       "key": "lead:5d280e336002f9a292f9f9fb6e2e233f7b9859a93b9fd52d622bc4cf46bdad72",
@@ -20087,25 +20099,6 @@
         "flowkit-labs/skills:website-builder",
         "lead:flowkit-labs/skills:website-builder"
       ]
-    },
-    {
-      "id": "2def7876573348be608a05453aec5395e1a3f94ff8a799befb8671f5d250f9a1",
-      "kind": "rising",
-      "key": "lead:516ea11e7e6df054c5d2a2bf9724a33fb67edc2e03a50d958dd104c9d5adc28a",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "website-builder",
-      "url": "https://skills.sh/flowkit-labs/skills/website-builder",
-      "observedAt": "2026-11-17T15:36:30.255Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "flowkit-labs/skills",
-      "path": null,
-      "aliases": [
-        "lead:516ea11e7e6df054c5d2a2bf9724a33fb67edc2e03a50d958dd104c9d5adc28a",
-        "flowkit-labs/skills:website-builder",
-        "lead:flowkit-labs/skills:website-builder"
-      ]
     }
   ],
   "notified": [
@@ -22132,11 +22125,11 @@
       "id": "wizard",
       "repo": "mattpocock/skills",
       "pinned": "984a2c023c9fb42bb6ea40c70a652284a109dc05",
-      "latest": "e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1",
+      "latest": "349eb107553f051004ac8fb48323ba4e0e804193",
       "status": "updated",
-      "aheadBy": 87,
-      "changedFiles": 112,
-      "note": "wizard: survive terminals without dim text (#1540)"
+      "aheadBy": 125,
+      "changedFiles": 160,
+      "note": "wizard: re-prompt on an undecodable .env value instead of wiping it (#1504)"
     },
     {
       "id": "pr",
@@ -22289,6 +22282,11 @@
       "note": "pin already contains the latest path change"
     }
   ],
-  "httpCache": {},
+  "httpCache": {
+    "https://skillsmp.com/robots.txt": {
+      "etag": "W/\"4737c82e53a5fdf6b1c4dba26bc2a464\"",
+      "body": "# SkillsMP - Search Friendly, Strict AI Training Protection\n\n# Advertising crawlers - full access\nUser-Agent: Mediapartners-Google\nUser-Agent: AdsBot-Google\nUser-Agent: GoogleAdSenseInfeed\nUser-Agent: Google-Display-Ads-Bot\nAllow: /\n\n# User-triggered AI assistants - allow on-demand public fetches, block private APIs\nUser-Agent: ChatGPT-User\nUser-Agent: Claude-User\nUser-Agent: Perplexity-User\nUser-Agent: ExaUser\nUser-Agent: Meta-ExternalFetcher\nAllow: /\nAllow: /api/llms.txt\nDisallow: /api/github-contents\nDisallow: /api/internal/catalog-feed.json\nDisallow: /api/\nDisallow: /auth/\nDisallow: /download/\nDisallow: /ar/download/\nDisallow: /de/download/\nDisallow: /en/download/\nDisallow: /es/download/\nDisallow: /fr/download/\nDisallow: /ja/download/\nDisallow: /ko/download/\nDisallow: /pt/download/\nDisallow: /zh/download/\n\n# AI search indexers - unprefixed pages and published Chinese community content\nUser-Agent: OAI-SearchBot\nUser-Agent: PerplexityBot\nUser-Agent: Claude-SearchBot\nUser-Agent: LinkupBot\nUser-Agent: KeenableBot\nAllow: /\nAllow: /api/llms.txt\nDisallow: /ar$\nDisallow: /ar?\nDisallow: /ar/\nDisallow: /de$\nDisallow: /de?\nDisallow: /de/\nDisallow: /en$\nDisallow: /en?\nDisallow: /en/\nDisallow: /es$\nDisallow: /es?\nDisallow: /es/\nDisallow: /fr$\nDisallow: /fr?\nDisallow: /fr/\nDisallow: /ja$\nDisallow: /ja?\nDisallow: /ja/\nDisallow: /ko$\nDisallow: /ko?\nDisallow: /ko/\nDisallow: /pt$\nDisallow: /pt?\nDisallow: /pt/\nDisallow: /zh$\nDisallow: /zh?\nDisallow: /zh/\n# The Chinese hub and Skill detail pages can have published Chinese editorials.\n# Skill metadata selects the canonical locale by publication for each detail.\nAllow: /zh/community$\nAllow: /zh/creators/*/*/\nDisallow: /zh/creators/*/*/$\nDisallow: /zh/creators/*/*/*/\nDisallow: /zh/creators/*/*/*?\nDisallow: /zh/creators/*/*?*/\nDisallow: /zh/creators/*?*/*/\nDisallow: /community?\nDisallow: /api/github-contents\nDisallow: /api/internal/catalog-feed.json\nDisallow: /api/\nDisallow: /auth/\nDisallow: /download/\nCrawl-delay: 5\n\n# AI training and bulk-harvesting crawlers - strictly disallowed\n# Exception: Google-Extended inherits User-Agent: * below so public pages remain\n# eligible for Gemini grounding (Google uses one token for grounding and training);\n# global Content-Signal preferences below remain ai-train=no, search=yes, ai-input=no.\nUser-Agent: GPTBot\nUser-Agent: Reflectionbot\nUser-Agent: ClaudeBot\nUser-Agent: ExaSearchBot\nUser-Agent: anthropic-ai\nUser-Agent: Applebot-Extended\nUser-Agent: Meta-ExternalAgent\nUser-Agent: meta-webindexer\nUser-Agent: Amazonbot\nUser-Agent: Bytespider\nUser-Agent: ByteSpider\nUser-Agent: CCBot\nUser-Agent: cohere-ai\nUser-Agent: Diffbot\nUser-Agent: DeepSeekBot\nUser-Agent: PetalBot\nUser-Agent: Sogou web spider\nDisallow: /\n\n# General search engine crawlers\nUser-Agent: *\nAllow: /\nAllow: /api/llms.txt\nDisallow: /api/github-contents\nDisallow: /api/internal/catalog-feed.json\nDisallow: /api/\nDisallow: /auth/\nDisallow: /download/\nDisallow: /ar/download/\nDisallow: /de/download/\nDisallow: /en/download/\nDisallow: /es/download/\nDisallow: /fr/download/\nDisallow: /ja/download/\nDisallow: /ko/download/\nDisallow: /pt/download/\nDisallow: /zh/download/\n# Block non-indexed localized /creators/* subtrees while keeping /{locale}/creators\n# directory hubs and published Chinese Skill editorials (/zh/creators/{owner}/{repo}/{skill}) crawlable.\nDisallow: /ar/creators/\nDisallow: /de/creators/\nDisallow: /en/creators/\nDisallow: /es/creators/\nDisallow: /fr/creators/\nDisallow: /ja/creators/\nDisallow: /ko/creators/\nDisallow: /pt/creators/\nDisallow: /zh/creators/\nAllow: /zh/creators/*/*/\nDisallow: /zh/creators/*/*/$\nDisallow: /zh/creators/*/*/*/\nDisallow: /zh/creators/*/*/*?\nDisallow: /zh/creators/*/*?*/\nDisallow: /zh/creators/*?*/*/\nCrawl-delay: 1\n\nContent-Signal: ai-train=no, search=yes, ai-input=no\n\nAgentmap: https://skillsmp.com/.well-known/ai-catalog.json\nSchemamap: https://skillsmp.com/schemamap.xml\nSitemap: https://skillsmp.com/sitemap.xml\n"
+    }
+  },
   "issueNumber": 9
 }
