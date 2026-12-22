@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "scannedAt": "2026-12-21T14:27:17.419Z",
+  "scannedAt": "2026-12-22T13:36:28.359Z",
   "sources": {
     "upstream:mattpocock/skills": {
       "repository": "mattpocock/skills",
@@ -11164,6 +11164,26 @@
       ]
     },
     {
+      "id": "2e8c61de7a509c9dd9ddf07e3ac0f2e33ec5997df3769db1e5306a7c907983e0",
+      "kind": "content-changed",
+      "key": "1000362065:skills/acquire-codebase-knowledge/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:github/awesome-copilot",
+      "name": "acquire-codebase-knowledge",
+      "url": "https://github.com/github/awesome-copilot/blob/162f673bfd07588d9b5ae48517b5327cbe93dc54/skills/acquire-codebase-knowledge/SKILL.md",
+      "observedAt": "2026-12-22T13:36:28.359Z",
+      "detail": "Content changed; semantic significance requires review.",
+      "approved": false,
+      "repo": "github/awesome-copilot",
+      "path": "skills/acquire-codebase-knowledge/SKILL.md",
+      "aliases": [
+        "1000362065:skills/acquire-codebase-knowledge/SKILL.md",
+        "github/awesome-copilot:skills/acquire-codebase-knowledge/SKILL.md",
+        "lead:github/awesome-copilot:acquire-codebase-knowledge",
+        "lead:github/awesome-copilot:skills/acquire-codebase-knowledge/SKILL.md"
+      ]
+    },
+    {
       "id": "78f379e16d0d8336f4c81919a6d682da94ec8d1c5419e216c315f71145e37927",
       "kind": "new",
       "key": "lead:5d280e336002f9a292f9f9fb6e2e233f7b9859a93b9fd52d622bc4cf46bdad72",
@@ -19367,6 +19387,759 @@
         "beltsh/superpowers:twitter-automation",
         "lead:beltsh/superpowers:twitter-automation"
       ]
+    },
+    {
+      "id": "507b8c33a93763cd37a2ff8fc01b1b559257dffc3d55ca5be57313d2bdc86722",
+      "kind": "new",
+      "key": "1133647197:skills/authoring-dags/SKILL.md",
+      "priority": "low",
+      "source": "discovery:awesomeskill",
+      "name": "authoring-dags",
+      "url": "https://github.com/astronomer/agents/blob/30333d303393aa08f6b251c71998374ad5c61576/skills/authoring-dags/SKILL.md",
+      "observedAt": "2026-12-22T13:36:28.359Z",
+      "detail": "",
+      "approved": false,
+      "repo": "astronomer/agents",
+      "path": "skills/authoring-dags/SKILL.md",
+      "aliases": [
+        "1133647197:skills/authoring-dags/SKILL.md",
+        "astronomer/agents:skills/authoring-dags/SKILL.md",
+        "lead:astronomer/agents:authoring-dags",
+        "lead:astronomer/agents:skills/authoring-dags/SKILL.md"
+      ]
+    },
+    {
+      "id": "30999e22f2cef48ff2d2d9b017d288b9e6483497e89813aac07bd232974f4454",
+      "kind": "new",
+      "key": "1079547517:plugins/frontend/skills/react-patterns/SKILL.md",
+      "priority": "low",
+      "source": "discovery:awesomeskill",
+      "name": "react-patterns",
+      "url": "https://github.com/jezweb/claude-skills/blob/1260fa7439b36b18dbf16648ccc7fb44783f6c23/plugins/frontend/skills/react-patterns/SKILL.md",
+      "observedAt": "2026-12-22T13:36:28.359Z",
+      "detail": "",
+      "approved": false,
+      "repo": "jezweb/claude-skills",
+      "path": "plugins/frontend/skills/react-patterns/SKILL.md",
+      "aliases": [
+        "1079547517:plugins/frontend/skills/react-patterns/SKILL.md",
+        "jezweb/claude-skills:plugins/frontend/skills/react-patterns/SKILL.md",
+        "lead:jezweb/claude-skills:react-patterns",
+        "lead:jezweb/claude-skills:plugins/frontend/skills/react-patterns/SKILL.md"
+      ]
+    },
+    {
+      "id": "962b9a055da380a1c93f94e54fa04c575b3238c07e084e203d56e0ce93136961",
+      "kind": "new",
+      "key": "lead:7350346801e0233f1605d8bbefe19a0ecb7e2c5c41f9e18d40c4145d3b323e5e",
+      "priority": "low",
+      "source": "discovery:awesomeskill",
+      "name": "autoresearch",
+      "url": null,
+      "observedAt": "2026-12-22T13:36:28.359Z",
+      "detail": "matching primary path not found",
+      "approved": false,
+      "repo": "orchestra-research/ai-research-skills",
+      "path": null,
+      "aliases": [
+        "lead:7350346801e0233f1605d8bbefe19a0ecb7e2c5c41f9e18d40c4145d3b323e5e",
+        "orchestra-research/ai-research-skills:autoresearch",
+        "lead:orchestra-research/ai-research-skills:autoresearch"
+      ]
+    },
+    {
+      "id": "794eb012f50539277ba9300d3ec2a90e0b51336d76048fb4883eaff0cbe5c18a",
+      "kind": "new",
+      "key": "lead:32c6d6de70e821cc702e3f699fa22d232fbc0845ca196591434105907de954ef",
+      "priority": "low",
+      "source": "discovery:skills-sh",
+      "name": "security-architecture",
+      "url": "https://skills.sh/jordan4391/supabase-edge-kit/security-architecture",
+      "observedAt": "2026-12-22T13:36:28.359Z",
+      "detail": "repository unavailable",
+      "approved": false,
+      "repo": "jordan4391/supabase-edge-kit",
+      "path": null,
+      "aliases": [
+        "lead:32c6d6de70e821cc702e3f699fa22d232fbc0845ca196591434105907de954ef",
+        "jordan4391/supabase-edge-kit:security-architecture",
+        "lead:jordan4391/supabase-edge-kit:security-architecture"
+      ]
+    },
+    {
+      "id": "fa42b2d82407c849e4c81be60666b5a3a64f16775780bf292e4fa9e9931610a2",
+      "kind": "new",
+      "key": "lead:c2b721c012ccdc88e5c71b2bbe186ef76fcb0d473f1c0e54f53bd9e11b18340a",
+      "priority": "low",
+      "source": "discovery:skills-sh",
+      "name": "code-review",
+      "url": "https://skills.sh/qusaqehiv50/agent-skills-kit/code-review",
+      "observedAt": "2026-12-22T13:36:28.359Z",
+      "detail": "repository unavailable",
+      "approved": false,
+      "repo": "qusaqehiv50/agent-skills-kit",
+      "path": null,
+      "aliases": [
+        "lead:c2b721c012ccdc88e5c71b2bbe186ef76fcb0d473f1c0e54f53bd9e11b18340a",
+        "qusaqehiv50/agent-skills-kit:code-review",
+        "lead:qusaqehiv50/agent-skills-kit:code-review"
+      ]
+    },
+    {
+      "id": "9fd261f5f45bc43f4b5b260c77e4ed2dfdb72325e53d9c3133ca2955e4140a93",
+      "kind": "new",
+      "key": "lead:94766c0df5da5bc99f73d0cdc7db19f1b03796b6bde0d328b4a157ca8f2bb4a4",
+      "priority": "low",
+      "source": "discovery:skills-sh",
+      "name": "security",
+      "url": "https://skills.sh/qusaqehiv50/agent-skills-kit/security",
+      "observedAt": "2026-12-22T13:36:28.359Z",
+      "detail": "repository unavailable",
+      "approved": false,
+      "repo": "qusaqehiv50/agent-skills-kit",
+      "path": null,
+      "aliases": [
+        "lead:94766c0df5da5bc99f73d0cdc7db19f1b03796b6bde0d328b4a157ca8f2bb4a4",
+        "qusaqehiv50/agent-skills-kit:security",
+        "lead:qusaqehiv50/agent-skills-kit:security"
+      ]
+    },
+    {
+      "id": "671f534ede888c6225aca4c08e71ca86d7de102acff6c3537f27ceb29c58f543",
+      "kind": "new",
+      "key": "lead:e803722fd0e5526abc73b6b9e2784f97bbc20aded37189a9cd04c97350f87a57",
+      "priority": "low",
+      "source": "discovery:skills-sh",
+      "name": "telegram-bot-architecture",
+      "url": "https://skills.sh/quail8286/postgres-rls-kit/telegram-bot-architecture",
+      "observedAt": "2026-12-22T13:36:28.359Z",
+      "detail": "repository unavailable",
+      "approved": false,
+      "repo": "quail8286/postgres-rls-kit",
+      "path": null,
+      "aliases": [
+        "lead:e803722fd0e5526abc73b6b9e2784f97bbc20aded37189a9cd04c97350f87a57",
+        "quail8286/postgres-rls-kit:telegram-bot-architecture",
+        "lead:quail8286/postgres-rls-kit:telegram-bot-architecture"
+      ]
+    },
+    {
+      "id": "d7a1b1cccb9703fe3a2b68c0afdee1683902d70a8e196cbc73650bc72b85df0e",
+      "kind": "new",
+      "key": "lead:be06cab7ec75532c30472de7fb0b16ddcefd2c6a6bb32e3dca70bde298f924d7",
+      "priority": "low",
+      "source": "discovery:skills-sh",
+      "name": "code-review",
+      "url": "https://skills.sh/covehypervisor/playwright-testing-kit/code-review",
+      "observedAt": "2026-12-22T13:36:28.359Z",
+      "detail": "repository unavailable",
+      "approved": false,
+      "repo": "covehypervisor/playwright-testing-kit",
+      "path": null,
+      "aliases": [
+        "lead:be06cab7ec75532c30472de7fb0b16ddcefd2c6a6bb32e3dca70bde298f924d7",
+        "covehypervisor/playwright-testing-kit:code-review",
+        "lead:covehypervisor/playwright-testing-kit:code-review"
+      ]
+    },
+    {
+      "id": "03034b388d0bec70ddbf46ecea3dc193c0e2973b793b540c105959440bbad5e4",
+      "kind": "new",
+      "key": "lead:c717aa352fc4fffee1959a697fdf906e3846292b7f5dc2064550c3fadbcc7741",
+      "priority": "low",
+      "source": "discovery:skills-sh",
+      "name": "ci-cd",
+      "url": "https://skills.sh/ncerny611/docker-kubernetes-kit/ci-cd",
+      "observedAt": "2026-12-22T13:36:28.359Z",
+      "detail": "repository unavailable",
+      "approved": false,
+      "repo": "ncerny611/docker-kubernetes-kit",
+      "path": null,
+      "aliases": [
+        "lead:c717aa352fc4fffee1959a697fdf906e3846292b7f5dc2064550c3fadbcc7741",
+        "ncerny611/docker-kubernetes-kit:ci-cd",
+        "lead:ncerny611/docker-kubernetes-kit:ci-cd"
+      ]
+    },
+    {
+      "id": "ed3704be05abfd8314c6fd8e64b43c2ca9328d10a49d9312bbbe3f10cc13cc78",
+      "kind": "new",
+      "key": "1145744625:skills/coderabbit-review/SKILL.md",
+      "priority": "low",
+      "source": "discovery:skills-sh",
+      "name": "coderabbit-review",
+      "url": "https://github.com/coderabbitai/skills/blob/16ce59ebc3fb0c2115f3dab8f6f564073f7df675/skills/coderabbit-review/SKILL.md",
+      "observedAt": "2026-12-22T13:36:28.359Z",
+      "detail": "",
+      "approved": false,
+      "repo": "coderabbitai/skills",
+      "path": "skills/coderabbit-review/SKILL.md",
+      "aliases": [
+        "1145744625:skills/coderabbit-review/SKILL.md",
+        "coderabbitai/skills:skills/coderabbit-review/SKILL.md",
+        "lead:coderabbitai/skills:coderabbit-review",
+        "lead:coderabbitai/skills:skills/coderabbit-review/SKILL.md"
+      ]
+    },
+    {
+      "id": "66a046747b893c49f8555fcbcfef8cd8086eba340761f833ba2e509edeb636fc",
+      "kind": "new",
+      "key": "lead:caa44d62683c0052f09c9815a15ca1c62daaaed8daaefafb26a9a1ff69cd6bba",
+      "priority": "low",
+      "source": "discovery:skills-sh",
+      "name": "redis-security",
+      "url": "https://skills.sh/redis/agent-skills/redis-security",
+      "observedAt": "2026-12-22T13:36:28.359Z",
+      "detail": "ambiguous skill path; exact resolution required",
+      "approved": false,
+      "repo": "redis/agent-skills",
+      "path": null,
+      "aliases": [
+        "lead:caa44d62683c0052f09c9815a15ca1c62daaaed8daaefafb26a9a1ff69cd6bba",
+        "redis/agent-skills:redis-security",
+        "lead:redis/agent-skills:redis-security"
+      ]
+    },
+    {
+      "id": "4412daef73e57566c6e0cf0a126f3d4092e5239a6acb946be6981a5546f9c29f",
+      "kind": "new",
+      "key": "1198690790:deprecated/shopify-app-store-review/SKILL.md",
+      "priority": "low",
+      "source": "discovery:skills-sh",
+      "name": "shopify-app-store-review",
+      "url": "https://github.com/Shopify/Shopify-AI-Toolkit/blob/edc77e437888c56fb9960f862858792056c8d196/deprecated/shopify-app-store-review/SKILL.md",
+      "observedAt": "2026-12-22T13:36:28.359Z",
+      "detail": "",
+      "approved": false,
+      "repo": "Shopify/Shopify-AI-Toolkit",
+      "path": "deprecated/shopify-app-store-review/SKILL.md",
+      "aliases": [
+        "1198690790:deprecated/shopify-app-store-review/SKILL.md",
+        "shopify/shopify-ai-toolkit:deprecated/shopify-app-store-review/SKILL.md",
+        "lead:shopify/shopify-ai-toolkit:shopify-app-store-review",
+        "lead:shopify/shopify-ai-toolkit:deprecated/shopify-app-store-review/SKILL.md"
+      ]
+    },
+    {
+      "id": "8b1917707f2b0dbf7d404331d099c0e96397cf5223479e7e3a47ded4365c02f1",
+      "kind": "new",
+      "key": "1132001614:skills/agent-browser/SKILL.md",
+      "priority": "low",
+      "source": "discovery:skills-sh",
+      "name": "agent-browser",
+      "url": "https://github.com/vercel-labs/agent-browser/blob/4afc37cda839e2b6c6811c8967cfea98e8193492/skills/agent-browser/SKILL.md",
+      "observedAt": "2026-12-22T13:36:28.359Z",
+      "detail": "",
+      "approved": false,
+      "repo": "vercel-labs/agent-browser",
+      "path": "skills/agent-browser/SKILL.md",
+      "aliases": [
+        "1132001614:skills/agent-browser/SKILL.md",
+        "vercel-labs/agent-browser:skills/agent-browser/SKILL.md",
+        "lead:vercel-labs/agent-browser:agent-browser",
+        "lead:vercel-labs/agent-browser:skills/agent-browser/SKILL.md"
+      ]
+    },
+    {
+      "id": "c3938606bff09c3981e2fd0d9c1c4464c56589dd1bc39955403acbfdc7ed2f1f",
+      "kind": "rising",
+      "key": "1132001614:skills/agent-browser/SKILL.md",
+      "priority": "low",
+      "source": "discovery:skills-sh",
+      "name": "agent-browser",
+      "url": "https://github.com/vercel-labs/agent-browser/blob/4afc37cda839e2b6c6811c8967cfea98e8193492/skills/agent-browser/SKILL.md",
+      "observedAt": "2026-12-22T13:36:28.359Z",
+      "detail": "",
+      "approved": false,
+      "repo": "vercel-labs/agent-browser",
+      "path": "skills/agent-browser/SKILL.md",
+      "aliases": [
+        "1132001614:skills/agent-browser/SKILL.md",
+        "vercel-labs/agent-browser:skills/agent-browser/SKILL.md",
+        "lead:vercel-labs/agent-browser:agent-browser",
+        "lead:vercel-labs/agent-browser:skills/agent-browser/SKILL.md"
+      ]
+    },
+    {
+      "id": "7d839792b61480d49bb706d4d99961f821a42466cba2aa368d0c53cff7c1cfb5",
+      "kind": "new",
+      "key": "1507005107:skills/nextjs-server-actions/SKILL.md",
+      "priority": "low",
+      "source": "discovery:skills-sh",
+      "name": "nextjs-server-actions",
+      "url": "https://github.com/BuruviQis88/agent-skills-kit/blob/2f6022ff62341742ce15e9407a93164f7c9299d7/skills/nextjs-server-actions/SKILL.md",
+      "observedAt": "2026-12-22T13:36:28.359Z",
+      "detail": "",
+      "approved": false,
+      "repo": "BuruviQis88/agent-skills-kit",
+      "path": "skills/nextjs-server-actions/SKILL.md",
+      "aliases": [
+        "1507005107:skills/nextjs-server-actions/SKILL.md",
+        "buruviqis88/agent-skills-kit:skills/nextjs-server-actions/SKILL.md",
+        "lead:buruviqis88/agent-skills-kit:nextjs-server-actions",
+        "lead:buruviqis88/agent-skills-kit:skills/nextjs-server-actions/SKILL.md"
+      ]
+    },
+    {
+      "id": "a41b0425be0ff142241727f69820c1a7edf51a8e0b1b3bc4005fcc5b390a8968",
+      "kind": "rising",
+      "key": "1507005107:skills/nextjs-server-actions/SKILL.md",
+      "priority": "low",
+      "source": "discovery:skills-sh",
+      "name": "nextjs-server-actions",
+      "url": "https://github.com/BuruviQis88/agent-skills-kit/blob/2f6022ff62341742ce15e9407a93164f7c9299d7/skills/nextjs-server-actions/SKILL.md",
+      "observedAt": "2026-12-22T13:36:28.359Z",
+      "detail": "",
+      "approved": false,
+      "repo": "BuruviQis88/agent-skills-kit",
+      "path": "skills/nextjs-server-actions/SKILL.md",
+      "aliases": [
+        "1507005107:skills/nextjs-server-actions/SKILL.md",
+        "buruviqis88/agent-skills-kit:skills/nextjs-server-actions/SKILL.md",
+        "lead:buruviqis88/agent-skills-kit:nextjs-server-actions",
+        "lead:buruviqis88/agent-skills-kit:skills/nextjs-server-actions/SKILL.md"
+      ]
+    },
+    {
+      "id": "9679736d45944a29a61b9ba2f7c8572308b4644cc850e54e6b850ff34172fcaf",
+      "kind": "new",
+      "key": "1456558164:tools/video/ai-video-generation/SKILL.md",
+      "priority": "low",
+      "source": "discovery:skills-sh",
+      "name": "ai-video-generation",
+      "url": "https://github.com/beltsh/superpowers/blob/ad7935d9a1972c81b87fa00deb27869b0524e371/tools/video/ai-video-generation/SKILL.md",
+      "observedAt": "2026-12-22T13:36:28.359Z",
+      "detail": "",
+      "approved": false,
+      "repo": "beltsh/superpowers",
+      "path": "tools/video/ai-video-generation/SKILL.md",
+      "aliases": [
+        "1456558164:tools/video/ai-video-generation/SKILL.md",
+        "beltsh/superpowers:tools/video/ai-video-generation/SKILL.md",
+        "lead:beltsh/superpowers:ai-video-generation",
+        "lead:beltsh/superpowers:tools/video/ai-video-generation/SKILL.md"
+      ]
+    },
+    {
+      "id": "031d789b895275d50973da0c80d3056304fe61b64a8048e5dbc0dee4db265e2e",
+      "kind": "rising",
+      "key": "1456558164:tools/video/ai-video-generation/SKILL.md",
+      "priority": "low",
+      "source": "discovery:skills-sh",
+      "name": "ai-video-generation",
+      "url": "https://github.com/beltsh/superpowers/blob/ad7935d9a1972c81b87fa00deb27869b0524e371/tools/video/ai-video-generation/SKILL.md",
+      "observedAt": "2026-12-22T13:36:28.359Z",
+      "detail": "",
+      "approved": false,
+      "repo": "beltsh/superpowers",
+      "path": "tools/video/ai-video-generation/SKILL.md",
+      "aliases": [
+        "1456558164:tools/video/ai-video-generation/SKILL.md",
+        "beltsh/superpowers:tools/video/ai-video-generation/SKILL.md",
+        "lead:beltsh/superpowers:ai-video-generation",
+        "lead:beltsh/superpowers:tools/video/ai-video-generation/SKILL.md"
+      ]
+    },
+    {
+      "id": "8120feb1ffd25d806a16bb6860b6414d8af9bd4f0aa1ad7e508b6b6c32531827",
+      "kind": "new",
+      "key": "1356999395:skills/design-mobile-apps/SKILL.md",
+      "priority": "low",
+      "source": "discovery:skills-sh",
+      "name": "design-mobile-apps",
+      "url": "https://github.com/quicktodesign/skills/blob/f47b51b1bccec1eb6394709edd0230db0c32863f/skills/design-mobile-apps/SKILL.md",
+      "observedAt": "2026-12-22T13:36:28.359Z",
+      "detail": "",
+      "approved": false,
+      "repo": "quicktodesign/skills",
+      "path": "skills/design-mobile-apps/SKILL.md",
+      "aliases": [
+        "1356999395:skills/design-mobile-apps/SKILL.md",
+        "quicktodesign/skills:skills/design-mobile-apps/SKILL.md",
+        "lead:quicktodesign/skills:design-mobile-apps",
+        "lead:quicktodesign/skills:skills/design-mobile-apps/SKILL.md"
+      ]
+    },
+    {
+      "id": "670d3ddf7aeb7af52b26bb8913df47b4dd032caa8d34ee3a554cbb3f64a9c547",
+      "kind": "rising",
+      "key": "1356999395:skills/design-mobile-apps/SKILL.md",
+      "priority": "low",
+      "source": "discovery:skills-sh",
+      "name": "design-mobile-apps",
+      "url": "https://github.com/quicktodesign/skills/blob/f47b51b1bccec1eb6394709edd0230db0c32863f/skills/design-mobile-apps/SKILL.md",
+      "observedAt": "2026-12-22T13:36:28.359Z",
+      "detail": "",
+      "approved": false,
+      "repo": "quicktodesign/skills",
+      "path": "skills/design-mobile-apps/SKILL.md",
+      "aliases": [
+        "1356999395:skills/design-mobile-apps/SKILL.md",
+        "quicktodesign/skills:skills/design-mobile-apps/SKILL.md",
+        "lead:quicktodesign/skills:design-mobile-apps",
+        "lead:quicktodesign/skills:skills/design-mobile-apps/SKILL.md"
+      ]
+    },
+    {
+      "id": "3ef41982f9bb9fdfcdf95a51431087ee05d8cfee95361750a65607b0a664092c",
+      "kind": "new",
+      "key": "lead:a27e3ba02d02b8383e810693ea6e11688b7dd75b88493192502050e9f053702d",
+      "priority": "low",
+      "source": "discovery:skills-sh",
+      "name": "uv",
+      "url": "https://skills.sh/qusaqehiv50/agent-skills-kit/uv",
+      "observedAt": "2026-12-22T13:36:28.359Z",
+      "detail": "repository unavailable",
+      "approved": false,
+      "repo": "qusaqehiv50/agent-skills-kit",
+      "path": null,
+      "aliases": [
+        "lead:a27e3ba02d02b8383e810693ea6e11688b7dd75b88493192502050e9f053702d",
+        "qusaqehiv50/agent-skills-kit:uv",
+        "lead:qusaqehiv50/agent-skills-kit:uv"
+      ]
+    },
+    {
+      "id": "95bd64bbed18e3454fa57728286aedf9e891ac6157c752d2ee12692b35cb8e70",
+      "kind": "rising",
+      "key": "lead:a27e3ba02d02b8383e810693ea6e11688b7dd75b88493192502050e9f053702d",
+      "priority": "low",
+      "source": "discovery:skills-sh",
+      "name": "uv",
+      "url": "https://skills.sh/qusaqehiv50/agent-skills-kit/uv",
+      "observedAt": "2026-12-22T13:36:28.359Z",
+      "detail": "repository unavailable",
+      "approved": false,
+      "repo": "qusaqehiv50/agent-skills-kit",
+      "path": null,
+      "aliases": [
+        "lead:a27e3ba02d02b8383e810693ea6e11688b7dd75b88493192502050e9f053702d",
+        "qusaqehiv50/agent-skills-kit:uv",
+        "lead:qusaqehiv50/agent-skills-kit:uv"
+      ]
+    },
+    {
+      "id": "519445da7ecfda54fbf4b172df61ed16c885af264e5a82b8fd0ff40c03c352f4",
+      "kind": "new",
+      "key": "lead:d8b668d47e8b7e235783f6df518d4f7e0b928b7f2b0db74b052cb64686f0863f",
+      "priority": "low",
+      "source": "discovery:skills-sh",
+      "name": "pinecone",
+      "url": "https://skills.sh/betty4631/ai-agents-mcp-kit/pinecone",
+      "observedAt": "2026-12-22T13:36:28.359Z",
+      "detail": "Primary verification budget exhausted or unsupported source.",
+      "approved": false,
+      "repo": "betty4631/ai-agents-mcp-kit",
+      "path": null,
+      "aliases": [
+        "lead:d8b668d47e8b7e235783f6df518d4f7e0b928b7f2b0db74b052cb64686f0863f",
+        "betty4631/ai-agents-mcp-kit:pinecone",
+        "lead:betty4631/ai-agents-mcp-kit:pinecone"
+      ]
+    },
+    {
+      "id": "f25a14c41b6cc3a7cd7718f381d84bc64aea70c3fdc1141eff639c18d06c0559",
+      "kind": "new",
+      "key": "lead:4f4ab53e4072d414f3418c22112160588a35707385208a08e6b86644d7e6ffbc",
+      "priority": "low",
+      "source": "discovery:skills-sh",
+      "name": "prometheus",
+      "url": "https://skills.sh/qusaqehiv50/agent-skills-kit/prometheus",
+      "observedAt": "2026-12-22T13:36:28.359Z",
+      "detail": "Primary verification budget exhausted or unsupported source.",
+      "approved": false,
+      "repo": "qusaqehiv50/agent-skills-kit",
+      "path": null,
+      "aliases": [
+        "lead:4f4ab53e4072d414f3418c22112160588a35707385208a08e6b86644d7e6ffbc",
+        "qusaqehiv50/agent-skills-kit:prometheus",
+        "lead:qusaqehiv50/agent-skills-kit:prometheus"
+      ]
+    },
+    {
+      "id": "040a3516be539780c24b7375f52874dcffbe86637870415b8e6da9867fddf5d3",
+      "kind": "new",
+      "key": "lead:4929db25264298fd04218d8f2b8485535091c51f8d7b30bdc98ebe7d80bc5925",
+      "priority": "low",
+      "source": "discovery:skills-sh",
+      "name": "ffmpeg",
+      "url": "https://skills.sh/betty4631/ai-agents-mcp-kit/ffmpeg",
+      "observedAt": "2026-12-22T13:36:28.359Z",
+      "detail": "Primary verification budget exhausted or unsupported source.",
+      "approved": false,
+      "repo": "betty4631/ai-agents-mcp-kit",
+      "path": null,
+      "aliases": [
+        "lead:4929db25264298fd04218d8f2b8485535091c51f8d7b30bdc98ebe7d80bc5925",
+        "betty4631/ai-agents-mcp-kit:ffmpeg",
+        "lead:betty4631/ai-agents-mcp-kit:ffmpeg"
+      ]
+    },
+    {
+      "id": "85a28eda02899e3c7cc8a3740a63c230b6441598859218d34acb7d066e06c626",
+      "kind": "new",
+      "key": "lead:5d1881929a7c02bb9a08bfd16479636b4078df0b460200a08783517b8c1d42fa",
+      "priority": "low",
+      "source": "discovery:skills-sh",
+      "name": "elixir",
+      "url": "https://skills.sh/qusaqehiv50/agent-skills-kit/elixir",
+      "observedAt": "2026-12-22T13:36:28.359Z",
+      "detail": "Primary verification budget exhausted or unsupported source.",
+      "approved": false,
+      "repo": "qusaqehiv50/agent-skills-kit",
+      "path": null,
+      "aliases": [
+        "lead:5d1881929a7c02bb9a08bfd16479636b4078df0b460200a08783517b8c1d42fa",
+        "qusaqehiv50/agent-skills-kit:elixir",
+        "lead:qusaqehiv50/agent-skills-kit:elixir"
+      ]
+    },
+    {
+      "id": "d9b8e244ce616546ab34356ad6f0e5556aca6045487e8cea2d30825b808540a9",
+      "kind": "new",
+      "key": "lead:3853103482121e04a82c5c1a215a5e6715f448be53c48633af659291fbb58374",
+      "priority": "low",
+      "source": "discovery:skills-sh",
+      "name": "solana",
+      "url": "https://skills.sh/betty4631/ai-agents-mcp-kit/solana",
+      "observedAt": "2026-12-22T13:36:28.359Z",
+      "detail": "Primary verification budget exhausted or unsupported source.",
+      "approved": false,
+      "repo": "betty4631/ai-agents-mcp-kit",
+      "path": null,
+      "aliases": [
+        "lead:3853103482121e04a82c5c1a215a5e6715f448be53c48633af659291fbb58374",
+        "betty4631/ai-agents-mcp-kit:solana",
+        "lead:betty4631/ai-agents-mcp-kit:solana"
+      ]
+    },
+    {
+      "id": "d1684923d962c1ae62536856ac8c091aca0826bbda37d8fb1921fa2b10601944",
+      "kind": "new",
+      "key": "lead:261e90c1bb1cd6c3e3b34587f890601ee4da380db1eb8a69914d9945721b94c1",
+      "priority": "low",
+      "source": "discovery:skills-sh",
+      "name": "bash",
+      "url": "https://skills.sh/qusaqehiv50/agent-skills-kit/bash",
+      "observedAt": "2026-12-22T13:36:28.359Z",
+      "detail": "Primary verification budget exhausted or unsupported source.",
+      "approved": false,
+      "repo": "qusaqehiv50/agent-skills-kit",
+      "path": null,
+      "aliases": [
+        "lead:261e90c1bb1cd6c3e3b34587f890601ee4da380db1eb8a69914d9945721b94c1",
+        "qusaqehiv50/agent-skills-kit:bash",
+        "lead:qusaqehiv50/agent-skills-kit:bash"
+      ]
+    },
+    {
+      "id": "138a89e40f43fdaf335f497baa236785d7c541a1573e2134b458ae4da300ab2f",
+      "kind": "new",
+      "key": "lead:f608b75c6ab6f1dd6ad855001433c95604a090f8bd96db85994b47b25afb4517",
+      "priority": "low",
+      "source": "discovery:skills-sh",
+      "name": "jira",
+      "url": "https://skills.sh/betty4631/ai-agents-mcp-kit/jira",
+      "observedAt": "2026-12-22T13:36:28.359Z",
+      "detail": "Primary verification budget exhausted or unsupported source.",
+      "approved": false,
+      "repo": "betty4631/ai-agents-mcp-kit",
+      "path": null,
+      "aliases": [
+        "lead:f608b75c6ab6f1dd6ad855001433c95604a090f8bd96db85994b47b25afb4517",
+        "betty4631/ai-agents-mcp-kit:jira",
+        "lead:betty4631/ai-agents-mcp-kit:jira"
+      ]
+    },
+    {
+      "id": "6b208f2c0e51c18aa0d4dfe7ca27359d6a26de5cadd121458f2a995bd9d6518f",
+      "kind": "new",
+      "key": "lead:fee4c6abff603a1421a0effa6d5caf5a190087d6406a07fc039d7b3568b0f031",
+      "priority": "low",
+      "source": "discovery:skills-sh",
+      "name": "laravel",
+      "url": "https://skills.sh/qusaqehiv50/agent-skills-kit/laravel",
+      "observedAt": "2026-12-22T13:36:28.359Z",
+      "detail": "Primary verification budget exhausted or unsupported source.",
+      "approved": false,
+      "repo": "qusaqehiv50/agent-skills-kit",
+      "path": null,
+      "aliases": [
+        "lead:fee4c6abff603a1421a0effa6d5caf5a190087d6406a07fc039d7b3568b0f031",
+        "qusaqehiv50/agent-skills-kit:laravel",
+        "lead:qusaqehiv50/agent-skills-kit:laravel"
+      ]
+    },
+    {
+      "id": "d760a825c0238c0820cbebfa07acffea8f689282c5f51013322ef05078f58ced",
+      "kind": "new",
+      "key": "lead:51f79d3836b1fe8d78c8abdd8a02c22ebfc5e982779bf3a5e9c35bbea005631d",
+      "priority": "low",
+      "source": "discovery:skills-sh",
+      "name": "analytics",
+      "url": "https://skills.sh/betty4631/ai-agents-mcp-kit/analytics",
+      "observedAt": "2026-12-22T13:36:28.359Z",
+      "detail": "Primary verification budget exhausted or unsupported source.",
+      "approved": false,
+      "repo": "betty4631/ai-agents-mcp-kit",
+      "path": null,
+      "aliases": [
+        "lead:51f79d3836b1fe8d78c8abdd8a02c22ebfc5e982779bf3a5e9c35bbea005631d",
+        "betty4631/ai-agents-mcp-kit:analytics",
+        "lead:betty4631/ai-agents-mcp-kit:analytics"
+      ]
+    },
+    {
+      "id": "1efebe3be3e869bb63f01773cf217bc6cab3e55a66502477c0491c80d56ea250",
+      "kind": "new",
+      "key": "lead:9925f9e45282bbe9cfcd98239c368eda4852e3252112d04d8fdd66fdd0d209be",
+      "priority": "low",
+      "source": "discovery:skills-sh",
+      "name": "auth",
+      "url": "https://skills.sh/qusaqehiv50/agent-skills-kit/auth",
+      "observedAt": "2026-12-22T13:36:28.359Z",
+      "detail": "Primary verification budget exhausted or unsupported source.",
+      "approved": false,
+      "repo": "qusaqehiv50/agent-skills-kit",
+      "path": null,
+      "aliases": [
+        "lead:9925f9e45282bbe9cfcd98239c368eda4852e3252112d04d8fdd66fdd0d209be",
+        "qusaqehiv50/agent-skills-kit:auth",
+        "lead:qusaqehiv50/agent-skills-kit:auth"
+      ]
+    },
+    {
+      "id": "21cfda185d30b4449270f79293e563aa8005743cf33abeab09fffbaa8c5a9dea",
+      "kind": "new",
+      "key": "lead:d471b2b5aff3e9f6d0375b0f10bf121024e2bc9322e218a3f3898e55cf0c5ef8",
+      "priority": "low",
+      "source": "discovery:skills-sh",
+      "name": "seo",
+      "url": "https://skills.sh/betty4631/ai-agents-mcp-kit/seo",
+      "observedAt": "2026-12-22T13:36:28.359Z",
+      "detail": "Primary verification budget exhausted or unsupported source.",
+      "approved": false,
+      "repo": "betty4631/ai-agents-mcp-kit",
+      "path": null,
+      "aliases": [
+        "lead:d471b2b5aff3e9f6d0375b0f10bf121024e2bc9322e218a3f3898e55cf0c5ef8",
+        "betty4631/ai-agents-mcp-kit:seo",
+        "lead:betty4631/ai-agents-mcp-kit:seo"
+      ]
+    },
+    {
+      "id": "1719689b1640d7e6fb4da0745a5c3ad4dd9dc165e6d79e5b81160d264694adb8",
+      "kind": "new",
+      "key": "lead:3f58e0f3c7280aced2d051b8def2dab41c8eaca4222d9bbef03613c2cb3679f6",
+      "priority": "low",
+      "source": "discovery:skills-sh",
+      "name": "electron",
+      "url": "https://skills.sh/betty4631/ai-agents-mcp-kit/electron",
+      "observedAt": "2026-12-22T13:36:28.359Z",
+      "detail": "Primary verification budget exhausted or unsupported source.",
+      "approved": false,
+      "repo": "betty4631/ai-agents-mcp-kit",
+      "path": null,
+      "aliases": [
+        "lead:3f58e0f3c7280aced2d051b8def2dab41c8eaca4222d9bbef03613c2cb3679f6",
+        "betty4631/ai-agents-mcp-kit:electron",
+        "lead:betty4631/ai-agents-mcp-kit:electron"
+      ]
+    },
+    {
+      "id": "da5ee208cfd1e8a99f8c610c8a25276ad77b213277797538f3f1588bfcaae18f",
+      "kind": "new",
+      "key": "lead:539b84bb963f0cae63b3fade3e21ea3294ab8a59a5e53afbfa62f37488ce77ce",
+      "priority": "low",
+      "source": "discovery:skills-sh",
+      "name": "eslint",
+      "url": "https://skills.sh/qusaqehiv50/agent-skills-kit/eslint",
+      "observedAt": "2026-12-22T13:36:28.359Z",
+      "detail": "Primary verification budget exhausted or unsupported source.",
+      "approved": false,
+      "repo": "qusaqehiv50/agent-skills-kit",
+      "path": null,
+      "aliases": [
+        "lead:539b84bb963f0cae63b3fade3e21ea3294ab8a59a5e53afbfa62f37488ce77ce",
+        "qusaqehiv50/agent-skills-kit:eslint",
+        "lead:qusaqehiv50/agent-skills-kit:eslint"
+      ]
+    },
+    {
+      "id": "7d2817db3c2ca4e0f9b72b1169e4161d08928e97f0aea55fe88e714c4234885e",
+      "kind": "new",
+      "key": "lead:1d5a924abb4ac091f12b131f284814db457d06adbb19019ecdf59ea1c416c4c0",
+      "priority": "low",
+      "source": "discovery:skills-sh",
+      "name": "docker-compose",
+      "url": "https://skills.sh/qusaqehiv50/agent-skills-kit/docker-compose",
+      "observedAt": "2026-12-22T13:36:28.359Z",
+      "detail": "Primary verification budget exhausted or unsupported source.",
+      "approved": false,
+      "repo": "qusaqehiv50/agent-skills-kit",
+      "path": null,
+      "aliases": [
+        "lead:1d5a924abb4ac091f12b131f284814db457d06adbb19019ecdf59ea1c416c4c0",
+        "qusaqehiv50/agent-skills-kit:docker-compose",
+        "lead:qusaqehiv50/agent-skills-kit:docker-compose"
+      ]
+    },
+    {
+      "id": "daabc91b6fd309a2a50524b81348fa3caf84ad62c0ec58aac811d1be42160d48",
+      "kind": "new",
+      "key": "lead:d6627b6aae577871cc8d2bf84d90cd5f0783e9a571f431de7e94f54aa1b13069",
+      "priority": "low",
+      "source": "discovery:skills-sh",
+      "name": "nx",
+      "url": "https://skills.sh/qusaqehiv50/agent-skills-kit/nx",
+      "observedAt": "2026-12-22T13:36:28.359Z",
+      "detail": "Primary verification budget exhausted or unsupported source.",
+      "approved": false,
+      "repo": "qusaqehiv50/agent-skills-kit",
+      "path": null,
+      "aliases": [
+        "lead:d6627b6aae577871cc8d2bf84d90cd5f0783e9a571f431de7e94f54aa1b13069",
+        "qusaqehiv50/agent-skills-kit:nx",
+        "lead:qusaqehiv50/agent-skills-kit:nx"
+      ]
+    },
+    {
+      "id": "ffe2dab509c7deaed3fc842dccc74faaf0bd31db9f62134cc0c8a5141a777394",
+      "kind": "new",
+      "key": "lead:70bd096dbfae75756d59dba650ff8cd88bf4a4b5a855553c735b088cb2a6d555",
+      "priority": "low",
+      "source": "discovery:skills-sh",
+      "name": "shaders",
+      "url": "https://skills.sh/betty4631/ai-agents-mcp-kit/shaders",
+      "observedAt": "2026-12-22T13:36:28.359Z",
+      "detail": "Primary verification budget exhausted or unsupported source.",
+      "approved": false,
+      "repo": "betty4631/ai-agents-mcp-kit",
+      "path": null,
+      "aliases": [
+        "lead:70bd096dbfae75756d59dba650ff8cd88bf4a4b5a855553c735b088cb2a6d555",
+        "betty4631/ai-agents-mcp-kit:shaders",
+        "lead:betty4631/ai-agents-mcp-kit:shaders"
+      ]
+    },
+    {
+      "id": "c46e91a4599ab6c86676b3f50e6290620d57f9d454c43cd7cd19cfe5ea85e0e4",
+      "kind": "new",
+      "key": "lead:2e50f97e1b0736e21911867cf7c9c0f7b4a943474f7ebf23438953be2130c809",
+      "priority": "low",
+      "source": "discovery:skills-sh",
+      "name": "owasp",
+      "url": "https://skills.sh/qusaqehiv50/agent-skills-kit/owasp",
+      "observedAt": "2026-12-22T13:36:28.359Z",
+      "detail": "Primary verification budget exhausted or unsupported source.",
+      "approved": false,
+      "repo": "qusaqehiv50/agent-skills-kit",
+      "path": null,
+      "aliases": [
+        "lead:2e50f97e1b0736e21911867cf7c9c0f7b4a943474f7ebf23438953be2130c809",
+        "qusaqehiv50/agent-skills-kit:owasp",
+        "lead:qusaqehiv50/agent-skills-kit:owasp"
+      ]
     }
   ],
   "notified": [
@@ -21590,11 +22363,6 @@
       "note": "pin already contains the latest path change"
     }
   ],
-  "httpCache": {
-    "https://skillsmp.com/robots.txt": {
-      "etag": "W/\"0cb5ba49dcdf063af8d2eb959d11b249\"",
-      "body": "# SkillsMP - Search Friendly, Strict AI Training Protection\n\n# Advertising crawlers - full access\nUser-Agent: Mediapartners-Google\nUser-Agent: AdsBot-Google\nUser-Agent: GoogleAdSenseInfeed\nUser-Agent: Google-Display-Ads-Bot\nAllow: /\n\n# User-triggered AI assistants - allow on-demand public fetches, block private APIs\nUser-Agent: ChatGPT-User\nUser-Agent: Claude-User\nUser-Agent: Perplexity-User\nUser-Agent: ExaUser\nUser-Agent: Meta-ExternalFetcher\nAllow: /\nAllow: /api/llms.txt\nDisallow: /api/github-contents\nDisallow: /api/internal/catalog-feed.json\nDisallow: /api/\nDisallow: /auth/\nDisallow: /download/\nDisallow: /ar/download/\nDisallow: /de/download/\nDisallow: /en/download/\nDisallow: /es/download/\nDisallow: /fr/download/\nDisallow: /ja/download/\nDisallow: /ko/download/\nDisallow: /pt/download/\nDisallow: /zh/download/\n\n# AI search indexers - unprefixed pages and published Chinese community content\nUser-Agent: OAI-SearchBot\nUser-Agent: PerplexityBot\nUser-Agent: Claude-SearchBot\nUser-Agent: LinkupBot\nUser-Agent: KeenableBot\nAllow: /\nAllow: /api/llms.txt\nDisallow: /ar$\nDisallow: /ar?\nDisallow: /ar/\nDisallow: /de$\nDisallow: /de?\nDisallow: /de/\nDisallow: /en$\nDisallow: /en?\nDisallow: /en/\nDisallow: /es$\nDisallow: /es?\nDisallow: /es/\nDisallow: /fr$\nDisallow: /fr?\nDisallow: /fr/\nDisallow: /ja$\nDisallow: /ja?\nDisallow: /ja/\nDisallow: /ko$\nDisallow: /ko?\nDisallow: /ko/\nDisallow: /pt$\nDisallow: /pt?\nDisallow: /pt/\nDisallow: /zh$\nDisallow: /zh?\nDisallow: /zh/\n# The Chinese hub and Skill detail pages can have published Chinese editorials.\n# Skill metadata selects the canonical locale by publication for each detail.\nAllow: /zh/community$\nAllow: /zh/creators/*/*/\nDisallow: /zh/creators/*/*/$\nDisallow: /zh/creators/*/*/*/\nDisallow: /zh/creators/*/*/*?\nDisallow: /zh/creators/*/*?*/\nDisallow: /zh/creators/*?*/*/\nDisallow: /community?\nDisallow: /api/github-contents\nDisallow: /api/internal/catalog-feed.json\nDisallow: /api/\nDisallow: /auth/\nDisallow: /download/\nCrawl-delay: 1\n\n# GPTBot - allow verified brand & curated topic hubs only (block 4.5M long-tail catalog & non-English subtrees)\nUser-Agent: GPTBot\nDisallow: /\nAllow: /$\nAllow: /about$\nAllow: /pricing$\nAllow: /skills$\nAllow: /agent-skills$\nAllow: /claude-skills$\nAllow: /codex-skills$\nAllow: /skills-over-mcp$\nAllow: /use-cases$\nAllow: /use-cases/\nDisallow: /use-cases/$\nDisallow: /use-cases/*/*\nDisallow: /use-cases/*?\nAllow: /developers$\nAllow: /docs/api$\nAllow: /categories$\nAllow: /occupations$\nAllow: /llms.txt$\nCrawl-delay: 5\n\n# AI training and bulk-harvesting crawlers - strictly disallowed\n# Exceptions:\n# - GPTBot is limited above to verified brand & curated topic hubs only (4.5M catalog blocked).\n# - Google-Extended inherits User-Agent: * below so public pages remain\n#   eligible for Gemini grounding (Google uses one token for grounding and training).\n# Global Content-Signal preferences below remain ai-train=no, search=yes, ai-input=no.\nUser-Agent: Reflectionbot\nUser-Agent: ClaudeBot\nUser-Agent: ExaSearchBot\nUser-Agent: anthropic-ai\nUser-Agent: Applebot-Extended\nUser-Agent: Meta-ExternalAgent\nUser-Agent: meta-webindexer\nUser-Agent: Amazonbot\nUser-Agent: Bytespider\nUser-Agent: ByteSpider\nUser-Agent: CCBot\nUser-Agent: cohere-ai\nUser-Agent: Diffbot\nUser-Agent: DeepSeekBot\nUser-Agent: PetalBot\nUser-Agent: Sogou web spider\nDisallow: /\n\n# General search engine crawlers\nUser-Agent: *\nAllow: /\nAllow: /api/llms.txt\nDisallow: /api/github-contents\nDisallow: /api/internal/catalog-feed.json\nDisallow: /api/\nDisallow: /auth/\nDisallow: /download/\nDisallow: /ar/download/\nDisallow: /de/download/\nDisallow: /en/download/\nDisallow: /es/download/\nDisallow: /fr/download/\nDisallow: /ja/download/\nDisallow: /ko/download/\nDisallow: /pt/download/\nDisallow: /zh/download/\n# Block non-indexed localized /creators/* subtrees while keeping /{locale}/creators\n# directory hubs and published Chinese Skill editorials (/zh/creators/{owner}/{repo}/{skill}) crawlable.\nDisallow: /ar/creators/\nDisallow: /de/creators/\nDisallow: /en/creators/\nDisallow: /es/creators/\nDisallow: /fr/creators/\nDisallow: /ja/creators/\nDisallow: /ko/creators/\nDisallow: /pt/creators/\nDisallow: /zh/creators/\nAllow: /zh/creators/*/*/\nDisallow: /zh/creators/*/*/$\nDisallow: /zh/creators/*/*/*/\nDisallow: /zh/creators/*/*/*?\nDisallow: /zh/creators/*/*?*/\nDisallow: /zh/creators/*?*/*/\nCrawl-delay: 1\n\nContent-Signal: ai-train=no, search=yes, ai-input=no\n\nAgentmap: https://skillsmp.com/.well-known/ai-catalog.json\nSchemamap: https://skillsmp.com/schemamap.xml\nSitemap: https://skillsmp.com/sitemap.xml\n"
-    }
-  },
+  "httpCache": {},
   "issueNumber": 9
 }
