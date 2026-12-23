@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "scannedAt": "2026-12-22T13:36:28.359Z",
+  "scannedAt": "2026-12-23T13:13:04.227Z",
   "sources": {
     "upstream:mattpocock/skills": {
       "repository": "mattpocock/skills",
@@ -11184,6 +11184,268 @@
       ]
     },
     {
+      "id": "ec575c3b280902a31a6ae3aa6896f8dfb52175891fcb058206ed7234e903853f",
+      "kind": "content-changed",
+      "key": "1148788086:skills/engineering/domain-modeling/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:mattpocock/skills",
+      "name": "domain-modeling",
+      "url": "https://github.com/mattpocock/skills/blob/9ea1c1c10c8cb59cb34d2f9f3c9f20199c144280/skills/engineering/domain-modeling/SKILL.md",
+      "observedAt": "2026-12-23T13:13:04.227Z",
+      "detail": "Content changed; semantic significance requires review.",
+      "approved": true,
+      "repo": "mattpocock/skills",
+      "path": "skills/engineering/domain-modeling/SKILL.md",
+      "aliases": [
+        "1148788086:skills/engineering/domain-modeling/SKILL.md",
+        "mattpocock/skills:skills/engineering/domain-modeling/SKILL.md",
+        "lead:mattpocock/skills:domain-modeling",
+        "lead:mattpocock/skills:skills/engineering/domain-modeling/SKILL.md"
+      ]
+    },
+    {
+      "id": "6a06a7f9bbeec06994e123310c88acdbeb5e5b32844bbc099405101c165aa295",
+      "kind": "content-changed",
+      "key": "1061953414:skills/claude-api/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:anthropics/skills",
+      "name": "claude-api",
+      "url": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/claude-api/SKILL.md",
+      "observedAt": "2026-12-23T13:13:04.227Z",
+      "detail": "Content changed; semantic significance requires review.",
+      "approved": false,
+      "repo": "anthropics/skills",
+      "path": "skills/claude-api/SKILL.md",
+      "aliases": [
+        "1061953414:skills/claude-api/SKILL.md",
+        "anthropics/skills:skills/claude-api/SKILL.md",
+        "lead:anthropics/skills:claude-api",
+        "lead:anthropics/skills:skills/claude-api/SKILL.md"
+      ]
+    },
+    {
+      "id": "f8dac9a60098b02aa821ac23ffbc89a6a37f419bcee83fe0644a0f94d345fe6e",
+      "kind": "content-changed",
+      "key": "1000362065:skills/acquire-codebase-knowledge/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:github/awesome-copilot",
+      "name": "acquire-codebase-knowledge",
+      "url": "https://github.com/github/awesome-copilot/blob/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/acquire-codebase-knowledge/SKILL.md",
+      "observedAt": "2026-12-23T13:13:04.227Z",
+      "detail": "Content changed; semantic significance requires review.",
+      "approved": false,
+      "repo": "github/awesome-copilot",
+      "path": "skills/acquire-codebase-knowledge/SKILL.md",
+      "aliases": [
+        "1000362065:skills/acquire-codebase-knowledge/SKILL.md",
+        "github/awesome-copilot:skills/acquire-codebase-knowledge/SKILL.md",
+        "lead:github/awesome-copilot:acquire-codebase-knowledge",
+        "lead:github/awesome-copilot:skills/acquire-codebase-knowledge/SKILL.md"
+      ]
+    },
+    {
+      "id": "3c34acccc8d715249ddc794226745683e0dd70b83ec7dd39e0486fdb2daf0aab",
+      "kind": "new",
+      "key": "1000362065:skills/ios-accessibility-localization/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:github/awesome-copilot",
+      "name": "skills/ios-accessibility-localization/SKILL.md",
+      "url": "https://github.com/github/awesome-copilot/blob/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/ios-accessibility-localization/SKILL.md",
+      "observedAt": "2026-12-23T13:13:04.227Z",
+      "detail": "",
+      "approved": false,
+      "repo": "github/awesome-copilot",
+      "path": "skills/ios-accessibility-localization/SKILL.md",
+      "aliases": [
+        "1000362065:skills/ios-accessibility-localization/SKILL.md",
+        "github/awesome-copilot:skills/ios-accessibility-localization/SKILL.md",
+        "lead:github/awesome-copilot:skills/ios-accessibility-localization/SKILL.md"
+      ]
+    },
+    {
+      "id": "b47f748dbd6ffa74a944c6f6d44b517e73738df98e01f432188949e1edce57ad",
+      "kind": "new",
+      "key": "1000362065:skills/ios-app-architecture/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:github/awesome-copilot",
+      "name": "skills/ios-app-architecture/SKILL.md",
+      "url": "https://github.com/github/awesome-copilot/blob/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/ios-app-architecture/SKILL.md",
+      "observedAt": "2026-12-23T13:13:04.227Z",
+      "detail": "",
+      "approved": false,
+      "repo": "github/awesome-copilot",
+      "path": "skills/ios-app-architecture/SKILL.md",
+      "aliases": [
+        "1000362065:skills/ios-app-architecture/SKILL.md",
+        "github/awesome-copilot:skills/ios-app-architecture/SKILL.md",
+        "lead:github/awesome-copilot:skills/ios-app-architecture/SKILL.md"
+      ]
+    },
+    {
+      "id": "005edd5cace55dc668b88e9f018985a5add79a946aef937aeed61205564e80ed",
+      "kind": "new",
+      "key": "1000362065:skills/ios-platform-features/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:github/awesome-copilot",
+      "name": "skills/ios-platform-features/SKILL.md",
+      "url": "https://github.com/github/awesome-copilot/blob/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/ios-platform-features/SKILL.md",
+      "observedAt": "2026-12-23T13:13:04.227Z",
+      "detail": "",
+      "approved": false,
+      "repo": "github/awesome-copilot",
+      "path": "skills/ios-platform-features/SKILL.md",
+      "aliases": [
+        "1000362065:skills/ios-platform-features/SKILL.md",
+        "github/awesome-copilot:skills/ios-platform-features/SKILL.md",
+        "lead:github/awesome-copilot:skills/ios-platform-features/SKILL.md"
+      ]
+    },
+    {
+      "id": "1e4b19f32a3cd846e55658870c4faea3533d48ef0c7b345d5368b455a9f05b2b",
+      "kind": "new",
+      "key": "1000362065:skills/ios-testing-debugging/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:github/awesome-copilot",
+      "name": "skills/ios-testing-debugging/SKILL.md",
+      "url": "https://github.com/github/awesome-copilot/blob/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/ios-testing-debugging/SKILL.md",
+      "observedAt": "2026-12-23T13:13:04.227Z",
+      "detail": "",
+      "approved": false,
+      "repo": "github/awesome-copilot",
+      "path": "skills/ios-testing-debugging/SKILL.md",
+      "aliases": [
+        "1000362065:skills/ios-testing-debugging/SKILL.md",
+        "github/awesome-copilot:skills/ios-testing-debugging/SKILL.md",
+        "lead:github/awesome-copilot:skills/ios-testing-debugging/SKILL.md"
+      ]
+    },
+    {
+      "id": "ba40304e0d69f97e22f085d47501c129d9e70bf9bcb74b8e14069af97d59f747",
+      "kind": "new",
+      "key": "1000362065:skills/ios-version-upgrades/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:github/awesome-copilot",
+      "name": "skills/ios-version-upgrades/SKILL.md",
+      "url": "https://github.com/github/awesome-copilot/blob/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/ios-version-upgrades/SKILL.md",
+      "observedAt": "2026-12-23T13:13:04.227Z",
+      "detail": "",
+      "approved": false,
+      "repo": "github/awesome-copilot",
+      "path": "skills/ios-version-upgrades/SKILL.md",
+      "aliases": [
+        "1000362065:skills/ios-version-upgrades/SKILL.md",
+        "github/awesome-copilot:skills/ios-version-upgrades/SKILL.md",
+        "lead:github/awesome-copilot:skills/ios-version-upgrades/SKILL.md"
+      ]
+    },
+    {
+      "id": "eaf6d667881677d06615b400eabc925eb1251b5e22710d233a67af76e4ca13da",
+      "kind": "content-changed",
+      "key": "1000362065:skills/repo-story-time/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:github/awesome-copilot",
+      "name": "skills/repo-story-time/SKILL.md",
+      "url": "https://github.com/github/awesome-copilot/blob/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/repo-story-time/SKILL.md",
+      "observedAt": "2026-12-23T13:13:04.227Z",
+      "detail": "Content changed; semantic significance requires review.",
+      "approved": false,
+      "repo": "github/awesome-copilot",
+      "path": "skills/repo-story-time/SKILL.md",
+      "aliases": [
+        "1000362065:skills/repo-story-time/SKILL.md",
+        "github/awesome-copilot:skills/repo-story-time/SKILL.md",
+        "lead:github/awesome-copilot:skills/repo-story-time/SKILL.md"
+      ]
+    },
+    {
+      "id": "6d3009179612995c3d48bff4ae039891a405aa961017a9c99c559e9e22101d90",
+      "kind": "new",
+      "key": "1000362065:skills/swift-concurrency/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:github/awesome-copilot",
+      "name": "skills/swift-concurrency/SKILL.md",
+      "url": "https://github.com/github/awesome-copilot/blob/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/swift-concurrency/SKILL.md",
+      "observedAt": "2026-12-23T13:13:04.227Z",
+      "detail": "",
+      "approved": false,
+      "repo": "github/awesome-copilot",
+      "path": "skills/swift-concurrency/SKILL.md",
+      "aliases": [
+        "1000362065:skills/swift-concurrency/SKILL.md",
+        "github/awesome-copilot:skills/swift-concurrency/SKILL.md",
+        "lead:github/awesome-copilot:skills/swift-concurrency/SKILL.md"
+      ]
+    },
+    {
+      "id": "d1a40789cb495d82d82b3825cabdec17b336b4addfc0d18d46c168add97aa794",
+      "kind": "new",
+      "key": "1000362065:skills/swift-language/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:github/awesome-copilot",
+      "name": "skills/swift-language/SKILL.md",
+      "url": "https://github.com/github/awesome-copilot/blob/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/swift-language/SKILL.md",
+      "observedAt": "2026-12-23T13:13:04.227Z",
+      "detail": "",
+      "approved": false,
+      "repo": "github/awesome-copilot",
+      "path": "skills/swift-language/SKILL.md",
+      "aliases": [
+        "1000362065:skills/swift-language/SKILL.md",
+        "github/awesome-copilot:skills/swift-language/SKILL.md",
+        "lead:github/awesome-copilot:skills/swift-language/SKILL.md"
+      ]
+    },
+    {
+      "id": "ff7a01b290ea071df95b06313743cd9ab4764d1b14a09a815ec2ceb9dfcecc89",
+      "kind": "new",
+      "key": "1000362065:skills/swiftdata/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:github/awesome-copilot",
+      "name": "skills/swiftdata/SKILL.md",
+      "url": "https://github.com/github/awesome-copilot/blob/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/swiftdata/SKILL.md",
+      "observedAt": "2026-12-23T13:13:04.227Z",
+      "detail": "",
+      "approved": false,
+      "repo": "github/awesome-copilot",
+      "path": "skills/swiftdata/SKILL.md",
+      "aliases": [
+        "1000362065:skills/swiftdata/SKILL.md",
+        "github/awesome-copilot:skills/swiftdata/SKILL.md",
+        "lead:github/awesome-copilot:skills/swiftdata/SKILL.md"
+      ]
+    },
+    {
+      "id": "55fbce6801af1c74e5442f61f2aa60e26147db725b683b5bd65ef5bf18741615",
+      "kind": "new",
+      "key": "1000362065:skills/swiftui/SKILL.md",
+      "priority": "medium",
+      "source": "upstream:github/awesome-copilot",
+      "name": "skills/swiftui/SKILL.md",
+      "url": "https://github.com/github/awesome-copilot/blob/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/swiftui/SKILL.md",
+      "observedAt": "2026-12-23T13:13:04.227Z",
+      "detail": "",
+      "approved": false,
+      "repo": "github/awesome-copilot",
+      "path": "skills/swiftui/SKILL.md",
+      "aliases": [
+        "1000362065:skills/swiftui/SKILL.md",
+        "github/awesome-copilot:skills/swiftui/SKILL.md",
+        "lead:github/awesome-copilot:skills/swiftui/SKILL.md"
+      ]
+    },
+    {
+      "id": "cff1f4ae08d7d2c1563ef199fc228275dbd66cd46b8fab1134dc53dad05afdad",
+      "kind": "pin-updated",
+      "key": "pin:domain-modeling",
+      "name": "domain-modeling",
+      "priority": "medium",
+      "approved": true,
+      "observedAt": "2026-12-23T13:13:04.227Z",
+      "source": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "detail": "domain-modeling: qualify generic nouns (#1642)"
+    },
+    {
       "id": "78f379e16d0d8336f4c81919a6d682da94ec8d1c5419e216c315f71145e37927",
       "kind": "new",
       "key": "lead:5d280e336002f9a292f9f9fb6e2e233f7b9859a93b9fd52d622bc4cf46bdad72",
@@ -19874,272 +20136,6 @@
         "betty4631/ai-agents-mcp-kit:ffmpeg",
         "lead:betty4631/ai-agents-mcp-kit:ffmpeg"
       ]
-    },
-    {
-      "id": "85a28eda02899e3c7cc8a3740a63c230b6441598859218d34acb7d066e06c626",
-      "kind": "new",
-      "key": "lead:5d1881929a7c02bb9a08bfd16479636b4078df0b460200a08783517b8c1d42fa",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "elixir",
-      "url": "https://skills.sh/qusaqehiv50/agent-skills-kit/elixir",
-      "observedAt": "2026-12-22T13:36:28.359Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "qusaqehiv50/agent-skills-kit",
-      "path": null,
-      "aliases": [
-        "lead:5d1881929a7c02bb9a08bfd16479636b4078df0b460200a08783517b8c1d42fa",
-        "qusaqehiv50/agent-skills-kit:elixir",
-        "lead:qusaqehiv50/agent-skills-kit:elixir"
-      ]
-    },
-    {
-      "id": "d9b8e244ce616546ab34356ad6f0e5556aca6045487e8cea2d30825b808540a9",
-      "kind": "new",
-      "key": "lead:3853103482121e04a82c5c1a215a5e6715f448be53c48633af659291fbb58374",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "solana",
-      "url": "https://skills.sh/betty4631/ai-agents-mcp-kit/solana",
-      "observedAt": "2026-12-22T13:36:28.359Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "betty4631/ai-agents-mcp-kit",
-      "path": null,
-      "aliases": [
-        "lead:3853103482121e04a82c5c1a215a5e6715f448be53c48633af659291fbb58374",
-        "betty4631/ai-agents-mcp-kit:solana",
-        "lead:betty4631/ai-agents-mcp-kit:solana"
-      ]
-    },
-    {
-      "id": "d1684923d962c1ae62536856ac8c091aca0826bbda37d8fb1921fa2b10601944",
-      "kind": "new",
-      "key": "lead:261e90c1bb1cd6c3e3b34587f890601ee4da380db1eb8a69914d9945721b94c1",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "bash",
-      "url": "https://skills.sh/qusaqehiv50/agent-skills-kit/bash",
-      "observedAt": "2026-12-22T13:36:28.359Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "qusaqehiv50/agent-skills-kit",
-      "path": null,
-      "aliases": [
-        "lead:261e90c1bb1cd6c3e3b34587f890601ee4da380db1eb8a69914d9945721b94c1",
-        "qusaqehiv50/agent-skills-kit:bash",
-        "lead:qusaqehiv50/agent-skills-kit:bash"
-      ]
-    },
-    {
-      "id": "138a89e40f43fdaf335f497baa236785d7c541a1573e2134b458ae4da300ab2f",
-      "kind": "new",
-      "key": "lead:f608b75c6ab6f1dd6ad855001433c95604a090f8bd96db85994b47b25afb4517",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "jira",
-      "url": "https://skills.sh/betty4631/ai-agents-mcp-kit/jira",
-      "observedAt": "2026-12-22T13:36:28.359Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "betty4631/ai-agents-mcp-kit",
-      "path": null,
-      "aliases": [
-        "lead:f608b75c6ab6f1dd6ad855001433c95604a090f8bd96db85994b47b25afb4517",
-        "betty4631/ai-agents-mcp-kit:jira",
-        "lead:betty4631/ai-agents-mcp-kit:jira"
-      ]
-    },
-    {
-      "id": "6b208f2c0e51c18aa0d4dfe7ca27359d6a26de5cadd121458f2a995bd9d6518f",
-      "kind": "new",
-      "key": "lead:fee4c6abff603a1421a0effa6d5caf5a190087d6406a07fc039d7b3568b0f031",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "laravel",
-      "url": "https://skills.sh/qusaqehiv50/agent-skills-kit/laravel",
-      "observedAt": "2026-12-22T13:36:28.359Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "qusaqehiv50/agent-skills-kit",
-      "path": null,
-      "aliases": [
-        "lead:fee4c6abff603a1421a0effa6d5caf5a190087d6406a07fc039d7b3568b0f031",
-        "qusaqehiv50/agent-skills-kit:laravel",
-        "lead:qusaqehiv50/agent-skills-kit:laravel"
-      ]
-    },
-    {
-      "id": "d760a825c0238c0820cbebfa07acffea8f689282c5f51013322ef05078f58ced",
-      "kind": "new",
-      "key": "lead:51f79d3836b1fe8d78c8abdd8a02c22ebfc5e982779bf3a5e9c35bbea005631d",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "analytics",
-      "url": "https://skills.sh/betty4631/ai-agents-mcp-kit/analytics",
-      "observedAt": "2026-12-22T13:36:28.359Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "betty4631/ai-agents-mcp-kit",
-      "path": null,
-      "aliases": [
-        "lead:51f79d3836b1fe8d78c8abdd8a02c22ebfc5e982779bf3a5e9c35bbea005631d",
-        "betty4631/ai-agents-mcp-kit:analytics",
-        "lead:betty4631/ai-agents-mcp-kit:analytics"
-      ]
-    },
-    {
-      "id": "1efebe3be3e869bb63f01773cf217bc6cab3e55a66502477c0491c80d56ea250",
-      "kind": "new",
-      "key": "lead:9925f9e45282bbe9cfcd98239c368eda4852e3252112d04d8fdd66fdd0d209be",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "auth",
-      "url": "https://skills.sh/qusaqehiv50/agent-skills-kit/auth",
-      "observedAt": "2026-12-22T13:36:28.359Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "qusaqehiv50/agent-skills-kit",
-      "path": null,
-      "aliases": [
-        "lead:9925f9e45282bbe9cfcd98239c368eda4852e3252112d04d8fdd66fdd0d209be",
-        "qusaqehiv50/agent-skills-kit:auth",
-        "lead:qusaqehiv50/agent-skills-kit:auth"
-      ]
-    },
-    {
-      "id": "21cfda185d30b4449270f79293e563aa8005743cf33abeab09fffbaa8c5a9dea",
-      "kind": "new",
-      "key": "lead:d471b2b5aff3e9f6d0375b0f10bf121024e2bc9322e218a3f3898e55cf0c5ef8",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "seo",
-      "url": "https://skills.sh/betty4631/ai-agents-mcp-kit/seo",
-      "observedAt": "2026-12-22T13:36:28.359Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "betty4631/ai-agents-mcp-kit",
-      "path": null,
-      "aliases": [
-        "lead:d471b2b5aff3e9f6d0375b0f10bf121024e2bc9322e218a3f3898e55cf0c5ef8",
-        "betty4631/ai-agents-mcp-kit:seo",
-        "lead:betty4631/ai-agents-mcp-kit:seo"
-      ]
-    },
-    {
-      "id": "1719689b1640d7e6fb4da0745a5c3ad4dd9dc165e6d79e5b81160d264694adb8",
-      "kind": "new",
-      "key": "lead:3f58e0f3c7280aced2d051b8def2dab41c8eaca4222d9bbef03613c2cb3679f6",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "electron",
-      "url": "https://skills.sh/betty4631/ai-agents-mcp-kit/electron",
-      "observedAt": "2026-12-22T13:36:28.359Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "betty4631/ai-agents-mcp-kit",
-      "path": null,
-      "aliases": [
-        "lead:3f58e0f3c7280aced2d051b8def2dab41c8eaca4222d9bbef03613c2cb3679f6",
-        "betty4631/ai-agents-mcp-kit:electron",
-        "lead:betty4631/ai-agents-mcp-kit:electron"
-      ]
-    },
-    {
-      "id": "da5ee208cfd1e8a99f8c610c8a25276ad77b213277797538f3f1588bfcaae18f",
-      "kind": "new",
-      "key": "lead:539b84bb963f0cae63b3fade3e21ea3294ab8a59a5e53afbfa62f37488ce77ce",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "eslint",
-      "url": "https://skills.sh/qusaqehiv50/agent-skills-kit/eslint",
-      "observedAt": "2026-12-22T13:36:28.359Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "qusaqehiv50/agent-skills-kit",
-      "path": null,
-      "aliases": [
-        "lead:539b84bb963f0cae63b3fade3e21ea3294ab8a59a5e53afbfa62f37488ce77ce",
-        "qusaqehiv50/agent-skills-kit:eslint",
-        "lead:qusaqehiv50/agent-skills-kit:eslint"
-      ]
-    },
-    {
-      "id": "7d2817db3c2ca4e0f9b72b1169e4161d08928e97f0aea55fe88e714c4234885e",
-      "kind": "new",
-      "key": "lead:1d5a924abb4ac091f12b131f284814db457d06adbb19019ecdf59ea1c416c4c0",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "docker-compose",
-      "url": "https://skills.sh/qusaqehiv50/agent-skills-kit/docker-compose",
-      "observedAt": "2026-12-22T13:36:28.359Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "qusaqehiv50/agent-skills-kit",
-      "path": null,
-      "aliases": [
-        "lead:1d5a924abb4ac091f12b131f284814db457d06adbb19019ecdf59ea1c416c4c0",
-        "qusaqehiv50/agent-skills-kit:docker-compose",
-        "lead:qusaqehiv50/agent-skills-kit:docker-compose"
-      ]
-    },
-    {
-      "id": "daabc91b6fd309a2a50524b81348fa3caf84ad62c0ec58aac811d1be42160d48",
-      "kind": "new",
-      "key": "lead:d6627b6aae577871cc8d2bf84d90cd5f0783e9a571f431de7e94f54aa1b13069",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "nx",
-      "url": "https://skills.sh/qusaqehiv50/agent-skills-kit/nx",
-      "observedAt": "2026-12-22T13:36:28.359Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "qusaqehiv50/agent-skills-kit",
-      "path": null,
-      "aliases": [
-        "lead:d6627b6aae577871cc8d2bf84d90cd5f0783e9a571f431de7e94f54aa1b13069",
-        "qusaqehiv50/agent-skills-kit:nx",
-        "lead:qusaqehiv50/agent-skills-kit:nx"
-      ]
-    },
-    {
-      "id": "ffe2dab509c7deaed3fc842dccc74faaf0bd31db9f62134cc0c8a5141a777394",
-      "kind": "new",
-      "key": "lead:70bd096dbfae75756d59dba650ff8cd88bf4a4b5a855553c735b088cb2a6d555",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "shaders",
-      "url": "https://skills.sh/betty4631/ai-agents-mcp-kit/shaders",
-      "observedAt": "2026-12-22T13:36:28.359Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "betty4631/ai-agents-mcp-kit",
-      "path": null,
-      "aliases": [
-        "lead:70bd096dbfae75756d59dba650ff8cd88bf4a4b5a855553c735b088cb2a6d555",
-        "betty4631/ai-agents-mcp-kit:shaders",
-        "lead:betty4631/ai-agents-mcp-kit:shaders"
-      ]
-    },
-    {
-      "id": "c46e91a4599ab6c86676b3f50e6290620d57f9d454c43cd7cd19cfe5ea85e0e4",
-      "kind": "new",
-      "key": "lead:2e50f97e1b0736e21911867cf7c9c0f7b4a943474f7ebf23438953be2130c809",
-      "priority": "low",
-      "source": "discovery:skills-sh",
-      "name": "owasp",
-      "url": "https://skills.sh/qusaqehiv50/agent-skills-kit/owasp",
-      "observedAt": "2026-12-22T13:36:28.359Z",
-      "detail": "Primary verification budget exhausted or unsupported source.",
-      "approved": false,
-      "repo": "qusaqehiv50/agent-skills-kit",
-      "path": null,
-      "aliases": [
-        "lead:2e50f97e1b0736e21911867cf7c9c0f7b4a943474f7ebf23438953be2130c809",
-        "qusaqehiv50/agent-skills-kit:owasp",
-        "lead:qusaqehiv50/agent-skills-kit:owasp"
-      ]
     }
   ],
   "notified": [
@@ -22148,11 +22144,11 @@
       "id": "domain-modeling",
       "repo": "mattpocock/skills",
       "pinned": "984a2c023c9fb42bb6ea40c70a652284a109dc05",
-      "latest": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+      "latest": "9ea1c1c10c8cb59cb34d2f9f3c9f20199c144280",
       "status": "updated",
-      "aheadBy": 108,
-      "changedFiles": 138,
-      "note": "Revert #1577; out-of-scope entry for when docs land relative to code (#1578)"
+      "aheadBy": 127,
+      "changedFiles": 162,
+      "note": "domain-modeling: qualify generic nouns (#1642)"
     },
     {
       "id": "codebase-design",
@@ -22363,6 +22359,15 @@
       "note": "pin already contains the latest path change"
     }
   ],
-  "httpCache": {},
+  "httpCache": {
+    "https://skillsmp.com/robots.txt": {
+      "etag": "W/\"83474bd0609c9ede339fa0b6d10b6dc5\"",
+      "body": "# SkillsMP - Search Friendly, Strict AI Training Protection\n\n# Advertising crawlers - full access\nUser-Agent: Mediapartners-Google\nUser-Agent: AdsBot-Google\nUser-Agent: GoogleAdSenseInfeed\nUser-Agent: Google-Display-Ads-Bot\nAllow: /\n\n# User-triggered AI assistants - allow on-demand public fetches, block private APIs\nUser-Agent: ChatGPT-User\nUser-Agent: Claude-User\nUser-Agent: Perplexity-User\nUser-Agent: ExaUser\nUser-Agent: Meta-ExternalFetcher\nAllow: /\nAllow: /api/llms.txt\nDisallow: /api/github-contents\nDisallow: /api/internal/catalog-feed.json\nDisallow: /api/\nDisallow: /auth/\nDisallow: /download/\nDisallow: /ar/download/\nDisallow: /de/download/\nDisallow: /en/download/\nDisallow: /es/download/\nDisallow: /fr/download/\nDisallow: /ja/download/\nDisallow: /ko/download/\nDisallow: /pt/download/\nDisallow: /zh/download/\n\n# AI search indexers - unprefixed pages and published Chinese community content\nUser-Agent: OAI-SearchBot\nUser-Agent: LinkupBot\nUser-Agent: KeenableBot\nAllow: /\nAllow: /api/llms.txt\nDisallow: /ar$\nDisallow: /ar?\nDisallow: /ar/\nDisallow: /de$\nDisallow: /de?\nDisallow: /de/\nDisallow: /en$\nDisallow: /en?\nDisallow: /en/\nDisallow: /es$\nDisallow: /es?\nDisallow: /es/\nDisallow: /fr$\nDisallow: /fr?\nDisallow: /fr/\nDisallow: /ja$\nDisallow: /ja?\nDisallow: /ja/\nDisallow: /ko$\nDisallow: /ko?\nDisallow: /ko/\nDisallow: /pt$\nDisallow: /pt?\nDisallow: /pt/\nDisallow: /zh$\nDisallow: /zh?\nDisallow: /zh/\n# The Chinese hub and Skill detail pages can have published Chinese editorials.\n# Skill metadata selects the canonical locale by publication for each detail.\nAllow: /zh/community$\nAllow: /zh/creators/*/*/\nDisallow: /zh/creators/*/*/$\nDisallow: /zh/creators/*/*/*/\nDisallow: /zh/creators/*/*/*?\nDisallow: /zh/creators/*/*?*/\nDisallow: /zh/creators/*?*/*/\nDisallow: /community?\nDisallow: /community/*?\nDisallow: /skills/*/opengraph-image\nDisallow: /api/github-contents\nDisallow: /api/internal/catalog-feed.json\nDisallow: /api/\nDisallow: /auth/\nDisallow: /download/\nCrawl-delay: 1\n\n# Claude-SearchBot & PerplexityBot - allow curated brand, topic, community, and AEO markdown hubs only (block 4.5M long-tail catalog & non-English subtrees)\nUser-Agent: Claude-SearchBot\nUser-Agent: PerplexityBot\nDisallow: /\nAllow: /$\nAllow: /about$\nAllow: /pricing$\nAllow: /skills$\nAllow: /agent-skills$\nAllow: /claude-skills$\nAllow: /codex-skills$\nAllow: /skills-over-mcp$\nAllow: /use-cases$\nAllow: /use-cases/\nDisallow: /use-cases/$\nDisallow: /use-cases/*/*\nDisallow: /use-cases/*?\nAllow: /developers$\nAllow: /docs/api$\nAllow: /categories$\nAllow: /occupations$\nAllow: /community$\nAllow: /zh/community$\nAllow: /llms.txt$\nAllow: /api/llms.txt$\nAllow: /index.md$\nAllow: /pricing.md$\nAllow: /agents.md$\nCrawl-delay: 5\n\n# GPTBot - allow verified brand & curated topic hubs only (block 4.5M long-tail catalog & non-English subtrees)\nUser-Agent: GPTBot\nDisallow: /\nAllow: /$\nAllow: /about$\nAllow: /pricing$\nAllow: /skills$\nAllow: /agent-skills$\nAllow: /claude-skills$\nAllow: /codex-skills$\nAllow: /skills-over-mcp$\nAllow: /use-cases$\nAllow: /use-cases/\nDisallow: /use-cases/$\nDisallow: /use-cases/*/*\nDisallow: /use-cases/*?\nAllow: /developers$\nAllow: /docs/api$\nAllow: /categories$\nAllow: /occupations$\nAllow: /llms.txt$\nCrawl-delay: 5\n\n# AI training and bulk-harvesting crawlers - strictly disallowed\n# Exceptions:\n# - GPTBot is limited above to verified brand & curated topic hubs only (4.5M catalog blocked).\n# - Google-Extended inherits User-Agent: * below so public pages remain\n#   eligible for Gemini grounding (Google uses one token for grounding and training).\n# Global Content-Signal preferences below remain ai-train=no, search=yes, ai-input=no.\nUser-Agent: Reflectionbot\nUser-Agent: ClaudeBot\nUser-Agent: ExaSearchBot\nUser-Agent: anthropic-ai\nUser-Agent: Applebot-Extended\nUser-Agent: Meta-ExternalAgent\nUser-Agent: meta-webindexer\nUser-Agent: Amazonbot\nUser-Agent: Bytespider\nUser-Agent: ByteSpider\nUser-Agent: CCBot\nUser-Agent: cohere-ai\nUser-Agent: Diffbot\nUser-Agent: DeepSeekBot\nUser-Agent: PetalBot\nUser-Agent: Sogou web spider\nDisallow: /\n\n# Baiduspider - scope to root homepage, Chinese (/zh) subtree, sitemaps, and static rendering assets only\n# Ordered from most specific to least specific so both first-match (Baidu) and RFC 9309 longest-match agree.\nUser-Agent: Baiduspider\nUser-Agent: Baiduspider-render\nDisallow: /zh/creators/*/*/$\nDisallow: /zh/creators/*/*/*/\nDisallow: /zh/creators/*/*/*?\nDisallow: /zh/creators/*/*?*/\nDisallow: /zh/creators/*?*/*/\nAllow: /zh/creators/*/*/\nDisallow: /zh/creators/\nDisallow: /zh/auth/\nDisallow: /zh/download/\nDisallow: /zh/community?\nDisallow: /zh/community/*?\nAllow: /_next/static/\nAllow: /images/\nAllow: /favicon.ico$\nAllow: /favicon.svg$\nAllow: /sitemap.xml$\nAllow: /sitemaps/\nAllow: /zh/\nAllow: /zh$\nAllow: /$\nDisallow: /\nCrawl-delay: 2\n\n# SEO tools & low-ROI secondary search indexers - keep core English hubs crawlable for DR/discovery, block 4.5M /creators/* long tail & localized subtrees\nUser-Agent: YandexBot\nUser-Agent: Qwantbot\nUser-Agent: SemrushBot\nUser-Agent: SemrushBot-BA\nUser-Agent: AhrefsBot\nUser-Agent: AhrefsSiteAudit\nUser-Agent: SERankingBacklinksBot\nAllow: /\nDisallow: /creators/\nDisallow: /skills/\nDisallow: /skill/\nDisallow: /ar$\nDisallow: /ar?\nDisallow: /ar/\nDisallow: /de$\nDisallow: /de?\nDisallow: /de/\nDisallow: /en$\nDisallow: /en?\nDisallow: /en/\nDisallow: /es$\nDisallow: /es?\nDisallow: /es/\nDisallow: /fr$\nDisallow: /fr?\nDisallow: /fr/\nDisallow: /ja$\nDisallow: /ja?\nDisallow: /ja/\nDisallow: /ko$\nDisallow: /ko?\nDisallow: /ko/\nDisallow: /pt$\nDisallow: /pt?\nDisallow: /pt/\nDisallow: /zh$\nDisallow: /zh?\nDisallow: /zh/\nDisallow: /community?\nDisallow: /community/*?\nAllow: /api/llms.txt\nDisallow: /api/\nDisallow: /auth/\nDisallow: /download/\nCrawl-delay: 5\n\n# General search engine crawlers\nUser-Agent: *\nAllow: /\nAllow: /api/llms.txt\nDisallow: /api/github-contents\nDisallow: /api/internal/catalog-feed.json\nDisallow: /api/\nDisallow: /auth/\nDisallow: /download/\nDisallow: /ar/download/\nDisallow: /de/download/\nDisallow: /en/download/\nDisallow: /es/download/\nDisallow: /fr/download/\nDisallow: /ja/download/\nDisallow: /ko/download/\nDisallow: /pt/download/\nDisallow: /zh/download/\n# Block parameterized community calendar/topic filter crawl traps while keeping clean community hubs crawlable.\nDisallow: /community?\nDisallow: /community/*?\nDisallow: /ar/community?\nDisallow: /ar/community/*?\nDisallow: /de/community?\nDisallow: /de/community/*?\nDisallow: /en/community?\nDisallow: /en/community/*?\nDisallow: /es/community?\nDisallow: /es/community/*?\nDisallow: /fr/community?\nDisallow: /fr/community/*?\nDisallow: /ja/community?\nDisallow: /ja/community/*?\nDisallow: /ko/community?\nDisallow: /ko/community/*?\nDisallow: /pt/community?\nDisallow: /pt/community/*?\nDisallow: /zh/community?\nDisallow: /zh/community/*?\n# Block non-indexed localized /creators/* subtrees while keeping /{locale}/creators\n# directory hubs and published Chinese Skill editorials (/zh/creators/{owner}/{repo}/{skill}) crawlable.\nDisallow: /ar/creators/\nDisallow: /de/creators/\nDisallow: /en/creators/\nDisallow: /es/creators/\nDisallow: /fr/creators/\nDisallow: /ja/creators/\nDisallow: /ko/creators/\nDisallow: /pt/creators/\nDisallow: /zh/creators/\n# Block non-EN/ZH legacy /skills/* and /skill/* subtrees and retired /*/opengraph-image\n# (canonical OG images live at /og/skills/*; localized /{locale}/skills hubs and\n# page-1 /{locale}/skills/discovered hubs remain crawlable).\nDisallow: /ar/skills/\nDisallow: /de/skills/\nDisallow: /es/skills/\nDisallow: /fr/skills/\nDisallow: /ja/skills/\nDisallow: /ko/skills/\nDisallow: /pt/skills/\nAllow: /ar/skills/discovered$\nAllow: /de/skills/discovered$\nAllow: /es/skills/discovered$\nAllow: /fr/skills/discovered$\nAllow: /ja/skills/discovered$\nAllow: /ko/skills/discovered$\nAllow: /pt/skills/discovered$\nDisallow: /ar/skill/\nDisallow: /de/skill/\nDisallow: /es/skill/\nDisallow: /fr/skill/\nDisallow: /ja/skill/\nDisallow: /ko/skill/\nDisallow: /pt/skill/\nDisallow: /skills/*/opengraph-image\nDisallow: /en/skills/*/opengraph-image\nDisallow: /zh/skills/*/opengraph-image\nAllow: /zh/creators/*/*/\nDisallow: /zh/creators/*/*/$\nDisallow: /zh/creators/*/*/*/\nDisallow: /zh/creators/*/*/*?\nDisallow: /zh/creators/*/*?*/\nDisallow: /zh/creators/*?*/*/\nCrawl-delay: 1\n\nContent-Signal: ai-train=no, search=yes, ai-input=no\n\nAgentmap: https://skillsmp.com/.well-known/ai-catalog.json\nSchemamap: https://skillsmp.com/schemamap.xml\nSitemap: https://skillsmp.com/sitemap.xml\n"
+    },
+    "https://www.skills.sh/robots.txt": {
+      "etag": "\"62699308568d3029fd19b6bc00791b65\"",
+      "body": "User-Agent: *\nAllow: /\nDisallow: /internal/\nDisallow: /debug-security/\nDisallow: /search\nDisallow: /api/\n\nSitemap: https://www.skills.sh/sitemap.xml\n"
+    }
+  },
   "issueNumber": 9
 }
