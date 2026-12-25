@@ -16,9 +16,9 @@
     {
       "id": "file-pr",
       "repo": "t3dotgg/tstack",
-      "commit": "7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd",
+      "commit": "b4260d887cf22bd26617cdf86847138577d46414",
       "path": "skills/file-pr",
-      "contentSha256": "69c81e9d3ef7182bed7ea6e136db522abe499a52d61b08f2b967078d4316ad80",
+      "contentSha256": "065652620b3264f0f316824f88d9526b3b2509739880b5fd5c3cd5098da7b715",
       "invocationClass": "user",
       "vendored": true,
       "updateMode": "manual"
@@ -26,9 +26,9 @@
     {
       "id": "modernize",
       "repo": "t3dotgg/tstack",
-      "commit": "7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd",
+      "commit": "b4260d887cf22bd26617cdf86847138577d46414",
       "path": "skills/modernize",
-      "contentSha256": "3a1f30f138f020abfe3b38f5d218056273f0ec27e007458e1c5aa978bc28d4b3",
+      "contentSha256": "194857f581f0511f9a70c34475b55b223246f0d53bd8617d05e6a17be62de27f",
       "invocationClass": "user",
       "vendored": true,
       "updateMode": "manual"
@@ -36,9 +36,9 @@
     {
       "id": "babysit-pr",
       "repo": "t3dotgg/tstack",
-      "commit": "7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd",
+      "commit": "b4260d887cf22bd26617cdf86847138577d46414",
       "path": "skills/babysit-pr",
-      "contentSha256": "51d46c684b7bbae1dd753aaa048f0fd0769d56e099c6f613a84afcf57b40463b",
+      "contentSha256": "556e6eb43f378b3be13a2c764d573eddef4b441fea2d32673abf2ad5f15b84dd",
       "invocationClass": "model",
       "vendored": true,
       "updateMode": "manual"
@@ -46,9 +46,9 @@
     {
       "id": "leaving-pr-comments",
       "repo": "t3dotgg/tstack",
-      "commit": "7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd",
+      "commit": "b4260d887cf22bd26617cdf86847138577d46414",
       "path": "skills/leaving-pr-comments",
-      "contentSha256": "ab6028ba3939e3bdc2620a7c91ab92d45eb45cf8d4d8c4309a8c5ff9f10e2909",
+      "contentSha256": "fbbeec70cdf46d789637a7b0ca9d1bcfef5c373b944ffd8a8c37621e9cc9feb9",
       "invocationClass": "model",
       "vendored": true,
       "updateMode": "manual"
@@ -56,49 +56,49 @@
     {
       "id": "research",
       "repo": "mattpocock/skills",
-      "commit": "984a2c023c9fb42bb6ea40c70a652284a109dc05",
+      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
       "path": "skills/engineering/research",
-      "contentSha256": "75b7f9bbd7ccff6755a006f8b25d319a46ecbf6bd4b4c3323965ed9cb65e78ff",
+      "contentSha256": "afeba10ef77d7bb7351b6586bcfeebb89a965df4ea8b722e973aa5e6624e6d03",
       "invocationClass": "model"
     },
     {
       "id": "grilling",
       "repo": "mattpocock/skills",
-      "commit": "5beb35b040e3de97e54fa9e386d7e42d15c295c2",
+      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
       "path": "skills/productivity/grilling",
-      "contentSha256": "04048111246542c9b3fee36aeae96af607255bf3d3310207e4f37e831619f1b3",
+      "contentSha256": "85ce5a774e3e1d9a45be56fc1af657fb53fd0bb78587c325f9ac7f588d7740cd",
       "invocationClass": "model"
     },
     {
       "id": "domain-modeling",
       "repo": "mattpocock/skills",
-      "commit": "984a2c023c9fb42bb6ea40c70a652284a109dc05",
+      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
       "path": "skills/engineering/domain-modeling",
-      "contentSha256": "a94465b3818001677bed9e51205fcbea48b35b1938215ab2f42459029e805f51",
+      "contentSha256": "b626695085aa0b221d4d48eb473b675e07ee4075a04b306f0194b9c9fa4cabbc",
       "invocationClass": "model"
     },
     {
       "id": "codebase-design",
       "repo": "mattpocock/skills",
-      "commit": "984a2c023c9fb42bb6ea40c70a652284a109dc05",
+      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
       "path": "skills/engineering/codebase-design",
-      "contentSha256": "7383fac1ae3869fe7c6e195c9f3e1ea61039be47e8e10b70702fb90ee076d913",
+      "contentSha256": "d908adf49d3b7316876cf9312037e3f51d73ef7806c2ac99c5206804a2b2954e",
       "invocationClass": "model"
     },
     {
       "id": "prototype",
       "repo": "mattpocock/skills",
-      "commit": "984a2c023c9fb42bb6ea40c70a652284a109dc05",
+      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
       "path": "skills/engineering/prototype",
-      "contentSha256": "492e4433fcd9cf88c0854aba063829ee248b208849e5827a45da8424199fd10f",
+      "contentSha256": "9f624b8af17d14a5425300f982b5ebd6e4fa6bbe4a919562c59512903193a89f",
       "invocationClass": "model"
     },
     {
       "id": "tdd",
       "repo": "mattpocock/skills",
-      "commit": "5beb35b040e3de97e54fa9e386d7e42d15c295c2",
+      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
       "path": "skills/engineering/tdd",
-      "contentSha256": "b86dc370fd2ff43ba9c21e54fba9b1f4927f838177ff314a9528fc7243eb624c",
+      "contentSha256": "13cc01dc16865f3fc9265c3591d01cc203b7389e9e191a733148f6b555dfc0d4",
       "invocationClass": "model"
     },
     {
@@ -112,9 +112,9 @@
     {
       "id": "code-review",
       "repo": "mattpocock/skills",
-      "commit": "984a2c023c9fb42bb6ea40c70a652284a109dc05",
+      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
       "path": "skills/engineering/code-review",
-      "contentSha256": "12daafb9c4f77deb3c3303dc2e6f8a3c2a0ff7928fc004af959ba18b8bd38068",
+      "contentSha256": "f9ef9c2efc436cadbcca52bb92879213e1fc92159ad6afc0951a49e5ec79d447",
       "invocationClass": "model"
     },
     {
@@ -136,17 +136,17 @@
     {
       "id": "implement-spec",
       "repo": "mattpocock/skills",
-      "commit": "984a2c023c9fb42bb6ea40c70a652284a109dc05",
+      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
       "path": "skills/engineering/implement-spec",
-      "contentSha256": "cf8e1a5cc76d042e3ada41826352b35e523c49261e319d0b85a00ca701d1b189",
+      "contentSha256": "a0e026b62825a53baaa065f08e7bfdd2d54c6143b06bd9e651a7af05f12780c0",
       "invocationClass": "user"
     },
     {
       "id": "retro",
       "repo": "mattpocock/skills",
-      "commit": "984a2c023c9fb42bb6ea40c70a652284a109dc05",
+      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
       "path": "skills/engineering/retro",
-      "contentSha256": "33e50d2e1b6da392645e0dee2f5ac3b1ca03b3d1c3aa39e9d25269656b4d4714",
+      "contentSha256": "7acb9737b2c4c8f8425bbaeb738037f661894eab206c4c449b4134c916661526",
       "invocationClass": "user"
     },
     {
@@ -185,25 +185,25 @@
     {
       "id": "differential-review",
       "repo": "trailofbits/skills",
-      "commit": "027bc47a69a276c340717bafdc3708263094b9a4",
+      "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
       "path": "plugins/differential-review/skills/differential-review",
-      "contentSha256": "22e4ad0c1fa2557417c1c81ca9e9c6bd7117cfa3b5c2102d247b8f762048889d",
+      "contentSha256": "f97122512087377a91406113409d4e19aacc5d1877735c0b1f9924767bff8aaf",
       "invocationClass": "model"
     },
     {
       "id": "agentic-actions-auditor",
       "repo": "trailofbits/skills",
-      "commit": "027bc47a69a276c340717bafdc3708263094b9a4",
+      "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
       "path": "plugins/agentic-actions-auditor/skills/agentic-actions-auditor",
-      "contentSha256": "027ab65b8f88f133dcfd3a7170cb1d57456f07bc89c6ecbdb3488b2b20dec961",
+      "contentSha256": "16f8210f6601ecb4b5b2b246f57de6125d88ba734086a148d07b0aea4267abd7",
       "invocationClass": "model"
     },
     {
       "id": "vercel-react-best-practices",
       "repo": "vercel-labs/agent-skills",
-      "commit": "063bee94c3f4df8453406c830b0a7df0f2860278",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
       "path": "skills/react-best-practices",
-      "contentSha256": "ca7b0c0c6e5f2750043f7f0cd72d16ac4e2abc48f9b5500d047a4b77a2506212",
+      "contentSha256": "670f85f51bb9b0a24d0fcdeee5c7ebd3b7dce9d52febfa84304a7aa359241467",
       "invocationClass": "model"
     },
     {
@@ -241,17 +241,17 @@
     {
       "id": "agent-owasp-compliance",
       "repo": "github/awesome-copilot",
-      "commit": "fb4eb04fcbd30de50052b1155d81167393dfb5aa",
+      "commit": "72b50b3a8e3730d0d4f715cb8202740894414f74",
       "path": "skills/agent-owasp-compliance",
-      "contentSha256": "d69ee506ffa7256cd615bda65cb297e3dfd96ada54f4dcda8dba695eae0cb19e",
+      "contentSha256": "9c806492736ad53e23d5ea210b928887be6a6af419bf5acbe7e623a679ad97d4",
       "invocationClass": "model"
     },
     {
       "id": "web-design-guidelines",
       "repo": "vercel-labs/web-interface-guidelines",
-      "commit": "e3d624baaf29dc1fc645aff3e38f03e564d2d6b1",
+      "commit": "434b7f91364665f2f733b310ec54809bf8f37937",
       "path": ".agents/skills/web-design-guidelines",
-      "contentSha256": "a01f81a48a86ad509dacdc63a3ef392db1b317a7924827bf63f70f2658dd40c0",
+      "contentSha256": "abbd58e160ea5b36690e7d7caaa107502f9f95881803b5908501626ef16c2f51",
       "invocationClass": "model",
       "vendored": true,
       "updateMode": "vendor-file",

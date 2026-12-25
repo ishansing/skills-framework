@@ -12,6 +12,62 @@
     "openai/skills:skills/.curated/security-threat-model/SKILL.md": {
       "status": "adopted",
       "reason": "Adopted as itp-architecture conditional specialist via PR #10 (openai/skills @ 49f948faa9258a0c61caceaf225e179651397431); proposal docs/work/ISSUE-security-threat-model-adoption.md, evidence tests/skills/results/2026-10-12-threat-model-adoption.md"
+    },
+    "mattpocock/skills:skills/in-progress/ea/SKILL.md": {
+      "status": "rejected",
+      "reason": "Rejected during Issue #9 weekly triage: in-progress personal/EA workflow out of scope for ITP engineering lifecycle."
+    },
+    "github/awesome-copilot:skills/d2-erd-to-entities/SKILL.md": {
+      "status": "rejected",
+      "reason": "Rejected during Issue #9 weekly triage: D2 ERD codegen is out-of-scope tool-specific workflow."
+    },
+    "github/awesome-copilot:skills/chromium-tab-visibility/SKILL.md": {
+      "status": "rejected",
+      "reason": "Rejected during Issue #9 weekly triage: browser tab-visibility niche guidance out of scope for core lifecycle."
+    },
+    "github/awesome-copilot:skills/receipts/SKILL.md": {
+      "status": "rejected",
+      "reason": "Rejected during Issue #9 weekly triage: receipt parsing is an application-domain task out of scope for ITP."
+    },
+    "github/awesome-copilot:skills/3d-printing/SKILL.md": {
+      "status": "rejected",
+      "reason": "Rejected during Issue #9 weekly triage: 3D printing hardware workflow is out of scope for software lifecycle."
+    },
+    "github/awesome-copilot:skills/ios-accessibility-localization/SKILL.md": {
+      "status": "rejected",
+      "reason": "Rejected during Issue #9 weekly triage: platform-specific iOS/Apple skill out of scope for general ITP framework."
+    },
+    "github/awesome-copilot:skills/ios-app-architecture/SKILL.md": {
+      "status": "rejected",
+      "reason": "Rejected during Issue #9 weekly triage: platform-specific iOS/Apple skill out of scope for general ITP framework."
+    },
+    "github/awesome-copilot:skills/ios-platform-features/SKILL.md": {
+      "status": "rejected",
+      "reason": "Rejected during Issue #9 weekly triage: platform-specific iOS/Apple skill out of scope for general ITP framework."
+    },
+    "github/awesome-copilot:skills/ios-testing-debugging/SKILL.md": {
+      "status": "rejected",
+      "reason": "Rejected during Issue #9 weekly triage: platform-specific iOS/Apple skill out of scope for general ITP framework."
+    },
+    "github/awesome-copilot:skills/ios-version-upgrades/SKILL.md": {
+      "status": "rejected",
+      "reason": "Rejected during Issue #9 weekly triage: platform-specific iOS/Apple skill out of scope for general ITP framework."
+    },
+    "github/awesome-copilot:skills/swift-concurrency/SKILL.md": {
+      "status": "rejected",
+      "reason": "Rejected during Issue #9 weekly triage: platform-specific Swift/Apple skill out of scope for general ITP framework."
+    },
+    "github/awesome-copilot:skills/swift-language/SKILL.md": {
+      "status": "rejected",
+      "reason": "Rejected during Issue #9 weekly triage: platform-specific Swift/Apple skill out of scope for general ITP framework."
+    },
+    "github/awesome-copilot:skills/swiftdata/SKILL.md": {
+      "status": "rejected",
+      "reason": "Rejected during Issue #9 weekly triage: platform-specific SwiftData/Apple skill out of scope for general ITP framework."
+    },
+    "github/awesome-copilot:skills/swiftui/SKILL.md": {
+      "status": "rejected",
+      "reason": "Rejected during Issue #9 weekly triage: platform-specific SwiftUI/Apple skill out of scope for general ITP framework."
     }
   }
 }

@@ -27,7 +27,8 @@ retains the MIT notice. Source revision and adapted-byte hash live in `skills.lo
 2. `pr` remains the single body formatter. For missing/stale/unprepared content, return
    to `itp-verify` -> `pr` with the actual diff/evidence/glossary context, not another
    formatting methodology or invented proof. Preserve Summary/visual, concrete Evidence
-   (missing-before explicit), and Merge Danger/door/blast radius. Concise problem/solution
+   (missing-before explicit; write `Tests kept: none` with proof if no permanent test
+   cleared the repo's bar), and Merge Danger/door/blast radius. Concise problem/solution
    text belongs in that Summary. Follow evidenced repository title conventions; quantify
    benefits only with actual supporting measurements.
 3. Inspect current relevant Git diff/status and authoritative remote base/head identity
@@ -45,8 +46,11 @@ retains the MIT notice. Source revision and adapted-byte hash live in `skills.lo
    hands off. Preserve verified human contributor/source-PR credit separately from model
    attribution; no guessed emails, identities or credit edits to commits.
 5. Include public model and harness attribution for actual authors, including writing
-   subagents, from trusted runtime/caller identity. If model identity is unavailable name
-   the verified harness; never guess. If the prepared body lacks required safe credit/note,
+   subagents, using the human-readable model name reported by the trusted harness, runtime
+   info, or model catalog (not a raw slug). Treat harness-reported models as public by
+   default; do not omit or replace a known model name because it is newer than training
+   cutoff. Use the harness name alone only when model identity is unavailable; never guess
+   or substitute another model's name. If the prepared body lacks required safe credit/note,
    return its approved revision for preparation/approval before publishing.
 6. Look up open PRs matching the full host/base/head-repository/ref identities. A same-named
    fork branch is not a match. Report/reuse an established existing PR instead of duplicating
