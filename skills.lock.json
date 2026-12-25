@@ -18,7 +18,7 @@
       "repo": "t3dotgg/tstack",
       "commit": "b4260d887cf22bd26617cdf86847138577d46414",
       "path": "skills/file-pr",
-      "contentSha256": "065652620b3264f0f316824f88d9526b3b2509739880b5fd5c3cd5098da7b715",
+      "contentSha256": "4ae71aabe6554990a57bf542614b782546d7d5058a8cfeb3441cfe781daca0bc",
       "invocationClass": "user",
       "vendored": true,
       "updateMode": "manual"
@@ -28,7 +28,7 @@
       "repo": "t3dotgg/tstack",
       "commit": "b4260d887cf22bd26617cdf86847138577d46414",
       "path": "skills/modernize",
-      "contentSha256": "194857f581f0511f9a70c34475b55b223246f0d53bd8617d05e6a17be62de27f",
+      "contentSha256": "1f3fafecfcbb991eeefedfa63c293e9b4e85aa2b5bfae9a83d9672b7642f4d08",
       "invocationClass": "user",
       "vendored": true,
       "updateMode": "manual"
@@ -38,7 +38,7 @@
       "repo": "t3dotgg/tstack",
       "commit": "b4260d887cf22bd26617cdf86847138577d46414",
       "path": "skills/babysit-pr",
-      "contentSha256": "556e6eb43f378b3be13a2c764d573eddef4b441fea2d32673abf2ad5f15b84dd",
+      "contentSha256": "4abbe2e4413d738b70673a79a4a01f23dbd66f2beb54337f60ad401b3e3928fa",
       "invocationClass": "model",
       "vendored": true,
       "updateMode": "manual"
@@ -48,7 +48,7 @@
       "repo": "t3dotgg/tstack",
       "commit": "b4260d887cf22bd26617cdf86847138577d46414",
       "path": "skills/leaving-pr-comments",
-      "contentSha256": "fbbeec70cdf46d789637a7b0ca9d1bcfef5c373b944ffd8a8c37621e9cc9feb9",
+      "contentSha256": "78e8965cee28d5f3e2fedd9d9ebcabceb519bbe1f2cf2a1e68582ad7c82790ce",
       "invocationClass": "model",
       "vendored": true,
       "updateMode": "manual"
@@ -251,7 +251,7 @@
       "repo": "vercel-labs/web-interface-guidelines",
       "commit": "434b7f91364665f2f733b310ec54809bf8f37937",
       "path": ".agents/skills/web-design-guidelines",
-      "contentSha256": "abbd58e160ea5b36690e7d7caaa107502f9f95881803b5908501626ef16c2f51",
+      "contentSha256": "ce19330aad0702d4a4f883a2dd902acb2ed6c76ad1d3ed7f6a3f8679e0a24d50",
       "invocationClass": "model",
       "vendored": true,
       "updateMode": "vendor-file",
