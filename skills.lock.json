@@ -28,7 +28,7 @@
       "repo": "t3dotgg/tstack",
       "commit": "b4260d887cf22bd26617cdf86847138577d46414",
       "path": "skills/modernize",
-      "contentSha256": "1f3fafecfcbb991eeefedfa63c293e9b4e85aa2b5bfae9a83d9672b7642f4d08",
+      "contentSha256": "3a1f30f138f020abfe3b38f5d218056273f0ec27e007458e1c5aa978bc28d4b3",
       "invocationClass": "user",
       "vendored": true,
       "updateMode": "manual"
@@ -38,7 +38,7 @@
       "repo": "t3dotgg/tstack",
       "commit": "b4260d887cf22bd26617cdf86847138577d46414",
       "path": "skills/babysit-pr",
-      "contentSha256": "4abbe2e4413d738b70673a79a4a01f23dbd66f2beb54337f60ad401b3e3928fa",
+      "contentSha256": "bd0aa0a330289378d61b638ce35f6d7bc94a5a086731d7b3b2f0035d05f14e5d",
       "invocationClass": "model",
       "vendored": true,
       "updateMode": "manual"
@@ -48,7 +48,7 @@
       "repo": "t3dotgg/tstack",
       "commit": "b4260d887cf22bd26617cdf86847138577d46414",
       "path": "skills/leaving-pr-comments",
-      "contentSha256": "78e8965cee28d5f3e2fedd9d9ebcabceb519bbe1f2cf2a1e68582ad7c82790ce",
+      "contentSha256": "2661b9fed34f54bc8a4430a14495512d7d230642dcd45ee27a25748897f6695e",
       "invocationClass": "model",
       "vendored": true,
       "updateMode": "manual"
