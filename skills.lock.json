@@ -58,7 +58,7 @@
       "repo": "mattpocock/skills",
       "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
       "path": "skills/engineering/research",
-      "contentSha256": "afeba10ef77d7bb7351b6586bcfeebb89a965df4ea8b722e973aa5e6624e6d03",
+      "contentSha256": "df131984eac7a34957991e521cadaf314c63fa9a87656997df44d49b635d0526",
       "invocationClass": "model"
     },
     {
@@ -66,7 +66,7 @@
       "repo": "mattpocock/skills",
       "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
       "path": "skills/productivity/grilling",
-      "contentSha256": "85ce5a774e3e1d9a45be56fc1af657fb53fd0bb78587c325f9ac7f588d7740cd",
+      "contentSha256": "fa6c034c30b6bc1ab40be2b9eee0de89fd93bb3f11a828d61efaee017014eab7",
       "invocationClass": "model"
     },
     {
@@ -74,7 +74,7 @@
       "repo": "mattpocock/skills",
       "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
       "path": "skills/engineering/domain-modeling",
-      "contentSha256": "b626695085aa0b221d4d48eb473b675e07ee4075a04b306f0194b9c9fa4cabbc",
+      "contentSha256": "1cd7618a74f3804112b78f91d667a321528668b18254f3c75fe6442eeadced1a",
       "invocationClass": "model"
     },
     {
@@ -82,7 +82,7 @@
       "repo": "mattpocock/skills",
       "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
       "path": "skills/engineering/codebase-design",
-      "contentSha256": "d908adf49d3b7316876cf9312037e3f51d73ef7806c2ac99c5206804a2b2954e",
+      "contentSha256": "35bfe62d56c0ae786a01540ca492232d588c119c3e2a19bcd2d49627b162c07c",
       "invocationClass": "model"
     },
     {
@@ -90,7 +90,7 @@
       "repo": "mattpocock/skills",
       "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
       "path": "skills/engineering/prototype",
-      "contentSha256": "9f624b8af17d14a5425300f982b5ebd6e4fa6bbe4a919562c59512903193a89f",
+      "contentSha256": "27d328692f1f80177cbab7453fb022755447d75a95a7db902f3f511976680879",
       "invocationClass": "model"
     },
     {
@@ -98,7 +98,7 @@
       "repo": "mattpocock/skills",
       "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
       "path": "skills/engineering/tdd",
-      "contentSha256": "13cc01dc16865f3fc9265c3591d01cc203b7389e9e191a733148f6b555dfc0d4",
+      "contentSha256": "a5efc70bed4617e42a9236dd7ef64e05895baefc29a91927d86f53bb1ee8cdac",
       "invocationClass": "model"
     },
     {
@@ -114,7 +114,7 @@
       "repo": "mattpocock/skills",
       "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
       "path": "skills/engineering/code-review",
-      "contentSha256": "f9ef9c2efc436cadbcca52bb92879213e1fc92159ad6afc0951a49e5ec79d447",
+      "contentSha256": "7c445a82759de89dd722100a04d9502759aec4e4f58b70032927651bc2c00f06",
       "invocationClass": "model"
     },
     {
@@ -138,7 +138,7 @@
       "repo": "mattpocock/skills",
       "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
       "path": "skills/engineering/implement-spec",
-      "contentSha256": "a0e026b62825a53baaa065f08e7bfdd2d54c6143b06bd9e651a7af05f12780c0",
+      "contentSha256": "cf5d08d2864fc47693bfe9f32bc7e8d2ad50483cddd89af47c9ebfbb51d9f9a0",
       "invocationClass": "user"
     },
     {
@@ -146,7 +146,7 @@
       "repo": "mattpocock/skills",
       "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
       "path": "skills/engineering/retro",
-      "contentSha256": "7acb9737b2c4c8f8425bbaeb738037f661894eab206c4c449b4134c916661526",
+      "contentSha256": "ff69052769f3d94bc7b0d5eb430dd4fd4d3aa181c117e72fbd8c762c623da8ea",
       "invocationClass": "user"
     },
     {
@@ -187,7 +187,7 @@
       "repo": "trailofbits/skills",
       "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
       "path": "plugins/differential-review/skills/differential-review",
-      "contentSha256": "f97122512087377a91406113409d4e19aacc5d1877735c0b1f9924767bff8aaf",
+      "contentSha256": "036500a6124829f2b1fbde4349433865aae36d0bc1d6a8d3e3f3557705d08f0b",
       "invocationClass": "model"
     },
     {
@@ -195,7 +195,7 @@
       "repo": "trailofbits/skills",
       "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
       "path": "plugins/agentic-actions-auditor/skills/agentic-actions-auditor",
-      "contentSha256": "16f8210f6601ecb4b5b2b246f57de6125d88ba734086a148d07b0aea4267abd7",
+      "contentSha256": "4c70c4bffad8629610ef6d7400692b182dbf4aa6e2f976e8112185d461086d3b",
       "invocationClass": "model"
     },
     {
@@ -203,7 +203,7 @@
       "repo": "vercel-labs/agent-skills",
       "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
       "path": "skills/react-best-practices",
-      "contentSha256": "670f85f51bb9b0a24d0fcdeee5c7ebd3b7dce9d52febfa84304a7aa359241467",
+      "contentSha256": "2e444dd05851f250eb0b17fe3ca176d9636d13f09b33511f07dc7d34f422e0a0",
       "invocationClass": "model"
     },
     {
