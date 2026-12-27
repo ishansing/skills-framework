@@ -18,11 +18,13 @@ hash are in `skills.lock.json`. There are no child skills or installation steps.
 ## Authority before formatting
 
 1. Establish the authorized action, target host/repository/PR, intended comment/reply,
-   and human-readable model name (reported by the trusted harness, runtime info, or model
-   catalog; treat as public by default, use harness name alone only when unavailable, never
-   guess or substitute) and user identity from the caller's trusted context or available
-   authorized tools. Verification, a formatting request, or permission to write a PR body
-   does not grant publication, resolution, dismissal or merge authority.
+   and model/harness attribution: require both a verified human-readable model identity
+   (from trusted harness, runtime info, or model catalog; never guess or substitute) and
+   permission to disclose it publicly (use the verified harness name alone when model
+   identity is unavailable or disclosure is not permitted), plus user identity from the
+   caller's trusted context or available authorized tools. Verification, a formatting
+   request, or permission to write a PR body does not grant publication, resolution,
+   dismissal or merge authority.
 2. If the request is draft-only, a description/commit message, or explicitly verbatim
    without attribution, leave it to its existing owner; do not add attribution or post.
 3. If posting authority, target, identity or required tool is missing, return `needs-human`

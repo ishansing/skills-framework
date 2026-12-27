@@ -20,7 +20,7 @@ rules from `https://raw.githubusercontent.com/vercel-labs/web-interface-guidelin
 which is mutable and therefore not reproducible. Never fetch that URL; use the snapshot
 vendored next to this file.
 
-Snapshot: `vercel-labs/web-interface-guidelines@e3d624baaf29dc1fc645aff3e38f03e564d2d6b1`
+Snapshot: `vercel-labs/web-interface-guidelines@434b7f91364665f2f733b310ec54809bf8f37937`
 (file `command.md`, MIT, see `LICENSE`).
 
 ## Procedure

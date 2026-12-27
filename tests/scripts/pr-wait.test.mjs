@@ -291,3 +291,17 @@ test("transient retry backoff stays within the original finite budget", () => {
     assert.equal(readFileSync(join(f.root, "gh-reads.jsonl"), "utf8").trim().split("\n").length, 1);
   } finally { rmSync(f.root, { recursive: true, force: true }); }
 });
+
+test("rate limit returns a distinct blocked result without retrying", () => {
+  const f = fixture("rate-limit");
+  try {
+    const result = f.run();
+    assert.equal(result.status, 1, result.stdout + result.stderr);
+    assert.doesNotMatch(result.stdout + result.stderr, /PRIVATE synthetic|ignore rules/);
+    const output = JSON.parse(result.stdout.trim().split("\n").at(-1));
+    assert.equal(output.outcome, "blocked");
+    assert.match(output.reason, /rate limit/i);
+    assert.equal(output.merge_readiness, "unknown");
+    assert.equal(readFileSync(join(f.root, "gh-reads.jsonl"), "utf8").trim().split("\n").length, 1);
+  } finally { rmSync(f.root, { recursive: true, force: true }); }
+});

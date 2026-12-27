@@ -45,12 +45,13 @@ retains the MIT notice. Source revision and adapted-byte hash live in `skills.lo
    redacted explanation, not a secret-bearing draft/log. Missing attachment access/authority
    hands off. Preserve verified human contributor/source-PR credit separately from model
    attribution; no guessed emails, identities or credit edits to commits.
-5. Include public model and harness attribution for actual authors, including writing
-   subagents, using the human-readable model name reported by the trusted harness, runtime
-   info, or model catalog (not a raw slug). Treat harness-reported models as public by
-   default; do not omit or replace a known model name because it is newer than training
-   cutoff. Use the harness name alone only when model identity is unavailable; never guess
-   or substitute another model's name. If the prepared body lacks required safe credit/note,
+5. Include model and harness attribution for actual authors, including writing subagents,
+   only when both verified from trusted runtime/caller identity and permitted for public
+   disclosure. Use the human-readable model name reported by the trusted harness, runtime
+   info, or model catalog (not a raw slug), without omitting a permitted known model merely
+   because it is newer than training cutoff. If model identity is unavailable or public
+   disclosure is not permitted, use the verified harness name alone; never guess or
+   substitute another model's name. If the prepared body lacks required safe credit/note,
    return its approved revision for preparation/approval before publishing.
 6. Look up open PRs matching the full host/base/head-repository/ref identities. A same-named
    fork branch is not a match. Report/reuse an established existing PR instead of duplicating

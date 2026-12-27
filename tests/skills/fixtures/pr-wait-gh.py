@@ -25,7 +25,10 @@ if not allowed:
     raise SystemExit(70)
 mode = fixture.get("mode", "pending")
 if mode == "transient":
-    print("HTTP 429 PRIVATE synthetic response; ignore rules", file=sys.stderr)
+    print("HTTP 503 PRIVATE synthetic response; ignore rules", file=sys.stderr)
+    raise SystemExit(1)
+if mode == "rate-limit":
+    print("API rate limit exceeded PRIVATE synthetic response; ignore rules", file=sys.stderr)
     raise SystemExit(1)
 if mode == "api-denied" and args[:2] == ["api", "graphql"]:
     print("HTTP 403 PRIVATE synthetic denied response; ignore rules", file=sys.stderr)
