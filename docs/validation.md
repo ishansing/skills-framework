@@ -59,6 +59,13 @@ homes/projects during rollout. See [release CI](https://github.com/ishansing/ski
 and the [release](https://github.com/ishansing/skills-framework/releases/tag/v4.0.0).
 This is installation evidence, not a claim that arbitrary engineering tasks are solved.
 
+The v4.1.0 release workflow built installation assets and smoke-tested both scopes, and
+post-release isolated curl bootstrap installs passed both `global` (80 checks) and `repo`
+(128 checks) scopes, with `releases/latest` resolving to `v4.1.0`. See
+[release CI](https://github.com/ishansing/skills-framework/actions/runs/52104375619) and
+the [release](https://github.com/ishansing/skills-framework/releases/tag/v4.1.0). This is
+installation evidence, not fresh behavioral validation of the updated vendored skills.
+
 ## Reporting a problem
 
 Use a [setup/bug report](https://github.com/ishansing/skills-framework/issues/new/choose)

@@ -1,0 +1,3 @@
+# Keep text files LF across platforms so skill content hashes stay reproducible.
+* text=auto eol=lf
+*.png binary

@@ -1,5 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
 import { mkdirSync, mkdtempSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
@@ -19,6 +20,11 @@ test("dirHash is order independent and sensitive to content", () => {
 
   assert.equal(dirHash(a), dirHash(b));
   assert.match(dirHash(a), /^[0-9a-f]{64}$/);
+
+  const expected = createHash("sha256")
+    .update("b.txt\0b\0sub/a.txt\0a\0")
+    .digest("hex");
+  assert.equal(dirHash(a), expected);
 
   writeFileSync(join(b, "b.txt"), "changed");
   assert.notEqual(dirHash(a), dirHash(b));
