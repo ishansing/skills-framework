@@ -36,7 +36,8 @@ or executable fallbacks. This adaptation narrows upstream authority and readines
 4. Invoke the bundled executable at this skill's `scripts/pr-wait` path with the target,
    `--head`, `--base`, and `--timeout`; use `--help` for syntax. Preserve its exit status
    and final JSON result. Use the remaining caller budget if smaller; cancellation ends
-   this watch. A missing/invalid result, interrupted receipt, or unsupported runtime is
+   this watch. A missing/invalid result, interrupted receipt, GraphQL rate-limit failure
+   (report `gh api rate_limit` state rather than polling), or unsupported runtime is
    a blocked handoff, not success. Never restart silently to extend the grant.
 5. Interpret exit 0 as observed news, 1 as blocked, 2 as invalid input/local ownership,
    124 as deadline and 130 as stopped. Every result leaves merge readiness unknown.

@@ -1,5 +1,20 @@
 # Verification: Matt v1.3 validation follow-up
 
+## PR #25 CI hash correction — 2026-12-27
+
+The source-install smoke failed on `research`: 12 updated non-vendored pins had
+hashes computed with Windows backslash paths and CRLF bytes. Each corrected hash
+was independently checked against Git blobs at the existing pinned revision and
+the clean Linux checkout. Only those hashes changed; revisions, vendored pins,
+hashing semantics and integrity enforcement are unchanged.
+
+Fresh proof: 127 script tests and 80 repository contracts passed; the previously
+failing strict source install passed 80 target contracts. Release assets built,
+checksums verified, and strict isolated global/repo bundle installs passed 80/128
+contracts. Shell syntax and diff checks passed. Local evidence:
+`/tmp/opencode/ci-pr25/` and `/tmp/opencode/pr25-install.nnNacw/`.
+This verifies the CI repair, not behavioral acceptance of the upstream upgrades.
+
 Scope and pass bar: `docs/work/ISSUE-MATT-V13.md`, AC-1 through AC-4.
 Implementation diff: committed v1.3 integration plus approved local setup and evidence
 follow-up. Review: `docs/work/review.md`, independent Standards and Spec approvals

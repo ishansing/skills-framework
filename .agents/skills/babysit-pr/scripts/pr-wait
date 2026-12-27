@@ -71,8 +71,9 @@ def result(outcome: str, reason: str, context: Json | None = None) -> None:
 def stop(signum: int, frame: Any) -> NoReturn:
     raise KeyboardInterrupt
 
+RATE_LIMIT = re.compile(r"\bHTTP 429\b|rate limit", re.IGNORECASE)
 TRANSIENT = re.compile(
-    r"HTTP (5\d\d|429)|rate limit|timed? ?out|connection (reset|refused)|EOF|"
+    r"HTTP 5\d\d|timed? ?out|connection (reset|refused)|EOF|"
     r"temporar|could not resolve host|TLS handshake|Something went wrong",
     re.IGNORECASE,
 )
@@ -108,9 +109,10 @@ Json = dict[str, Any]
 
 
 class GhError(Exception):
-    def __init__(self, message: str, transient: bool) -> None:
+    def __init__(self, message: str, transient: bool, rate_limited: bool = False) -> None:
         super().__init__(message)
         self.transient = transient
+        self.rate_limited = rate_limited
 
 
 def log(message: str) -> None:
@@ -145,10 +147,14 @@ def gh(args: list[str], allow: tuple[int, ...] = (0,)) -> subprocess.CompletedPr
                 raise BudgetExpired from None
             raise
         proc = subprocess.CompletedProcess(["gh", *args], child.returncode, stdout, stderr)
-        transient = proc.returncode != 0 and bool(TRANSIENT.search(proc.stderr))
-        if not transient and proc.returncode in allow:
+        rate_limited = proc.returncode != 0 and bool(RATE_LIMIT.search(proc.stderr))
+        transient = proc.returncode != 0 and not rate_limited and bool(TRANSIENT.search(proc.stderr))
+        if not rate_limited and not transient and proc.returncode in allow:
             return proc
         status = re.search(r"\bHTTP ([1-5][0-9]{2})\b", proc.stderr)
+        if rate_limited:
+            detail = f"HTTP {status.group(1)} rate limit" if status else "GitHub rate limit exceeded"
+            raise GhError(f"gh read failed ({detail})", False, rate_limited=True)
         message = f"gh read failed (HTTP {status.group(1)})" if status else f"gh read failed (exit {proc.returncode})"
         if not transient or attempt == 4:
             raise GhError(message, transient)
@@ -254,7 +260,7 @@ def parse_target(raw: str | None, repo: str | None) -> tuple[str, int]:
         gh(["pr", "view", str(pr), "-R", repo, "--json", "number"])
     except GhError as error:
         if not error.transient:  # a transient failure is retried by the poll loop
-            fail(f"cannot read {repo}#{pr}: {error}")
+            fail(f"cannot read {repo}#{pr}: {error}", 1 if error.rate_limited else 2)
     return repo, pr
 
 

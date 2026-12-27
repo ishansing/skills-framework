@@ -5,7 +5,7 @@
 
 import { createHash } from "node:crypto";
 import { readdirSync, readFileSync } from "node:fs";
-import { join, relative } from "node:path";
+import { join, relative, sep } from "node:path";
 import { pathToFileURL } from "node:url";
 
 export function dirHash(dir) {
@@ -17,10 +17,14 @@ export function dirHash(dir) {
       else if (entry.isFile()) files.push(p);
     }
   })(dir);
-  files.sort((a, b) => relative(dir, a).localeCompare(relative(dir, b)));
+  const rels = files.map((f) => ({
+    f,
+    rel: relative(dir, f).split(sep).join("/"),
+  }));
+  rels.sort((a, b) => a.rel.localeCompare(b.rel));
   const h = createHash("sha256");
-  for (const f of files) {
-    h.update(relative(dir, f));
+  for (const { f, rel } of rels) {
+    h.update(rel);
     h.update("\0");
     h.update(readFileSync(f));
     h.update("\0");

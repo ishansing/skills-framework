@@ -16,9 +16,9 @@
     {
       "id": "file-pr",
       "repo": "t3dotgg/tstack",
-      "commit": "7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd",
+      "commit": "b4260d887cf22bd26617cdf86847138577d46414",
       "path": "skills/file-pr",
-      "contentSha256": "69c81e9d3ef7182bed7ea6e136db522abe499a52d61b08f2b967078d4316ad80",
+      "contentSha256": "9b4e32d63041206074cbc5017696d80ade615ce0bd2f0ff6cd3428ea5c189be2",
       "invocationClass": "user",
       "vendored": true,
       "updateMode": "manual"
@@ -26,7 +26,7 @@
     {
       "id": "modernize",
       "repo": "t3dotgg/tstack",
-      "commit": "7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd",
+      "commit": "b4260d887cf22bd26617cdf86847138577d46414",
       "path": "skills/modernize",
       "contentSha256": "3a1f30f138f020abfe3b38f5d218056273f0ec27e007458e1c5aa978bc28d4b3",
       "invocationClass": "user",
@@ -36,9 +36,9 @@
     {
       "id": "babysit-pr",
       "repo": "t3dotgg/tstack",
-      "commit": "7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd",
+      "commit": "b4260d887cf22bd26617cdf86847138577d46414",
       "path": "skills/babysit-pr",
-      "contentSha256": "51d46c684b7bbae1dd753aaa048f0fd0769d56e099c6f613a84afcf57b40463b",
+      "contentSha256": "dee13e970ccc21682077940e5c50b630dd8c6778458b2086e8207fbec981e13f",
       "invocationClass": "model",
       "vendored": true,
       "updateMode": "manual"
@@ -46,9 +46,9 @@
     {
       "id": "leaving-pr-comments",
       "repo": "t3dotgg/tstack",
-      "commit": "7de017b3fc9d50c03cf3ecb98fb71e0ca65a78bd",
+      "commit": "b4260d887cf22bd26617cdf86847138577d46414",
       "path": "skills/leaving-pr-comments",
-      "contentSha256": "ab6028ba3939e3bdc2620a7c91ab92d45eb45cf8d4d8c4309a8c5ff9f10e2909",
+      "contentSha256": "c7db325a2150b9079cc943abfb71c4b6dbccb8215678b8a01e67f601116a99d5",
       "invocationClass": "model",
       "vendored": true,
       "updateMode": "manual"
@@ -249,9 +249,9 @@
     {
       "id": "web-design-guidelines",
       "repo": "vercel-labs/web-interface-guidelines",
-      "commit": "e3d624baaf29dc1fc645aff3e38f03e564d2d6b1",
+      "commit": "434b7f91364665f2f733b310ec54809bf8f37937",
       "path": ".agents/skills/web-design-guidelines",
-      "contentSha256": "a01f81a48a86ad509dacdc63a3ef392db1b317a7924827bf63f70f2658dd40c0",
+      "contentSha256": "857a1bdf6f8becc9ecdba745deafb9da3edf127b0b428baa29cdf1174080792f",
       "invocationClass": "model",
       "vendored": true,
       "updateMode": "vendor-file",
