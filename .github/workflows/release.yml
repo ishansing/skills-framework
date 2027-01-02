@@ -11,6 +11,8 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  id-token: write
+  attestations: write
 
 jobs:
   release:
@@ -25,15 +27,15 @@ jobs:
         with:
           node-version: 20
 
-      - name: Use latest gh CLI
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Use pinned gh CLI
         run: |
-          tag="$(gh api repos/cli/cli/releases/latest --jq .tag_name)"
-          curl -sSfL -o gh.tar.gz "https://github.com/cli/cli/releases/download/${tag}/gh_${tag#v}_linux_amd64.tar.gz"
+          version="2.108.0"
+          curl --proto '=https' --proto-redir '=https' -sSfL -o "$RUNNER_TEMP/gh.tar.gz" "https://github.com/cli/cli/releases/download/v${version}/gh_${version}_linux_amd64.tar.gz"
+          echo "09e70fd99387e52be0194131aafbac111d3404970ccc0a936f77654bba5f691e  $RUNNER_TEMP/gh.tar.gz" | sha256sum -c -
           rm -rf "$RUNNER_TEMP/gh-cli" && mkdir -p "$RUNNER_TEMP/gh-cli"
-          tar xzf gh.tar.gz -C "$RUNNER_TEMP/gh-cli"
-          echo "$RUNNER_TEMP/gh-cli/gh_${tag#v}_linux_amd64/bin" >> "$GITHUB_PATH"
+          tar xzf "$RUNNER_TEMP/gh.tar.gz" -C "$RUNNER_TEMP/gh-cli"
+          rm -f "$RUNNER_TEMP/gh.tar.gz"
+          echo "$RUNNER_TEMP/gh-cli/gh_${version}_linux_amd64/bin" >> "$GITHUB_PATH"
 
       - name: Validate
         run: |
@@ -128,6 +130,17 @@ jobs:
             node tests/skills/check-contracts.mjs "$target"
           done
 
+      # Note: provenance OIDC token binds the workflow_dispatch trigger ref on master;
+      # assets are built from the merged release PR commit checked out above.
+      - name: Attest build provenance
+        uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2
+        with:
+          subject-path: |
+            ${{ runner.temp }}/install-assets/idea-to-production-v${{ inputs.version }}.tar.gz
+            ${{ runner.temp }}/install-assets/bootstrap.sh
+            ${{ runner.temp }}/install-assets/SHA256SUMS
+            ${{ runner.temp }}/install-assets/idea-to-production-v${{ inputs.version }}.sbom.spdx.json
+
       - name: Tag and publish verified install assets
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -138,4 +151,6 @@ jobs:
           node scripts/release-notes.mjs "$version" > "$RUNNER_TEMP/notes.md"
           gh release create "v$version" --title "v$version" --notes-file "$RUNNER_TEMP/notes.md" \
             "$RUNNER_TEMP/install-assets/idea-to-production-v$version.tar.gz" \
-            "$RUNNER_TEMP/install-assets/bootstrap.sh" "$RUNNER_TEMP/install-assets/SHA256SUMS"
+            "$RUNNER_TEMP/install-assets/bootstrap.sh" \
+            "$RUNNER_TEMP/install-assets/SHA256SUMS" \
+            "$RUNNER_TEMP/install-assets/idea-to-production-v$version.sbom.spdx.json"

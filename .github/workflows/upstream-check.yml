@@ -21,15 +21,15 @@ jobs:
         with:
           node-version: 20
 
-      - name: Use latest gh CLI
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Use pinned gh CLI
         run: |
-          tag="$(gh api repos/cli/cli/releases/latest --jq .tag_name)"
-          curl -sSfL -o gh.tar.gz "https://github.com/cli/cli/releases/download/${tag}/gh_${tag#v}_linux_amd64.tar.gz"
+          version="2.108.0"
+          curl --proto '=https' --proto-redir '=https' -sSfL -o "$RUNNER_TEMP/gh.tar.gz" "https://github.com/cli/cli/releases/download/v${version}/gh_${version}_linux_amd64.tar.gz"
+          echo "09e70fd99387e52be0194131aafbac111d3404970ccc0a936f77654bba5f691e  $RUNNER_TEMP/gh.tar.gz" | sha256sum -c -
           rm -rf "$RUNNER_TEMP/gh-cli" && mkdir -p "$RUNNER_TEMP/gh-cli"
-          tar xzf gh.tar.gz -C "$RUNNER_TEMP/gh-cli"
-          echo "$RUNNER_TEMP/gh-cli/gh_${tag#v}_linux_amd64/bin" >> "$GITHUB_PATH"
+          tar xzf "$RUNNER_TEMP/gh.tar.gz" -C "$RUNNER_TEMP/gh-cli"
+          rm -f "$RUNNER_TEMP/gh.tar.gz"
+          echo "$RUNNER_TEMP/gh-cli/gh_${version}_linux_amd64/bin" >> "$GITHUB_PATH"
 
       - name: Check upstream pins
         id: check
@@ -58,12 +58,16 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set +e
-          node scripts/repin.mjs --all
+          node scripts/repin.mjs --all --security-report "$RUNNER_TEMP/security-summary.md"
           code=$?
           set -e
-          if [ "$code" -ne 0 ]; then
+          if [ "$code" -eq 3 ]; then
             echo "drift=true" >> "$GITHUB_OUTPUT"
             exit 0
+          fi
+          if [ "$code" -ne 0 ]; then
+            echo "Upstream re-pin failed with fatal error (exit $code)." >&2
+            exit "$code"
           fi
           node tests/skills/check-contracts.mjs
           HOME="$RUNNER_TEMP/home" bash install.sh --init "$RUNNER_TEMP/target" --strict
@@ -77,7 +81,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -B automation/upstream
-          git add -A
+          git add skills.lock.json .agents/skills
           if git diff --cached --quiet; then
             echo "No file changes after re-pin."
             exit 0
@@ -88,6 +92,10 @@ jobs:
             echo "Automated upstream re-pin for the pinned skills in \`skills.lock.json\`."
             echo
             cat "$RUNNER_TEMP/report.md"
+            if [ -f "$RUNNER_TEMP/security-summary.md" ]; then
+              echo
+              cat "$RUNNER_TEMP/security-summary.md"
+            fi
             echo
             echo "### Validation"
             echo

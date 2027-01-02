@@ -28,17 +28,110 @@ export function verifyDistribution(root) {
   for (const path of present) if (relative(root, path) !== "distribution.json" && !manifest.files[relative(root, path)]) throw new Error("unexpected distribution file");
   return manifest;
 }
+const REPO_LICENSES = {
+  "mattpocock/skills": "MIT",
+  "obra/superpowers": "MIT",
+  "anthropics/skills": "Apache-2.0",
+  "trailofbits/skills": "CC-BY-SA-4.0",
+  "vercel-labs/agent-skills": "MIT",
+  "vercel-labs/web-interface-guidelines": "MIT",
+  "github/awesome-copilot": "MIT",
+  "openai/skills": "Apache-2.0",
+  "currents-dev/playwright-best-practices-skill": "MIT",
+  "t3dotgg/tstack": "MIT",
+};
+
+export function buildSbom({ root = ROOT, bundle, version, lock, repo = "ishansing/skills-framework" }) {
+  const created = new Date().toISOString().replace(/\.\d{3}Z$/, "Z");
+  const rootId = "SPDXRef-Package-idea-to-production";
+  const packages = [
+    {
+      name: "idea-to-production",
+      SPDXID: rootId,
+      versionInfo: version,
+      downloadLocation: `https://github.com/${repo}/releases/tag/v${version}`,
+      filesAnalyzed: false,
+      licenseConcluded: "MIT",
+      licenseDeclared: "MIT",
+      copyrightText: "Copyright (c) 2026 ishansing",
+    },
+    ...lock.skills.map((s) => {
+      const lic = REPO_LICENSES[s.repo] || "NOASSERTION";
+      const adapted = s.updateMode === "manual" || s.updateMode === "vendor-file";
+      return {
+        name: `skill:${s.id}`,
+        SPDXID: `SPDXRef-skill-${s.id}`,
+        versionInfo: s.commit,
+        downloadLocation: adapted ? "NOASSERTION" : `https://github.com/${s.repo}`,
+        filesAnalyzed: false,
+        licenseConcluded: "NOASSERTION",
+        licenseDeclared: lic,
+        copyrightText: "NOASSERTION",
+        checksums: [{ algorithm: "SHA256", checksumValue: s.contentSha256 }],
+      };
+    }),
+  ];
+  const agentsDir = join(bundle, ".opencode/agents");
+  if (existsSync(agentsDir)) {
+    for (const name of readdirSync(agentsDir).filter((n) => n.endsWith(".md")).sort()) {
+      const file = join(agentsDir, name);
+      packages.push({
+        name: `opencode-agent:${name}`,
+        SPDXID: `SPDXRef-agent-${name.replace(/[^A-Za-z0-9.-]/g, "-")}`,
+        versionInfo: version,
+        downloadLocation: "NOASSERTION",
+        filesAnalyzed: false,
+        licenseConcluded: "NOASSERTION",
+        licenseDeclared: "CC-BY-SA-4.0",
+        copyrightText: "Trail of Bits",
+        checksums: [{ algorithm: "SHA256", checksumValue: sha(file) }],
+      });
+    }
+  }
+  const notices = join(bundle, "THIRD_PARTY_NOTICES.md");
+  if (existsSync(notices)) {
+    packages.push({
+      name: "THIRD_PARTY_NOTICES.md",
+      SPDXID: "SPDXRef-notices",
+      versionInfo: version,
+      downloadLocation: "NOASSERTION",
+      filesAnalyzed: false,
+      licenseConcluded: "NOASSERTION",
+      licenseDeclared: "NOASSERTION",
+      copyrightText: "NOASSERTION",
+      checksums: [{ algorithm: "SHA256", checksumValue: sha(notices) }],
+    });
+  }
+  return {
+    spdxVersion: "SPDX-2.3",
+    dataLicense: "CC0-1.0",
+    SPDXID: "SPDXRef-DOCUMENT",
+    name: `idea-to-production-v${version}`,
+    documentNamespace: `https://github.com/${repo}/releases/tag/v${version}`,
+    creationInfo: { created, creators: ["Tool: build-install-bundle.mjs"] },
+    documentDescribes: [rootId],
+    packages,
+    relationships: packages.slice(1).map((p) => ({
+      spdxElementId: rootId,
+      relationshipType: "CONTAINS",
+      relatedSpdxElement: p.SPDXID,
+    })),
+  };
+}
+
 export async function buildDistribution({ root = ROOT, output, fetchRepository = fetchSkill }) {
   const version = readFileSync(join(root, "VERSION"), "utf8").trim();
   if (!/^\d+\.\d+\.\d+$/.test(version) || !output) throw new Error("valid VERSION and output directory required");
   const archiveName = `idea-to-production-v${version}.tar.gz`;
+  const sbomName = `idea-to-production-v${version}.sbom.spdx.json`;
   mkdirSync(output, { recursive: true });
-  for (const name of [archiveName, "SHA256SUMS", "bootstrap.sh"]) if (existsSync(join(output, name))) throw new Error(`release asset already exists: ${name}`);
+  for (const name of [archiveName, sbomName, "SHA256SUMS", "bootstrap.sh"]) if (existsSync(join(output, name))) throw new Error(`release asset already exists: ${name}`);
   const stage = mkdtempSync(join(tmpdir(), "itp-release-")), bundle = join(stage, "idea-to-production");
   mkdirSync(bundle);
   try {
-    const scripts = ["skill-hash.mjs", "generate-dependency-json.mjs", "fetch-skill.mjs", "check-framework-version.mjs", "install-config.mjs", "build-install-bundle.mjs"];
+    const scripts = ["skill-hash.mjs", "generate-dependency-json.mjs", "fetch-skill.mjs", "check-framework-version.mjs", "install-config.mjs", "build-install-bundle.mjs", "check-pr-arg.mjs"];
     const paths = ["install.sh", "VERSION", "LICENSE", "README.md", "dependency.md", "dependency.json", "skills.lock.json", ".agents/skills", "tests/skills/check-contracts.mjs", ...scripts.map(s => `scripts/${s}`)];
+    if (existsSync(join(root, "THIRD_PARTY_NOTICES.md"))) paths.push("THIRD_PARTY_NOTICES.md");
     if (existsSync(join(root, ".opencode/agents"))) paths.push(".opencode/agents");
     for (const path of paths) {
       const source = join(root, path);
@@ -61,10 +154,16 @@ export async function buildDistribution({ root = ROOT, output, fetchRepository =
     const manifest = { version: 1, frameworkVersion: version, files: Object.fromEntries(files(bundle).sort().map(path => [relative(bundle, path), sha(path)])) };
     writeFileSync(join(bundle, "distribution.json"), JSON.stringify(manifest, null, 2) + "\n");
     verifyDistribution(bundle);
-    execFileSync("tar", ["czf", join(resolve(output), archiveName), "-C", stage, "idea-to-production"], { timeout: 120_000 });
-    cpSync(join(root, "bootstrap.sh"), join(output, "bootstrap.sh"));
-    writeFileSync(join(output, "SHA256SUMS"), `${sha(join(output, archiveName))}  ${archiveName}\n${sha(join(output, "bootstrap.sh"))}  bootstrap.sh\n`);
-    return { version, archive: join(resolve(output), archiveName), skills: lock.skills.length };
+    const outDir = resolve(output);
+    execFileSync("tar", ["czf", join(outDir, archiveName), "-C", stage, "idea-to-production"], { timeout: 120_000 });
+    cpSync(join(root, "bootstrap.sh"), join(outDir, "bootstrap.sh"));
+    const sbom = buildSbom({ root, bundle, version, lock, repo: process.env.GITHUB_REPOSITORY || "ishansing/skills-framework" });
+    writeFileSync(join(outDir, sbomName), JSON.stringify(sbom, null, 2) + "\n");
+    writeFileSync(
+      join(outDir, "SHA256SUMS"),
+      `${sha(join(outDir, archiveName))}  ${archiveName}\n${sha(join(outDir, "bootstrap.sh"))}  bootstrap.sh\n${sha(join(outDir, sbomName))}  ${sbomName}\n`
+    );
+    return { version, archive: join(outDir, archiveName), sbom: join(outDir, sbomName), skills: lock.skills.length };
   } finally { rmSync(stage, { recursive: true, force: true }); }
 }
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
