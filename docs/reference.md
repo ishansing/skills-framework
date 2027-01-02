@@ -101,9 +101,11 @@ curl -fsSL https://github.com/ishansing/skills-framework/releases/download/vX.Y.
 Releases before v4.0.0 have no installation assets. Bootstrap fails clearly on those
 versions rather than falling back to a source zip.
 Downloads follow HTTPS redirects (including GitHub's asset CDN); SHA-256 checks detect
-corruption, **not independent publisher authenticity**. Releases from `v4.3.0` onward attach
-GitHub build-provenance attestations and an SPDX SBOM; if `gh` is installed, you can verify
-downloaded assets independently before running them:
+corruption, **not independent publisher authenticity**. Releases after `v4.2.0` attach
+GitHub build-provenance attestations and an SPDX-2.3 SBOM (listed in `SHA256SUMS`); note
+that provenance binds the `workflow_dispatch` trigger ref on `master` while assets build
+from the merged release PR commit. If `gh` is installed, you can verify downloaded assets
+before running them:
 
 ```sh
 gh attestation verify idea-to-production-vX.Y.Z.tar.gz --repo ishansing/skills-framework
@@ -348,7 +350,7 @@ Locally:
 
 ```sh
 node scripts/check-upstream.mjs      # report: current / updated / drift (exit 3 when not all current)
-node scripts/repin.mjs --all         # re-pin clean updates; refuses renames, writes skills.lock.json
+node scripts/repin.mjs --all [--security-report PATH]  # re-pin clean updates; exits 3 on drift/rename, 1 on API error
 bash install.sh --refresh-upstream   # materialize the new pins on this machine
 ```
 

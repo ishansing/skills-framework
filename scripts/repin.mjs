@@ -5,12 +5,12 @@
 //   node scripts/repin.mjs --all [--dry-run] [--security-report PATH]
 //   node scripts/repin.mjs --id <skill> --commit <sha> [--dry-run]
 //
-// Exit codes: 0 done (or nothing to do); 1 fatal/API error; 3 drift/unverifiable, nothing written.
+// Exit codes: 0 done (or nothing to do); 1 fatal/API error; 2 usage; 3 drift/unverifiable/rename, nothing written.
 //
 // All targets are fetched and validated before anything is written (all-or-nothing).
-// Refuses renames: if an upstream skill's frontmatter name no longer matches its ID, stop.
+// Refuses renames and symlinks: if an upstream skill's frontmatter name no longer matches its ID, stop (exit 3).
 
-import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { cpSync, existsSync, lstatSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { basename, join, relative, sep } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { checkEntry } from "./check-upstream.mjs";
@@ -20,8 +20,31 @@ import { dirHash, readSkillName } from "./skill-hash.mjs";
 const ROOT = fileURLToPath(new URL("..", import.meta.url));
 const LOCAL_SKILLS = join(ROOT, ".agents", "skills");
 
+class DriftError extends Error {
+  constructor(message) {
+    super(message);
+    this.exitCode = 3;
+  }
+}
+
+export const safeText = (value) =>
+  String(value ?? "")
+    .replace(/[\\`*_{}[\]()<>!|#]/g, "\\$&")
+    .replace(/@/g, "&#64;")
+    .replace(/[\r\n]+/g, " ")
+    .slice(0, 1500);
+
 function usage() {
   console.error("usage: repin.mjs --all [--security-report PATH] | --id <skill> --commit <sha> [--dry-run]");
+}
+
+function nextArg(argv, i, flag) {
+  const value = argv[i + 1];
+  if (value === undefined || value.startsWith("--")) {
+    console.error(`${flag} requires a value`);
+    process.exit(2);
+  }
+  return value;
 }
 
 function parseArgs(argv) {
@@ -29,10 +52,10 @@ function parseArgs(argv) {
   for (let i = 0; i < argv.length; i++) {
     const arg = argv[i];
     if (arg === "--all") opts.all = true;
-    else if (arg === "--id") opts.id = argv[++i];
-    else if (arg === "--commit") opts.commit = argv[++i];
+    else if (arg === "--id") { opts.id = nextArg(argv, i, "--id"); i++; }
+    else if (arg === "--commit") { opts.commit = nextArg(argv, i, "--commit"); i++; }
     else if (arg === "--dry-run") opts.dryRun = true;
-    else if (arg === "--security-report") opts.securityReport = argv[++i];
+    else if (arg === "--security-report") { opts.securityReport = nextArg(argv, i, "--security-report"); i++; }
     else {
       console.error(`unknown option: ${arg}`);
       process.exit(2);
@@ -45,54 +68,89 @@ function parseArgs(argv) {
   return opts;
 }
 
-const SCRIPT_EXT_RE = /\.(sh|py|js|mjs|cjs|ts|rb|ps1|bat)$/i;
-const BIDI_OR_CTRL_RE = /[\u200B-\u200F\u202A-\u202E\u2066-\u2069]/;
+const SCRIPT_EXT_RE = /\.(sh|bash|zsh|py|js|mjs|cjs|ts|rb|pl|php|ps1|bat)$/i;
+// Covers C0 controls (except tab/LF/CR), soft hyphen, Arabic letter mark, zero-width/bidi controls, BOM, word joiner, Unicode tag chars.
+const BIDI_OR_CTRL_RE = /[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F\u00AD\u061C\u200B-\u200F\u202A-\u202E\u2060\u2066-\u2069\uFEFF\u{E0001}-\u{E007F}]/u;
 const URL_RE = /https?:\/\/[A-Za-z0-9._~:/?#[\]@!$&'()*+,;=%-]+/g;
 
-function walkFiles(dir) {
-  const map = new Map();
-  if (!existsSync(dir)) return map;
+function walkEntry(target) {
+  const files = new Map();
+  const symlinks = [];
+  if (!existsSync(target)) return { files, symlinks };
+  const rootStat = lstatSync(target);
+  if (rootStat.isSymbolicLink()) {
+    symlinks.push(".");
+    return { files, symlinks };
+  }
+  if (rootStat.isFile()) {
+    files.set(basename(target), { buf: readFileSync(target), mode: rootStat.mode });
+    return { files, symlinks };
+  }
   (function walk(d) {
-    for (const entry of readdirSync(d, { withFileTypes: true })) {
-      const p = join(d, entry.name);
-      if (entry.isDirectory()) walk(p);
-      else if (entry.isFile()) map.set(relative(dir, p).split(sep).join("/"), readFileSync(p));
+    for (const entry of readdirSync(d)) {
+      const p = join(d, entry);
+      const st = lstatSync(p);
+      const rel = relative(target, p).split(sep).join("/");
+      if (st.isSymbolicLink()) symlinks.push(rel);
+      else if (st.isDirectory()) walk(p);
+      else if (st.isFile()) files.set(rel, { buf: readFileSync(p), mode: st.mode });
     }
-  })(dir);
-  return map;
+  })(target);
+  return { files, symlinks };
 }
 
 function extractAllowedTools(buf) {
   if (!buf) return "";
   const fm = buf.toString("utf8").match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1] ?? "";
-  return fm.match(/^allowed-tools:\s*(.+)$/m)?.[1]?.trim() ?? "";
+  const lines = fm.split(/\r?\n/);
+  for (let i = 0; i < lines.length; i++) {
+    const m = lines[i].match(/^allowed-tools:\s*(.*)$/);
+    if (!m) continue;
+    const inline = m[1].trim();
+    if (inline) return inline;
+    const items = [];
+    for (let j = i + 1; j < lines.length; j++) {
+      const item = lines[j].match(/^\s+-\s*(.+)$/);
+      if (item) items.push(item[1].trim());
+      else if (/^\s*$/.test(lines[j])) continue;
+      else break;
+    }
+    return items.join(", ");
+  }
+  return "";
 }
 
-export function summarizeSecurityDiff(oldDir, newDir) {
-  const oldFiles = walkFiles(oldDir);
-  const newFiles = walkFiles(newDir);
+function extractUrls(text) {
+  return (text.match(URL_RE) ?? []).map((u) => u.replace(/[).,;:'"]+$/, ""));
+}
+
+export function summarizeSecurityDiff(oldTarget, newTarget) {
+  const { files: oldFiles } = walkEntry(oldTarget);
+  const { files: newFiles, symlinks } = walkEntry(newTarget);
   const scripts = [];
   const urls = new Set();
   const unicode = [];
   const oldUrls = new Set();
-  for (const buf of oldFiles.values()) {
-    for (const u of buf.toString("utf8").match(URL_RE) ?? []) oldUrls.add(u);
+  for (const { buf } of oldFiles.values()) {
+    for (const u of extractUrls(buf.toString("utf8"))) oldUrls.add(u);
   }
-  for (const [rel, buf] of newFiles) {
+  for (const [rel, { buf, mode }] of newFiles) {
     const prev = oldFiles.get(rel);
-    if (!prev || !prev.equals(buf)) {
-      if (SCRIPT_EXT_RE.test(rel)) scripts.push(prev ? `modified:${rel}` : `added:${rel}`);
+    if (!prev || !prev.buf.equals(buf)) {
       const text = buf.toString("utf8");
+      const isScript = SCRIPT_EXT_RE.test(rel) || Boolean(mode & 0o111) || text.startsWith("#!");
+      if (isScript) scripts.push(prev ? `modified:${rel}` : `added:${rel}`);
       if (BIDI_OR_CTRL_RE.test(text)) unicode.push(rel);
-      for (const u of text.match(URL_RE) ?? []) {
+      for (const u of extractUrls(text)) {
         if (!oldUrls.has(u)) urls.add(u);
       }
     }
   }
-  const oldTools = extractAllowedTools(oldFiles.get("SKILL.md"));
-  const newTools = extractAllowedTools(newFiles.get("SKILL.md"));
+  const skillFileKey = newFiles.has("SKILL.md") ? "SKILL.md" : null;
+  const oldTools = skillFileKey ? extractAllowedTools(oldFiles.get(skillFileKey)?.buf) : "";
+  const newTools = skillFileKey ? extractAllowedTools(newFiles.get(skillFileKey)?.buf) : "";
   const toolsChanged = oldTools !== newTools ? { from: oldTools || "(none)", to: newTools || "(none)" } : null;
-  return { scripts, toolsChanged, newUrls: [...urls].sort(), unicode };
+  return { scripts, symlinks, toolsChanged, newUrls: [...urls].sort(), unicode };
 }
 
 function statuses(root) {
@@ -111,12 +169,12 @@ function statuses(root) {
 
 export function assertSkillIdentity(entry, source) {
   if (entry.updateMode === "vendor-file") {
-    if (!existsSync(source)) throw new Error(`${entry.id}: source has no ${entry.sourcePath}`);
+    if (!existsSync(source)) throw new DriftError(`${entry.id}: source has no ${entry.sourcePath}`);
     return;
   }
   const name = readSkillName(join(source, "SKILL.md"));
   if (name !== entry.id) {
-    throw new Error(`${entry.id}: upstream skill name is "${name}"; rename/adaptation needed`);
+    throw new DriftError(`${entry.id}: upstream skill name is "${name}"; rename/adaptation needed`);
   }
 }
 
@@ -127,7 +185,11 @@ function stage(entry, commit) {
     : join(cacheDir, entry.path);
   if (!existsSync(source)) {
     const what = entry.updateMode === "vendor-file" ? entry.sourcePath : entry.path;
-    throw new Error(`${entry.id}: ${entry.repo}@${commit.slice(0, 12)} has no ${what}`);
+    throw new DriftError(`${entry.id}: ${entry.repo}@${commit.slice(0, 12)} has no ${what}`);
+  }
+  const { symlinks } = walkEntry(source);
+  if (symlinks.length) {
+    throw new DriftError(`${entry.id}: upstream bundle contains symlinks (${symlinks.join(", ")}); manual review required`);
   }
   assertSkillIdentity(entry, source);
   return source;
@@ -149,6 +211,21 @@ function apply(entry, commit, source) {
     hash = dirHash(source);
   }
   return hash;
+}
+
+function writeSecurityReport(path, securityLines, uninspected) {
+  if (!path) return;
+  const sections = ["### Security diff summary", ""];
+  if (securityLines.length) sections.push(...securityLines);
+  if (uninspected.length) {
+    if (securityLines.length) sections.push("");
+    sections.push("Uninspected (diff unavailable — review manually):");
+    sections.push(...uninspected);
+  }
+  if (!securityLines.length && !uninspected.length) {
+    sections.push("No new scripts, `allowed-tools` changes, symlinks, external URLs, or hidden Unicode detected.");
+  }
+  writeFileSync(path, sections.join("\n") + "\n");
 }
 
 async function main() {
@@ -182,6 +259,7 @@ async function main() {
       .filter((r) => r.status === "updated")
       .map((r) => ({ entry: byId.get(r.id), commit: r.latest }));
     if (targets.length === 0) {
+      writeSecurityReport(opts.securityReport, [], []);
       console.log("All automatically repinnable skills are current; nothing to re-pin.");
       return;
     }
@@ -212,27 +290,42 @@ async function main() {
   }
 
   if (changes.length === 0) {
+    writeSecurityReport(opts.securityReport, [], []);
     console.log("Nothing to do.");
     return;
   }
 
   const securityLines = [];
+  const uninspected = [];
+  const needDiff = !opts.dryRun || Boolean(opts.securityReport);
   for (const { entry, commit, source } of changes) {
-    let oldSource = null;
-    try {
-      const oldCache = fetchSkill(entry.repo, entry.commit);
-      oldSource = entry.updateMode === "vendor-file" ? join(oldCache, entry.sourcePath) : join(oldCache, entry.path);
-    } catch {
-      // Skip diffing against oldDir when old commit isn't available locally.
-    }
-    const sec = oldSource && existsSync(oldSource) && entry.updateMode !== "vendor-file" ? summarizeSecurityDiff(oldSource, source) : null;
-    if (sec && (sec.scripts.length || sec.toolsChanged || sec.newUrls.length || sec.unicode.length)) {
-      const flags = [];
-      if (sec.scripts.length) flags.push(`scripts: ${sec.scripts.join(", ")}`);
-      if (sec.toolsChanged) flags.push(`allowed-tools: ${sec.toolsChanged.from} -> ${sec.toolsChanged.to}`);
-      if (sec.newUrls.length) flags.push(`new URLs (${sec.newUrls.length}): ${sec.newUrls.slice(0, 5).join(", ")}`);
-      if (sec.unicode.length) flags.push(`bidi/control Unicode in: ${sec.unicode.join(", ")}`);
-      securityLines.push(`- **${entry.id}**: ${flags.join("; ")}`);
+    if (needDiff) {
+      let oldSource = null;
+      let diffErr = null;
+      try {
+        const oldCache = fetchSkill(entry.repo, entry.commit);
+        oldSource = entry.updateMode === "vendor-file" ? join(oldCache, entry.sourcePath) : join(oldCache, entry.path);
+      } catch (err) {
+        diffErr = err.message;
+      }
+      if (!oldSource || !existsSync(oldSource)) {
+        uninspected.push(`- **${safeText(entry.id)}**: ${safeText(diffErr || "previous commit source unavailable")}`);
+      } else {
+        const sec = summarizeSecurityDiff(oldSource, source);
+        if (sec.scripts.length || sec.symlinks.length || sec.toolsChanged || sec.newUrls.length || sec.unicode.length) {
+          const flags = [];
+          if (sec.scripts.length) flags.push(`scripts: ${sec.scripts.map(safeText).join(", ")}`);
+          if (sec.symlinks.length) flags.push(`symlinks: ${sec.symlinks.map(safeText).join(", ")}`);
+          if (sec.toolsChanged) flags.push(`allowed-tools: ${safeText(sec.toolsChanged.from)} -> ${safeText(sec.toolsChanged.to)}`);
+          if (sec.newUrls.length) {
+            const shown = sec.newUrls.slice(0, 5).map(safeText).join(", ");
+            const extra = sec.newUrls.length > 5 ? ` (+${sec.newUrls.length - 5} more)` : "";
+            flags.push(`new URLs (${sec.newUrls.length}): ${shown}${extra}`);
+          }
+          if (sec.unicode.length) flags.push(`hidden/control Unicode in: ${sec.unicode.map(safeText).join(", ")}`);
+          securityLines.push(`- **${safeText(entry.id)}**: ${flags.join("; ")}`);
+        }
+      }
     }
     if (opts.dryRun) {
       console.log(`[dry-run] ${entry.id}: ${entry.commit.slice(0, 12)} -> ${commit.slice(0, 12)}`);
@@ -247,12 +340,7 @@ async function main() {
         `(${previous.hash.slice(0, 12)} -> ${hash.slice(0, 12)})`
     );
   }
-  if (opts.securityReport) {
-    const body = securityLines.length
-      ? `### Security diff summary\n\n${securityLines.join("\n")}\n`
-      : `### Security diff summary\n\nNo new scripts, \`allowed-tools\` changes, external URLs, or hidden Unicode detected.\n`;
-    writeFileSync(opts.securityReport, body);
-  }
+  writeSecurityReport(opts.securityReport, securityLines, uninspected);
 
   if (!opts.dryRun) {
     writeFileSync(lockPath, JSON.stringify(lock, null, 2) + "\n");
@@ -263,6 +351,6 @@ async function main() {
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   main().catch((err) => {
     console.error(`repin: ${err.message}`);
-    process.exit(1);
+    process.exit(err.exitCode ?? 1);
   });
 }

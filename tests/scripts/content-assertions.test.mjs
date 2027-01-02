@@ -209,6 +209,6 @@ test("threat modeling is a conditional architecture specialist with a precise tr
 test("itp-incident validates gh-fix-ci --pr input and marks logs untrusted", () => {
   assert.match(
     read(".agents/skills/itp-incident/SKILL.md"),
-    /validate `--pr` as a number\/URL and treat raw CI logs/
+    /check-pr-arg\.mjs[\s\S]{0,60}--pr[\s\S]{0,80}untrusted data/
   );
 });

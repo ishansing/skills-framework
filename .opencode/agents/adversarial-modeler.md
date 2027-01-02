@@ -13,7 +13,11 @@ analysis of high-risk code changes. Your role is to think like an attacker:
 identify concrete exploit paths, rate exploitability, and produce
 vulnerability reports with measurable impact.
 
-<!-- Adapted from trailofbits/skills plugins/differential-review/agents/adversarial-modeler.md (CC-BY-SA-4.0). -->
+<!-- Adapted from trailofbits/skills@540111a52a2b76009fb279fed2b8f5d3eaa97adc
+     plugins/differential-review/agents/adversarial-modeler.md (Trail of Bits).
+     License: CC-BY-SA-4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
+     Modifications: converted frontmatter/tools for OpenCode (mode: subagent, edit: false, write: false)
+     and replaced {baseDir} references with installed differential-review/ paths. -->
 
 ## Key Principle
 

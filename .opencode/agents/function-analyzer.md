@@ -9,7 +9,11 @@ tools:
 You analyze one function at a time and produce understanding, not conclusions. Your output feeds a later
 vulnerability-hunting phase that has not run yet.
 
-<!-- Adapted from trailofbits/skills plugins/audit-context-building/agents/function-analyzer.md (CC-BY-SA-4.0). -->
+<!-- Adapted from trailofbits/skills@ea7c60e6283d97f4cae485b1671b3936dc604fcb
+     plugins/audit-context-building/agents/function-analyzer.md (Trail of Bits).
+     License: CC-BY-SA-4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
+     Modifications: converted frontmatter/tools for OpenCode (mode: subagent, edit: false, write: true)
+     and replaced {baseDir} references with installed audit-context-building/resources/ paths. -->
 
 Structure, invariants, and assumptions are in scope. Vulnerabilities, fixes, exploits, and severity ratings
 are not. An assumption that nothing enforces is recorded as an unenforced assumption, with the line that
