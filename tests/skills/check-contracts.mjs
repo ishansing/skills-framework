@@ -2,8 +2,8 @@
 // Static contract check for the idea-to-production skill graph.
 // Behavioral tests live in the sibling fixture files; this only checks the graph is coherent.
 
-import { readFileSync, readdirSync, existsSync } from "node:fs";
-import { join, resolve } from "node:path";
+import { readFileSync, readdirSync, existsSync, lstatSync } from "node:fs";
+import { join, relative, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { dirHash, skillName } from "../../scripts/skill-hash.mjs";
 import { buildRegistry } from "../../scripts/generate-dependency-json.mjs";
@@ -13,9 +13,30 @@ const root = process.argv[2] ? resolve(process.argv[2]) : defaultRoot;
 const skillsDir = join(root, ".agents", "skills");
 const failures = [];
 const checks = [];
+const warnings = [];
+const ASCII_ID_RE = /^[a-z0-9-]+$/;
+const BIDI_OR_CTRL_RE = /[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F\u00AD\u061C\u200B-\u200F\u202A-\u202E\u2060\u2066-\u2069\uFEFF\u{E0001}-\u{E007F}]/u;
 
 const ok = (msg) => checks.push(`ok   ${msg}`);
+const warn = (msg) => warnings.push(`warn ${msg}`);
 const fail = (msg) => failures.push(`FAIL ${msg}`);
+
+function scanTextTree(dir) {
+  if (!existsSync(dir)) return;
+  (function walk(d) {
+    for (const name of readdirSync(d)) {
+      const p = join(d, name);
+      const st = lstatSync(p);
+      if (st.isDirectory()) walk(p);
+      else if (st.isFile() && /\.(md|txt|ya?ml|json)$/i.test(name)) {
+        const text = readFileSync(p, "utf8");
+        const rel = relative(root, p);
+        if (text.includes("{baseDir}")) fail(`${rel}: unresolved {baseDir} token`);
+        if (BIDI_OR_CTRL_RE.test(text)) fail(`${rel}: hidden/control/bidi Unicode detected`);
+      }
+    }
+  })(dir);
+}
 
 function frontmatter(text) {
    const m = text.match(/^---\r?\n([\s\S]*?)\r?\n---/);
@@ -81,7 +102,9 @@ for (const dir of skillDirs) {
   const text = readFileSync(file, "utf8");
   const fm = frontmatter(text);
   const name = skillName(text);
+  if (!ASCII_ID_RE.test(dir)) fail(`${dir}: directory name must match ASCII /^[a-z0-9-]+$/`);
   if (!name) fail(`${dir}: frontmatter missing name`);
+  else if (!ASCII_ID_RE.test(name)) fail(`${dir}: frontmatter name "${name}" must match ASCII /^[a-z0-9-]+$/`);
   else if (name !== dir) fail(`${dir}: frontmatter name "${name}" != directory name`);
   else ok(`${dir}: name matches directory`);
   if (name) {
@@ -110,12 +133,14 @@ for (const dir of skillDirs) {
   const id = c.match(/^\s*id:\s*(\S+)/m)?.[1];
   if (id !== name) fail(`${dir}: contract id "${id}" != name "${name}"`);
 
+  let totalChildren = 0;
   for (const [key, required] of [
     ["required_children", true],
     ["conditional_children", false],
   ]) {
     const list = c.match(new RegExp(`${key}:\\s*\\[([^\\]]*)\\]`))?.[1] ?? "";
     for (const child of list.split(",").map((s) => s.trim()).filter(Boolean)) {
+      totalChildren++;
       if (child.startsWith("itp-")) {
         fail(`${dir}: ${key} entry "${child}" is an adapter, not an upstream skill`);
         continue;
@@ -137,11 +162,13 @@ for (const dir of skillDirs) {
       }
     }
   }
+  if (totalChildren > 6) warn(`${dir}: declares ${totalChildren} total children (runtime max 6 loaded per invocation)`);
 }
 
 const lock = JSON.parse(readFileSync(join(root, "skills.lock.json"), "utf8"));
 const locked = new Map(lock.skills.map((s) => [s.id, s]));
 for (const s of lock.skills) {
+  if (!ASCII_ID_RE.test(s.id)) fail(`lock: ${s.id} must match ASCII /^[a-z0-9-]+$/`);
   if (!/^[0-9a-f]{40}$/.test(s.commit)) fail(`lock: ${s.id} commit is not a 40-char sha`);
   if (!/^[0-9a-f]{64}$/.test(s.contentSha256)) fail(`lock: ${s.id} contentSha256 is not sha256`);
   if (!deps.has(s.id)) fail(`lock: ${s.id} not in dependency.md inventory`);
@@ -185,9 +212,25 @@ const rootSkill = readFileSync(join(skillsDir, "idea-to-production", "SKILL.md")
 if (!/invocation-class:\s*user/.test(frontmatter(rootSkill))) fail("root skill is not invocation-class: user");
 else ok("root skill is user-entry");
 
+// Scan repo-owned/vendored skills and agents; verbatim installed-local upstream copies
+// are locked by skills.lock.json and may legitimately contain upstream macros or escapes.
+for (const dir of skillDirs) {
+  if (!deps.has(dir) || deps.get(dir).status === "vendored-pinned") scanTextTree(join(skillsDir, dir));
+}
+const agentsDir = join(root, ".opencode", "agents");
+scanTextTree(agentsDir);
+if (existsSync(agentsDir)) {
+  for (const name of readdirSync(agentsDir).filter((n) => n.endsWith(".md")).sort()) {
+    const p = join(agentsDir, name);
+    if (lstatSync(p).isSymbolicLink()) fail(`.opencode/agents/${name}: symlink not allowed`);
+    else ok(`.opencode/agents/${name}: present and clean`);
+  }
+}
+
 console.log(checks.join("\n"));
+if (warnings.length) console.log(warnings.join("\n"));
 if (failures.length) {
   console.error(`\n${failures.join("\n")}\n\n${failures.length} contract failure(s)`);
   process.exit(1);
 }
-console.log(`\nAll contract checks passed (${checks.length}).`);
+console.log(`\nAll contract checks passed (${checks.length}${warnings.length ? `, ${warnings.length} warning(s)` : ""}).`);

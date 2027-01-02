@@ -84,3 +84,41 @@ test("contract checker enforces installed-local location", () => {
     rmSync(fixture, { recursive: true, force: true });
   }
 });
+
+test("contract checker rejects unresolved baseDir, hidden Unicode, non-ASCII skill IDs, and warns over 6 children", () => {
+  const fixture = mkdtempSync(join(tmpdir(), "itp-contract-p1-"));
+  try {
+    for (const path of [".agents", ".opencode", "dependency.md", "dependency.json", "skills.lock.json"]) {
+      cpSync(join(root, path), join(fixture, path), { recursive: true });
+    }
+    const check = () => spawnSync(process.execPath,
+      [join(root, "tests/skills/check-contracts.mjs"), fixture], { encoding: "utf8" });
+
+    const base = check();
+    assert.equal(base.status, 0, base.stderr);
+    assert.match(base.stdout, /warn itp-review: declares 8 total children/);
+    assert.match(base.stdout, /warn itp-implement: declares 9 total children/);
+
+    const agent = join(fixture, ".opencode/agents/adversarial-modeler.md");
+    const origAgent = readFileSync(agent, "utf8");
+    writeFileSync(agent, origAgent + "\nSee {baseDir}/foo.md\n");
+    const bd = check();
+    assert.equal(bd.status, 1);
+    assert.match(bd.stderr, /unresolved \{baseDir\} token/);
+
+    writeFileSync(agent, origAgent + "\nHidden \u202E text\n");
+    const uni = check();
+    assert.equal(uni.status, 1);
+    assert.match(uni.stderr, /hidden\/control\/bidi Unicode/);
+    writeFileSync(agent, origAgent);
+
+    const badDir = join(fixture, ".agents/skills/Bad_ID");
+    mkdirSync(badDir, { recursive: true });
+    writeFileSync(join(badDir, "SKILL.md"), "---\nname: Bad_ID\ndescription: Bad\n---\n");
+    const badId = check();
+    assert.equal(badId.status, 1);
+    assert.match(badId.stderr, /must match ASCII/);
+  } finally {
+    rmSync(fixture, { recursive: true, force: true });
+  }
+});
