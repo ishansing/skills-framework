@@ -138,6 +138,7 @@ export async function buildDistribution({ root = ROOT, output, fetchRepository =
     const paths = ["install.sh", "VERSION", "LICENSE", "README.md", "dependency.md", "dependency.json", "skills.lock.json", ".agents/skills", "tests/skills/check-contracts.mjs", ...scripts.map(s => `scripts/${s}`)];
     if (existsSync(join(root, "THIRD_PARTY_NOTICES.md"))) paths.push("THIRD_PARTY_NOTICES.md");
     if (existsSync(join(root, ".opencode/agents"))) paths.push(".opencode/agents");
+    if (existsSync(join(root, "examples/hooks"))) paths.push("examples/hooks");
     for (const path of paths) {
       const source = join(root, path);
       if (lstatSync(source).isDirectory()) files(source);

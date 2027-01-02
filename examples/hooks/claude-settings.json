@@ -5,7 +5,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "node scripts/itp-gate.mjs --hook claude-stop"
+            "command": "node .itp/itp-gate.mjs --hook claude-stop"
           }
         ]
       }

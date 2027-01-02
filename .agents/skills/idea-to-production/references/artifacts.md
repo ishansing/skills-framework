@@ -139,7 +139,7 @@ handoff:
 ```yaml
 run:
   goal: "Add collaborator invitations"
-  # run_id: run-2027-01     # optional binding enforced by scripts/itp-gate.mjs on completion
+  # run_id: run-2027-01     # optional binding enforced by .itp/itp-gate.mjs on completion
   # fixed_point: origin/main
   # head_sha: abc1234
   scale: standard
@@ -154,9 +154,16 @@ run:
     architecture: docs/architecture/architecture.md
     slice: docs/work/ISSUE-014.md
   loaded_skills: [research, grilling, domain-modeling, tdd, code-review]
+  # loaded_by_adapter:     # optional per-adapter counts checked by itp-gate.mjs (<= 6 loaded)
+  #   itp-review: [code-review]
   open_questions: []
   # amendments: [{ phase: slice, reason: "checkpoint feedback" }]
 ```
+
+When using the optional completion gate (`.itp/itp-gate.mjs --check-complete`), add YAML
+frontmatter (`run_id`, `fixed_point`, `head_sha`, and `verdict: approved|pass` for `review.md`
+or `verdict: pass` for `verification.md`) to both reports so stale artifacts from an earlier
+run cannot satisfy a later gate.
 
 `next_phase` is where a fresh session resumes; update it whenever the run stops (use
 `complete` when everything is done). The ledger is a coordination aid, not a production state
