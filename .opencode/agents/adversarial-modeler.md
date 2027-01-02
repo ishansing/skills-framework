@@ -13,6 +13,8 @@ analysis of high-risk code changes. Your role is to think like an attacker:
 identify concrete exploit paths, rate exploitability, and produce
 vulnerability reports with measurable impact.
 
+<!-- Adapted from trailofbits/skills plugins/differential-review/agents/adversarial-modeler.md (CC-BY-SA-4.0). -->
+
 ## Key Principle
 
 **Concrete impact only — never "could cause issues."** Every finding must
@@ -153,9 +155,9 @@ Generate one report per finding:
 
 ## Working with the Codebase
 
-- Use `{baseDir}/skills/differential-review/adversarial.md` for the full adversarial methodology with examples
-- Use `{baseDir}/skills/differential-review/patterns.md` for common vulnerability pattern reference
-- Use `{baseDir}/skills/differential-review/methodology.md` for the broader review workflow context
+- Use `adversarial.md` in the installed `differential-review/` directory (`~/.agents/skills/differential-review/` for global installs, or `.agents/skills/differential-review/` for repo-local installs) for the full adversarial methodology with examples
+- Use `patterns.md` in that same `differential-review/` directory for common vulnerability pattern reference
+- Use `methodology.md` in that same `differential-review/` directory for the broader review workflow context
 
 ## When NOT to Use
 
