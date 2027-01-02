@@ -2,8 +2,8 @@
 // Static contract check for the idea-to-production skill graph.
 // Behavioral tests live in the sibling fixture files; this only checks the graph is coherent.
 
-import { readFileSync, readdirSync, existsSync } from "node:fs";
-import { join, resolve } from "node:path";
+import { readFileSync, readdirSync, existsSync, lstatSync } from "node:fs";
+import { join, relative, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { dirHash, skillName } from "../../scripts/skill-hash.mjs";
 import { buildRegistry } from "../../scripts/generate-dependency-json.mjs";
@@ -13,9 +13,54 @@ const root = process.argv[2] ? resolve(process.argv[2]) : defaultRoot;
 const skillsDir = join(root, ".agents", "skills");
 const failures = [];
 const checks = [];
+const warnings = [];
+const ASCII_ID_RE = /^[a-z0-9-]+$/;
+const BIDI_OR_CTRL_RE = /[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F-\u009F\u00AD\u034F\u061C\u180E\u200B-\u200F\u2028-\u202E\u2060-\u2064\u2066-\u2069\uFEFF\u{E0000}-\u{E007F}]/u;
 
 const ok = (msg) => checks.push(`ok   ${msg}`);
+const warn = (msg) => warnings.push(`warn ${msg}`);
 const fail = (msg) => failures.push(`FAIL ${msg}`);
+
+function lstatOrNull(p) {
+  try {
+    return lstatSync(p);
+  } catch (err) {
+    if (err.code === "ENOENT") return null;
+    throw err;
+  }
+}
+
+function scanTextTree(dir) {
+  const rootStat = lstatOrNull(dir);
+  if (!rootStat) return;
+  if (rootStat.isSymbolicLink()) {
+    fail(`${relative(root, dir)}: symlink not allowed`);
+    return;
+  }
+  if (!rootStat.isDirectory()) return;
+  (function walk(d) {
+    for (const name of readdirSync(d)) {
+      const p = join(d, name);
+      const st = lstatOrNull(p);
+      const rel = relative(root, p);
+      if (!st) {
+        fail(`${rel}: unreadable entry`);
+        continue;
+      }
+      if (st.isSymbolicLink()) {
+        fail(`${rel}: symlink not allowed`);
+      } else if (st.isDirectory()) {
+        walk(p);
+      } else if (st.isFile()) {
+        const buf = readFileSync(p);
+        if (buf.includes(0)) continue; // skip binary files
+        const text = buf.toString("utf8");
+        if (text.includes("{baseDir}")) fail(`${rel}: unresolved {baseDir} token`);
+        if (BIDI_OR_CTRL_RE.test(text)) fail(`${rel}: hidden/control/bidi Unicode detected`);
+      }
+    }
+  })(dir);
+}
 
 function frontmatter(text) {
    const m = text.match(/^---\r?\n([\s\S]*?)\r?\n---/);
@@ -38,6 +83,9 @@ function inventory() {
 
 const deps = inventory();
 if (deps.size === 0) fail("dependency.md inventory table parsed empty");
+for (const id of deps.keys()) {
+  if (!ASCII_ID_RE.test(id)) fail(`dependency.md: "${id}" must match ASCII /^[a-z0-9-]+$/`);
+}
 
 function deepEqual(a, b) {
   if (a === b) return true;
@@ -67,7 +115,11 @@ if (committedJson) {
   }
 }
 
-const skillDirs = readdirSync(skillsDir, { withFileTypes: true })
+const skillEntries = readdirSync(skillsDir, { withFileTypes: true });
+for (const e of skillEntries) {
+  if (e.isSymbolicLink()) fail(`${join(".agents", "skills", e.name)}: symlink not allowed`);
+}
+const skillDirs = skillEntries
   .filter((e) => e.isDirectory())
   .map((e) => e.name);
 
@@ -81,7 +133,9 @@ for (const dir of skillDirs) {
   const text = readFileSync(file, "utf8");
   const fm = frontmatter(text);
   const name = skillName(text);
+  if (!ASCII_ID_RE.test(dir)) fail(`${dir}: directory name must match ASCII /^[a-z0-9-]+$/`);
   if (!name) fail(`${dir}: frontmatter missing name`);
+  else if (!ASCII_ID_RE.test(name)) fail(`${dir}: frontmatter name "${name}" must match ASCII /^[a-z0-9-]+$/`);
   else if (name !== dir) fail(`${dir}: frontmatter name "${name}" != directory name`);
   else ok(`${dir}: name matches directory`);
   if (name) {
@@ -110,12 +164,14 @@ for (const dir of skillDirs) {
   const id = c.match(/^\s*id:\s*(\S+)/m)?.[1];
   if (id !== name) fail(`${dir}: contract id "${id}" != name "${name}"`);
 
+  const seenChildren = new Set();
   for (const [key, required] of [
     ["required_children", true],
     ["conditional_children", false],
   ]) {
     const list = c.match(new RegExp(`${key}:\\s*\\[([^\\]]*)\\]`))?.[1] ?? "";
     for (const child of list.split(",").map((s) => s.trim()).filter(Boolean)) {
+      seenChildren.add(child);
       if (child.startsWith("itp-")) {
         fail(`${dir}: ${key} entry "${child}" is an adapter, not an upstream skill`);
         continue;
@@ -137,11 +193,13 @@ for (const dir of skillDirs) {
       }
     }
   }
+  if (seenChildren.size > 6) warn(`${dir}: declares ${seenChildren.size} total children (runtime max 6 loaded per invocation)`);
 }
 
 const lock = JSON.parse(readFileSync(join(root, "skills.lock.json"), "utf8"));
 const locked = new Map(lock.skills.map((s) => [s.id, s]));
 for (const s of lock.skills) {
+  if (!ASCII_ID_RE.test(s.id)) fail(`lock: ${s.id} must match ASCII /^[a-z0-9-]+$/`);
   if (!/^[0-9a-f]{40}$/.test(s.commit)) fail(`lock: ${s.id} commit is not a 40-char sha`);
   if (!/^[0-9a-f]{64}$/.test(s.contentSha256)) fail(`lock: ${s.id} contentSha256 is not sha256`);
   if (!deps.has(s.id)) fail(`lock: ${s.id} not in dependency.md inventory`);
@@ -160,14 +218,28 @@ ok(`lockfile: ${lock.skills.length} pinned skills consistent with dependency.md`
 // the checker can and must verify the location. A passing check must keep meaning it.
 for (const [id, entry] of deps) {
   if (entry.status !== "installed-local") continue;
-  const file = join(skillsDir, id, "SKILL.md");
+  const dir = join(skillsDir, id);
+  const st = lstatOrNull(dir);
+  if (!st || st.isSymbolicLink() || !st.isDirectory()) {
+    fail(`installed-local "${id}" missing or symlink at ${join(".agents", "skills", id)}`);
+    continue;
+  }
+  const file = join(dir, "SKILL.md");
   if (!existsSync(file)) {
     fail(`installed-local "${id}" missing at ${join(".agents", "skills", id)}`);
     continue;
   }
   const name = skillName(readFileSync(file, "utf8"));
-  if (name !== id) fail(`installed-local "${id}" SKILL.md name "${name ?? "(missing)"}" != directory name`);
-  else ok(`installed-local "${id}" present with matching name`);
+  if (name !== id) {
+    fail(`installed-local "${id}" SKILL.md name "${name ?? "(missing)"}" != directory name`);
+    continue;
+  }
+  const lockEntry = locked.get(id);
+  if (!lockEntry || dirHash(dir) !== lockEntry.contentSha256) {
+    fail(`installed-local "${id}" content hash differs from skills.lock.json`);
+  } else {
+    ok(`installed-local "${id}" present with matching name and verified hash`);
+  }
 }
 
 for (const [id, lockEntry] of locked) {
@@ -185,9 +257,34 @@ const rootSkill = readFileSync(join(skillsDir, "idea-to-production", "SKILL.md")
 if (!/invocation-class:\s*user/.test(frontmatter(rootSkill))) fail("root skill is not invocation-class: user");
 else ok("root skill is user-entry");
 
+// Scan repo-owned/vendored skills and agents; verbatim installed-local upstream copies
+// have their content hashes verified against skills.lock.json above and may legitimately
+// contain upstream macros or Unicode escapes.
+for (const dir of skillDirs) {
+  if (!deps.has(dir) || deps.get(dir).status === "vendored-pinned") scanTextTree(join(skillsDir, dir));
+}
+const agentsDir = join(root, ".opencode", "agents");
+scanTextTree(agentsDir);
+const agentsStat = lstatOrNull(agentsDir);
+if (agentsStat && !agentsStat.isSymbolicLink() && agentsStat.isDirectory()) {
+  for (const name of readdirSync(agentsDir).sort()) {
+    const p = join(agentsDir, name);
+    const st = lstatOrNull(p);
+    if (!st || st.isSymbolicLink()) {
+      fail(`.opencode/agents/${name}: symlink not allowed`);
+      continue;
+    }
+    if (!name.endsWith(".md")) continue;
+    const id = name.slice(0, -3);
+    if (!ASCII_ID_RE.test(id)) fail(`.opencode/agents/${name}: basename "${id}" must match ASCII /^[a-z0-9-]+$/`);
+    else ok(`.opencode/agents/${name}: present and clean`);
+  }
+}
+
 console.log(checks.join("\n"));
+if (warnings.length) console.error(warnings.join("\n"));
 if (failures.length) {
   console.error(`\n${failures.join("\n")}\n\n${failures.length} contract failure(s)`);
   process.exit(1);
 }
-console.log(`\nAll contract checks passed (${checks.length}).`);
+console.log(`\nAll contract checks passed (${checks.length}${warnings.length ? `, ${warnings.length} warning(s)` : ""}).`);

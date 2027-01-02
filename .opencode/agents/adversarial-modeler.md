@@ -17,7 +17,7 @@ vulnerability reports with measurable impact.
      plugins/differential-review/agents/adversarial-modeler.md (Trail of Bits).
      License: CC-BY-SA-4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
      Modifications: converted frontmatter/tools for OpenCode (mode: subagent, edit: false, write: false)
-     and replaced {baseDir} references with installed differential-review/ paths. -->
+     and replaced baseDir placeholder references with installed differential-review/ paths. -->
 
 ## Key Principle
 

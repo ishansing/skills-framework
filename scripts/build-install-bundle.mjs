@@ -71,10 +71,15 @@ export function buildSbom({ root = ROOT, bundle, version, lock, repo = "ishansin
       };
     }),
   ];
+  const AGENT_NOTICES = {
+    "adversarial-modeler.md": { license: "CC-BY-SA-4.0", copyright: "Trail of Bits" },
+    "function-analyzer.md": { license: "CC-BY-SA-4.0", copyright: "Trail of Bits" },
+  };
   const agentsDir = join(bundle, ".opencode/agents");
   if (existsSync(agentsDir)) {
     for (const name of readdirSync(agentsDir).filter((n) => n.endsWith(".md")).sort()) {
       const file = join(agentsDir, name);
+      const notice = AGENT_NOTICES[name] || { license: "NOASSERTION", copyright: "NOASSERTION" };
       packages.push({
         name: `opencode-agent:${name}`,
         SPDXID: `SPDXRef-agent-${name.replace(/[^A-Za-z0-9.-]/g, "-")}`,
@@ -82,8 +87,8 @@ export function buildSbom({ root = ROOT, bundle, version, lock, repo = "ishansin
         downloadLocation: "NOASSERTION",
         filesAnalyzed: false,
         licenseConcluded: "NOASSERTION",
-        licenseDeclared: "CC-BY-SA-4.0",
-        copyrightText: "Trail of Bits",
+        licenseDeclared: notice.license,
+        copyrightText: notice.copyright,
         checksums: [{ algorithm: "SHA256", checksumValue: sha(file) }],
       });
     }
@@ -129,7 +134,7 @@ export async function buildDistribution({ root = ROOT, output, fetchRepository =
   const stage = mkdtempSync(join(tmpdir(), "itp-release-")), bundle = join(stage, "idea-to-production");
   mkdirSync(bundle);
   try {
-    const scripts = ["skill-hash.mjs", "generate-dependency-json.mjs", "fetch-skill.mjs", "check-framework-version.mjs", "install-config.mjs", "build-install-bundle.mjs", "check-pr-arg.mjs"];
+    const scripts = ["skill-hash.mjs", "generate-dependency-json.mjs", "fetch-skill.mjs", "check-framework-version.mjs", "install-config.mjs", "install-lifecycle.mjs", "build-install-bundle.mjs", "check-pr-arg.mjs"];
     const paths = ["install.sh", "VERSION", "LICENSE", "README.md", "dependency.md", "dependency.json", "skills.lock.json", ".agents/skills", "tests/skills/check-contracts.mjs", ...scripts.map(s => `scripts/${s}`)];
     if (existsSync(join(root, "THIRD_PARTY_NOTICES.md"))) paths.push("THIRD_PARTY_NOTICES.md");
     if (existsSync(join(root, ".opencode/agents"))) paths.push(".opencode/agents");
