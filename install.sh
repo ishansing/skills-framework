@@ -82,15 +82,20 @@ if [ "$MODE" != install ]; then
     die "incompatible install option combined with --$MODE"
   command -v node >/dev/null 2>&1 || die "Node 20+ required"
   node -e 'if(Number(process.versions.node.split(".")[0])<20)process.exit(1)' || die "Node 20+ required"
-  LIFECYCLE_ARGS=()
   if [ "$MODE" = doctor ]; then
     [ "$DRY_RUN" = 0 ] || die "--dry-run cannot be used with --doctor"
-    [ "$STRICT" = 0 ] || LIFECYCLE_ARGS+=(--strict)
-    node "$FS/scripts/install-lifecycle.mjs" --doctor "$FS" "$TARGET" "${LIFECYCLE_ARGS[@]}"
+    if [ "$STRICT" = 1 ]; then
+      node "$FS/scripts/install-lifecycle.mjs" --doctor "$FS" "$TARGET" --strict
+    else
+      node "$FS/scripts/install-lifecycle.mjs" --doctor "$FS" "$TARGET"
+    fi
   else
     [ "$STRICT" = 0 ] || die "--strict cannot be used with --uninstall"
-    [ "$DRY_RUN" = 0 ] || LIFECYCLE_ARGS+=(--dry-run)
-    node "$FS/scripts/install-lifecycle.mjs" --uninstall "$TARGET" --fs-root "$FS" "${LIFECYCLE_ARGS[@]}"
+    if [ "$DRY_RUN" = 1 ]; then
+      node "$FS/scripts/install-lifecycle.mjs" --uninstall "$TARGET" --fs-root "$FS" --dry-run
+    else
+      node "$FS/scripts/install-lifecycle.mjs" --uninstall "$TARGET" --fs-root "$FS"
+    fi
   fi
   exit $?
 fi
