@@ -54,6 +54,8 @@ jobs:
       - name: Re-pin clean updates
         if: steps.check.outputs.updates == 'true'
         id: repin
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set +e
           node scripts/repin.mjs --all

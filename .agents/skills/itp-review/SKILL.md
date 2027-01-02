@@ -22,7 +22,7 @@ adapter_contract:
   phase: review
   consumes: [implementation-diff, spec, acceptance-criteria, slice]
   required_children: [code-review]
-  conditional_children: [differential-review, postgresql-code-review, web-design-guidelines, agentic-eval, agent-owasp-compliance, agentic-actions-auditor]
+  conditional_children: [differential-review, security-best-practices, postgresql-code-review, web-design-guidelines, agentic-eval, agent-owasp-compliance, agentic-actions-auditor]
   produces: [review-report, unresolved-findings]
   exits: [completed, changes-requested, blocked, needs-human]
 ```
@@ -51,6 +51,8 @@ Standards + Spec axes.
 - `differential-review` for medium/high-risk or security-sensitive diffs; pass the changed-file
   list and ask for proportionate depth (stop when no high-risk files remain, cap the report to
   findings).
+- `security-best-practices` when explicitly reviewing security best practices on Python, JS/TS,
+  or Go code; direct any generated report under `docs/work/`.
 - `postgresql-code-review` when PostgreSQL behavior or schema changed.
 - `web-design-guidelines` when UI changed (use the pinned adapter when available).
 - `agentic-eval` when agent/harness behavior changed.

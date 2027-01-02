@@ -22,7 +22,7 @@ adapter_contract:
   phase: architecture
   consumes: [spec, acceptance-criteria]
   required_children: [codebase-design]
-  conditional_children: [domain-modeling, grilling, poka-yoke, security-threat-model]
+  conditional_children: [domain-modeling, grilling, poka-yoke, security-threat-model, audit-context-building]
   produces: [architecture-artifact, adrs]
   exits: [completed, blocked, needs-human]
 ```
@@ -45,6 +45,9 @@ Load `codebase-design` for module, interface, seam, and depth vocabulary. The ad
 - `security-threat-model` when the architecture touches auth, credentials, PII,
   trust boundaries, or external exposure; record its threat model alongside the
   architecture artifact. Not for general summaries or non-security design.
+- `audit-context-building` when starting an audit, threat model, or architecture review on
+  unfamiliar, dense, or security-critical code (uses the vendored `function-analyzer` subagent);
+  not for familiar code or vulnerability/fix triage.
 
 ## Procedure
 

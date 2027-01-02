@@ -2,6 +2,12 @@
   "framework": "idea-to-production@2",
   "generated_from": "dependency.md",
   "capabilities": {
+    "GitHub Actions CI diagnosis": [
+      "gh-fix-ci"
+    ],
+    "React composition patterns": [
+      "vercel-composition-patterns"
+    ],
     "UI guidance and review": [
       "frontend-design",
       "web-design-guidelines"
@@ -33,7 +39,8 @@
     ],
     "browser/end-to-end verification": [
       "webapp-testing",
-      "playwright-generate-test"
+      "playwright-generate-test",
+      "playwright-best-practices"
     ],
     "completion evidence": [
       "verification-before-completion"
@@ -56,8 +63,14 @@
     "inherited work continuation (user handoff)": [
       "takeover"
     ],
+    "language/framework security review": [
+      "security-best-practices"
+    ],
     "module / interface design": [
       "codebase-design"
+    ],
+    "pre-audit context building": [
+      "audit-context-building"
     ],
     "provenance-backed research": [
       "research"
@@ -109,6 +122,14 @@
       "status": "installed-global",
       "used_by": [
         "itp-review"
+      ]
+    },
+    "audit-context-building": {
+      "source": "trailofbits/skills",
+      "invocation_class": "model",
+      "status": "installed-global",
+      "used_by": [
+        "itp-architecture"
       ]
     },
     "babysit-pr": {
@@ -182,6 +203,14 @@
         "itp-implement"
       ]
     },
+    "gh-fix-ci": {
+      "source": "openai/skills",
+      "invocation_class": "model",
+      "status": "installed-global",
+      "used_by": [
+        "itp-incident"
+      ]
+    },
     "grilling": {
       "source": "mattpocock/skills",
       "invocation_class": "model",
@@ -213,6 +242,14 @@
       "status": "vendored-pinned",
       "used_by": [
         "user handoff only"
+      ]
+    },
+    "playwright-best-practices": {
+      "source": "currents-dev/playwright-best-practices-skill",
+      "invocation_class": "model",
+      "status": "installed-global",
+      "used_by": [
+        "itp-implement"
       ]
     },
     "playwright-generate-test": {
@@ -272,6 +309,14 @@
         "user entry only"
       ]
     },
+    "security-best-practices": {
+      "source": "openai/skills",
+      "invocation_class": "model",
+      "status": "installed-global",
+      "used_by": [
+        "itp-review"
+      ]
+    },
     "security-threat-model": {
       "source": "openai/skills",
       "invocation_class": "model",
@@ -290,6 +335,14 @@
     },
     "tdd": {
       "source": "mattpocock/skills",
+      "invocation_class": "model",
+      "status": "installed-global",
+      "used_by": [
+        "itp-implement"
+      ]
+    },
+    "vercel-composition-patterns": {
+      "source": "vercel-labs/agent-skills",
       "invocation_class": "model",
       "status": "installed-global",
       "used_by": [
@@ -349,15 +402,20 @@
     "agent-owasp-compliance": "agent/tool/prompt trust boundary changed",
     "agentic-actions-auditor": "AI GitHub Actions workflow changed",
     "agentic-eval": "agent/harness behavior changed; not for trust-boundary changes (that's agent-owasp-compliance)",
+    "audit-context-building": "starting an audit, threat model, or architecture review on unfamiliar, dense, or security-critical code before vulnerability hunting; not for familiar code or bug triage",
     "babysit-pr": "after verification passes, explicitly requested bounded PR observation with target, full head/base and finite budget; not automatic fixes, comments, resolution, rebase, push or merge; monitoring and verification outcomes stay separate",
     "differential-review": "medium/high-risk or security-sensitive diff; security regression; do not trigger for low-risk diffs (typos, formatting, message text) with no security surface",
     "frontend-design": "new UI or visual redesign",
+    "gh-fix-ci": "failing GitHub Actions PR checks needing `gh` log inspection and an approval-gated fix plan; external CI providers out of scope",
     "leaving-pr-comments": "after verification passes, explicitly authorized PR-comment/review-reply delivery; not PR descriptions, commit messages, draft-only work or explicitly verbatim unattributed text; formatting/verification never grants posting or resolution authority",
+    "playwright-best-practices": "debugging flaky Playwright tests, POM/fixture refactors, or Playwright CI/auth/a11y setup; not for generating a single test (`playwright-generate-test`) or ad-hoc checks (`webapp-testing`)",
     "playwright-generate-test": "a durable Playwright test is required",
     "poka-yoke": "high-consequence design where a mistake is costly; do not trigger for reversible, low-stakes choices",
     "postgresql-code-review": "PostgreSQL schema, query, or migration behavior changed",
     "pr": "after verification passes, when a PR body is requested or an explicitly authorized delivery workflow requires one; never create or publish a PR without authorization",
+    "security-best-practices": "explicit security best-practice guidance/review on Python, JS/TS, or Go code; not for general code review, debugging, or non-security tasks",
     "security-threat-model": "architecture touches auth, credentials, PII, trust boundaries, or external exposure; not for general summaries, code review, or non-security design",
+    "vercel-composition-patterns": "refactoring or designing React component APIs (compound components, boolean prop proliferation, context interfaces, React 19+ patterns); not for non-React code or perf-only tuning",
     "vercel-react-best-practices": "React/Next.js code is written or reviewed",
     "web-design-guidelines": "UI review against the pinned Web Interface Guidelines",
     "webapp-testing": "a browser-based flow must be exercised"

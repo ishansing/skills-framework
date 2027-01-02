@@ -60,8 +60,10 @@ export function projectConfig(source, target, scope, checkpoints = "", apply = f
     return cells.join("|");
   }).join("\n");
   const desired = { "dependency.md": dep, "dependency.json": JSON.stringify(buildRegistry(dep), null, 2) + "\n", "skills.lock.json": readFileSync(join(source, "skills.lock.json"), "utf8") };
-  const agent = ".opencode/agents/adversarial-modeler.md";
-  if (existsSync(join(source, agent))) desired[agent] = readFileSync(join(source, agent), "utf8");
+  for (const agent of ["adversarial-modeler.md", "function-analyzer.md"]) {
+    const rel = `.opencode/agents/${agent}`;
+    if (existsSync(join(source, rel))) desired[rel] = readFileSync(join(source, rel), "utf8");
+  }
   for (const [name, contents] of Object.entries(desired)) {
     const path = join(target, name); safePath(path);
     if (existsSync(path)) {
