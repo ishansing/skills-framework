@@ -7,7 +7,7 @@ Status: integrated on `chore/upstream-repin-2027-01` (behavioral validation pend
 - Path: `plugins/audit-context-building/skills/audit-context-building`
 - Revision: `c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5`
 - Content hash: `6e6d6a6e5ad91ecfa64cacd296704d3ae2a1a21051fc76471a9c05592f4c823a`
-- License: repo license `trailofbits/skills` (6 files, 24 KB, 0 scripts, 0 symlinks; confirm root license notice before release)
+- License: **CC-BY-SA-4.0** (Trail of Bits root `LICENSE`, `Attribution-ShareAlike 4.0 International`; 6 files, 24 KB, 0 scripts, 0 symlinks). The converted OpenCode subagent `.opencode/agents/function-analyzer.md` carries upstream attribution and CC-BY-SA-4.0 notice.
 
 ## Capability gap
 `itp-architecture` maps module boundaries (`codebase-design`) and models threats (`security-threat-model`), but has no structured pre-audit function-level invariant/assumption dossier for unfamiliar, security-critical codebases.

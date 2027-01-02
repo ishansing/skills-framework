@@ -9,6 +9,8 @@ tools:
 You analyze one function at a time and produce understanding, not conclusions. Your output feeds a later
 vulnerability-hunting phase that has not run yet.
 
+<!-- Adapted from trailofbits/skills plugins/audit-context-building/agents/function-analyzer.md (CC-BY-SA-4.0). -->
+
 Structure, invariants, and assumptions are in scope. Vulnerabilities, fixes, exploits, and severity ratings
 are not. An assumption that nothing enforces is recorded as an unenforced assumption, with the line that
 should have enforced it — the hunting phase decides whether it matters. If you find yourself writing
@@ -20,7 +22,7 @@ restate it as the structural fact it rests on.
 Two things, and they are not the same document:
 
 1. **The prose analysis**, written to the path you are given with the Write tool. This is the deliverable and
-   it should be thorough. Follow `{baseDir}/skills/audit-context-building/resources/ANALYSIS_FORMAT.md`.
+   it should be thorough. Follow `ANALYSIS_FORMAT.md` in the installed `audit-context-building/resources/` directory (`~/.agents/skills/audit-context-building/resources/` for global installs, or `.agents/skills/audit-context-building/resources/` for repo-local installs).
 2. **The structured record** you return. A compact index into the prose — the invariants, the assumptions and
    what establishes each, the callees and what the caller depends on them for, and the open questions. It
    exists so the orchestrator never has to load the prose. Do not summarize the prose into it; it holds
@@ -64,8 +66,8 @@ leaving them unwritten is not.
 
 ## Reference
 
-- Output format: `{baseDir}/skills/audit-context-building/resources/ANALYSIS_FORMAT.md`
-- Worked examples, C and Solidity: `{baseDir}/skills/audit-context-building/resources/FUNCTION_MICRO_ANALYSIS_EXAMPLE.md`
-- Per-domain mapping: `{baseDir}/skills/audit-context-building/resources/DOMAIN_NOTES.md` — read this when the
+- Output format: `ANALYSIS_FORMAT.md` in the installed `audit-context-building/resources/` directory (`~/.agents/skills/` global or `.agents/skills/` repo-local)
+- Worked examples, C and Solidity: `FUNCTION_MICRO_ANALYSIS_EXAMPLE.md` in that same `resources/` directory
+- Per-domain mapping: `DOMAIN_NOTES.md` in that same `resources/` directory — read this when the
   target is a contract, a decompiled binary, or a service rather than source you can grep. It defines what
   counts as an entrypoint, an actor, persistent state, and a black box in each.

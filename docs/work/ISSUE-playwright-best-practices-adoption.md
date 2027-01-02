@@ -7,7 +7,7 @@ Status: integrated on `chore/upstream-repin-2027-01` (behavioral validation pend
 - Path: `playwright-best-practices`
 - Revision: `0b75b5835a87de1fdd202ba965f3bc5a27738fdf`
 - Content hash: `a3f85020daf82fc25272825fc7d3049fce1cbed9c1b302b4b34ddb972b94aaaf`
-- License: MIT (59 files, 763 KB, 0 scripts, 0 symlinks)
+- License: MIT (`LICENSE.md`, `Copyright © 2026 Currents Software Inc.`; 59 files, 763 KB, 0 scripts, 0 symlinks). Grepped full bundle for shell-pipe installs, secret exfiltration, and prompt-injection patterns: clean.
 
 ## Capability gap
 `playwright-generate-test` covers creating a durable Playwright test; it does not cover flaky-test debugging, Page Object Model refactoring, Playwright CI sharding/caching, auth/OAuth fixtures, or Playwright-specific a11y/security patterns.

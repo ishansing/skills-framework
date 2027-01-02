@@ -37,8 +37,8 @@ missing input.
 
 ## Required child
 
-Load `tdd` and follow its red -> green -> refactor loop for the slice. Do not load a second
-TDD methodology.
+Load `tdd` and follow its red -> green loop for the slice (refactoring belongs to review per
+`tdd`). Do not load a second TDD methodology.
 
 ## Conditional children
 

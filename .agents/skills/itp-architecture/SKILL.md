@@ -39,15 +39,18 @@ Load `codebase-design` for module, interface, seam, and depth vocabulary. The ad
 
 ## Conditional children
 
-- `domain-modeling` when bounded contexts or invariants shape the boundaries.
+- `domain-modeling` when bounded contexts or invariants shape the boundaries. ITP's ADR path
+  (`docs/architecture/ADR/NNNN-<slug>.md`) overrides `docs/adr/`; retain or mark superseded
+  ADRs (or update all links in `architecture.md`) rather than deleting them silently.
 - `grilling` when a high-impact architecture decision is unresolved.
 - `poka-yoke` when the design is high-consequence and mistakes are costly.
 - `security-threat-model` when the architecture touches auth, credentials, PII,
   trust boundaries, or external exposure; record its threat model alongside the
   architecture artifact. Not for general summaries or non-security design.
 - `audit-context-building` when starting an audit, threat model, or architecture review on
-  unfamiliar, dense, or security-critical code (uses the vendored `function-analyzer` subagent);
-  not for familiar code or vulnerability/fix triage.
+  unfamiliar, dense, or security-critical code (dispatches the vendored `function-analyzer`
+  subagent rather than `/audit-context-building:audit-context`; write dossier outputs under
+  `docs/architecture/` or `docs/work/`); not for familiar code or vulnerability/fix triage.
 
 ## Procedure
 

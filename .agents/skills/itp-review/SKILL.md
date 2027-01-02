@@ -30,10 +30,12 @@ adapter_contract:
 ## Inputs
 
 The diff under review is `<fixed-point>...<branch-or-commit-under-review>`, the linked
-`docs/product/spec.md` + `docs/product/acceptance-criteria.md`, the slice, and project rules.
-Read the diff fresh; do not accept the implementation narrative. If the branch under review is
-not checked out, check it out or pass that explicit range to `code-review`; never silently
-review `master...HEAD`.
+`docs/product/spec.md` + `docs/product/acceptance-criteria.md` (or the slice's inline
+acceptance criteria when `scale: small`), the slice, and project rules.
+Read the diff fresh; do not accept the implementation narrative. Because `code-review` diffs
+`git diff --merge-base <fixed-point>` against `HEAD`, check out `<branch-or-commit-under-review>`
+(e.g., in a worktree) before calling `code-review` with `<fixed-point>`; never pass an `A...B`
+range or silently review `master...HEAD`.
 
 Validate inputs before acting: the diff must be present, non-empty, and the requested range;
 referenced spec, acceptance criteria, slice, and rules paths must exist; the fixed point must
@@ -52,7 +54,7 @@ Standards + Spec axes.
   list and ask for proportionate depth (stop when no high-risk files remain, cap the report to
   findings).
 - `security-best-practices` when explicitly reviewing security best practices on Python, JS/TS,
-  or Go code; direct any generated report under `docs/work/`.
+  or Go code; write any generated report to `docs/work/security-best-practices-report.md`.
 - `postgresql-code-review` when PostgreSQL behavior or schema changed.
 - `web-design-guidelines` when UI changed (use the pinned adapter when available).
 - `agentic-eval` when agent/harness behavior changed.
@@ -65,8 +67,10 @@ the scale to at least `standard` in `.itp/run.md` and record why.
 
 ## Procedure
 
-1. If `code-review` reports the issue tracker is unconfigured, return `needs-human` with
-   `recommended_user_skill: setup-matt-pocock-skills` and the spec/slice as resume context.
+1. If `code-review` reports the issue tracker is unconfigured, check `docs/agents/issue-tracker.md`
+   when present (or supply a direct spec path for local `scale: small` repos); only return
+   `needs-human` with `recommended_user_skill: setup-matt-pocock-skills` when no tracker or spec
+   source is available.
 2. Check the slice's declared documentation impact against the diff: every declared item is
    updated or explicitly waived, and updated docs match the implemented behavior. Flag missing
    or stale docs as findings.

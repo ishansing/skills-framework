@@ -150,8 +150,9 @@ If a user-entry workflow is preferable, return `needs-human` with
   return `needs-human` with an install recommendation. Do not improvise the missing review.
 - One primary process skill per capability; approve a fallback only when the primary is
   unavailable, and say which was used.
-- Recursion bounds: framework depth 5, same skill repeated 2 times max, children per adapter
-  6 max. The same failure without new evidence stops recursion.
+- Recursion bounds: framework depth 5, same skill repeated 2 times max, at most 6 children
+  loaded per adapter invocation (declared conditional triggers may exceed 6; load only what
+  the trigger requires). The same failure without new evidence stops recursion.
 - Specialists apply only on their trigger; see the table above.
 - `verification-before-completion` is vendored at `.agents/skills/verification-before-completion/`
   from `obra/superpowers@b36e0829c6d0140e93cfef2ca599b1b07d4a7797` (MIT).
@@ -162,13 +163,15 @@ If a user-entry workflow is preferable, return `needs-human` with
   - `differential-review` delegates high-risk analysis to the
     `differential-review:adversarial-modeler` subagent. An OpenCode subagent
     `adversarial-modeler` is vendored at `.opencode/agents/adversarial-modeler.md`
-    (converted from `plugins/differential-review/agents/adversarial-modeler.md`) and
+    (converted from `plugins/differential-review/agents/adversarial-modeler.md`,
+    Trail of Bits, CC-BY-SA-4.0) and
     installed per repo by `install.sh`. If no such subagent is available at runtime, stop
     with `needs-human`; do not improvise the adversarial phase.
   - `audit-context-building` dispatches `audit-context-building:function-analyzer` for
     function-level invariant/assumption dossiers. An OpenCode subagent `function-analyzer`
     is vendored at `.opencode/agents/function-analyzer.md` (converted from
-    `plugins/audit-context-building/agents/function-analyzer.md`) and installed per repo
+    `plugins/audit-context-building/agents/function-analyzer.md`, Trail of Bits, CC-BY-SA-4.0)
+    and installed per repo
     by `install.sh`. If no such subagent is available at runtime, stop with `needs-human`;
     do not improvise the analysis subagent.
   - `web-design-guidelines` is a local pinned adapter (`.agents/skills/web-design-guidelines/`)
