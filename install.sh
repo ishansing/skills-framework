@@ -68,8 +68,8 @@ while [ $# -gt 0 ]; do
     --dry-run) DRY_RUN=1 ;;
     --refresh-upstream) REFRESH=1 ;;
     --strict) STRICT=1 ;;
-    --doctor) MODE=doctor ;;
-    --uninstall) MODE=uninstall ;;
+    --doctor) [ "$MODE" != uninstall ] || die "--doctor and --uninstall cannot be combined"; MODE=doctor ;;
+    --uninstall) [ "$MODE" != doctor ] || die "--doctor and --uninstall cannot be combined"; MODE=uninstall ;;
     -h|--help) usage; exit 0 ;;
     --*) die "unknown option: $1" ;;
     *) [ -z "$TARGET" ] || die "unexpected argument: $1"; TARGET="$1" ;;
@@ -77,14 +77,21 @@ while [ $# -gt 0 ]; do
   shift
 done
 TARGET="${TARGET:-$PWD}"
-if [ "$MODE" = doctor ]; then
+if [ "$MODE" != install ]; then
+  [ "$MENU" = 0 ] && [ "$YES" = 0 ] && [ "$INIT" = 0 ] && [ "$REFRESH" = 0 ] && [ -z "$CHECKPOINTS" ] && [ "$SCOPE" = global ] || \
+    die "incompatible install option combined with --$MODE"
   command -v node >/dev/null 2>&1 || die "Node 20+ required"
-  node "$FS/scripts/install-lifecycle.mjs" --doctor "$FS" "$TARGET" $([ "$STRICT" = 1 ] && echo --strict || true)
-  exit $?
-fi
-if [ "$MODE" = uninstall ]; then
-  command -v node >/dev/null 2>&1 || die "Node 20+ required"
-  node "$FS/scripts/install-lifecycle.mjs" --uninstall "$TARGET" $([ "$DRY_RUN" = 1 ] && echo --dry-run || true)
+  node -e 'if(Number(process.versions.node.split(".")[0])<20)process.exit(1)' || die "Node 20+ required"
+  LIFECYCLE_ARGS=()
+  if [ "$MODE" = doctor ]; then
+    [ "$DRY_RUN" = 0 ] || die "--dry-run cannot be used with --doctor"
+    [ "$STRICT" = 0 ] || LIFECYCLE_ARGS+=(--strict)
+    node "$FS/scripts/install-lifecycle.mjs" --doctor "$FS" "$TARGET" "${LIFECYCLE_ARGS[@]}"
+  else
+    [ "$STRICT" = 0 ] || die "--strict cannot be used with --uninstall"
+    [ "$DRY_RUN" = 0 ] || LIFECYCLE_ARGS+=(--dry-run)
+    node "$FS/scripts/install-lifecycle.mjs" --uninstall "$TARGET" --fs-root "$FS" "${LIFECYCLE_ARGS[@]}"
+  fi
   exit $?
 fi
 [ "$ARG_COUNT" -ne 0 ] || [ ! -t 0 ] || MENU=1

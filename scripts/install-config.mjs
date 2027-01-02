@@ -62,11 +62,13 @@ export function projectConfig(source, target, scope, checkpoints = "", apply = f
   const desired = { "dependency.md": dep, "dependency.json": JSON.stringify(buildRegistry(dep), null, 2) + "\n", "skills.lock.json": readFileSync(join(source, "skills.lock.json"), "utf8") };
   const agentsDir = join(source, ".opencode/agents");
   if (existsSync(agentsDir)) {
+    safePath(agentsDir);
     for (const name of readdirSync(agentsDir).filter((n) => n.endsWith(".md")).sort()) {
       const rel = `.opencode/agents/${name}`;
       const full = join(source, rel);
       safePath(full);
-      desired[rel] = readFileSync(full, "utf8");
+      if (!lstatSync(full).isFile()) throw new Error(`agent entry is not a regular file: ${rel}`);
+      desired[rel] = readFileSync(full);
     }
   }
   for (const [name, contents] of Object.entries(desired)) {

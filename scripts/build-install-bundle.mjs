@@ -71,10 +71,15 @@ export function buildSbom({ root = ROOT, bundle, version, lock, repo = "ishansin
       };
     }),
   ];
+  const AGENT_NOTICES = {
+    "adversarial-modeler.md": { license: "CC-BY-SA-4.0", copyright: "Trail of Bits" },
+    "function-analyzer.md": { license: "CC-BY-SA-4.0", copyright: "Trail of Bits" },
+  };
   const agentsDir = join(bundle, ".opencode/agents");
   if (existsSync(agentsDir)) {
     for (const name of readdirSync(agentsDir).filter((n) => n.endsWith(".md")).sort()) {
       const file = join(agentsDir, name);
+      const notice = AGENT_NOTICES[name] || { license: "NOASSERTION", copyright: "NOASSERTION" };
       packages.push({
         name: `opencode-agent:${name}`,
         SPDXID: `SPDXRef-agent-${name.replace(/[^A-Za-z0-9.-]/g, "-")}`,
@@ -82,8 +87,8 @@ export function buildSbom({ root = ROOT, bundle, version, lock, repo = "ishansin
         downloadLocation: "NOASSERTION",
         filesAnalyzed: false,
         licenseConcluded: "NOASSERTION",
-        licenseDeclared: "CC-BY-SA-4.0",
-        copyrightText: "Trail of Bits",
+        licenseDeclared: notice.license,
+        copyrightText: notice.copyright,
         checksums: [{ algorithm: "SHA256", checksumValue: sha(file) }],
       });
     }

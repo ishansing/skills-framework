@@ -139,6 +139,8 @@ Older installs without ownership records may require backing up conflicting file
 | `--dry-run` | Print every action; change nothing |
 | `--refresh-upstream` | Reinstall upstream skills that fail the lockfile hash check |
 | `--strict` | Exit non-zero if any warning was reported (used by CI) |
+| `--doctor` | Read-only diagnostics for prerequisites, skills, duplicates, agents, and managed hashes (`--strict` fails on warnings) |
+| `--uninstall` | Remove unchanged owned files/skills and the `AGENTS.md` block; preserves user edits, `.itp/run.md`, and shared `~/.agents/skills/` (`--dry-run` previews) |
 | `--check-version` | Compare the framework version with the latest release, then exit |
 
 What it does:
