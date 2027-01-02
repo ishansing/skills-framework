@@ -13,6 +13,26 @@
       "status": "adopted",
       "reason": "Adopted as itp-architecture conditional specialist via PR #10 (openai/skills @ 49f948faa9258a0c61caceaf225e179651397431); proposal docs/work/ISSUE-security-threat-model-adoption.md, evidence tests/skills/results/2026-10-12-threat-model-adoption.md"
     },
+    "openai/skills:skills/.curated/security-best-practices/SKILL.md": {
+      "status": "adopted",
+      "reason": "Adopted as itp-review conditional specialist via PR #28 (openai/skills @ 49f948faa9258a0c61caceaf225e179651397431); proposal docs/work/ISSUE-security-best-practices-adoption.md, evidence tests/skills/results/2027-01-02-pr28-validation.md"
+    },
+    "openai/skills:skills/.curated/gh-fix-ci/SKILL.md": {
+      "status": "adopted",
+      "reason": "Adopted as itp-incident conditional specialist via PR #28 (openai/skills @ 49f948faa9258a0c61caceaf225e179651397431); proposal docs/work/ISSUE-gh-fix-ci-adoption.md, evidence tests/skills/results/2027-01-02-pr28-validation.md"
+    },
+    "vercel-labs/agent-skills:skills/composition-patterns/SKILL.md": {
+      "status": "adopted",
+      "reason": "Adopted as itp-implement conditional specialist via PR #28 (vercel-labs/agent-skills @ 18e8440f8e9eebe072fe1617bf19af957e942a97); proposal docs/work/ISSUE-vercel-composition-patterns-adoption.md, evidence tests/skills/results/2027-01-02-pr28-validation.md"
+    },
+    "currents-dev/playwright-best-practices-skill:playwright-best-practices/SKILL.md": {
+      "status": "adopted",
+      "reason": "Adopted as itp-implement conditional specialist via PR #28 (currents-dev/playwright-best-practices-skill @ 0b75b5835a87de1fdd202ba965f3bc5a27738fdf); proposal docs/work/ISSUE-playwright-best-practices-adoption.md, evidence tests/skills/results/2027-01-02-pr28-validation.md"
+    },
+    "trailofbits/skills:plugins/audit-context-building/skills/audit-context-building/SKILL.md": {
+      "status": "adopted",
+      "reason": "Adopted as itp-architecture conditional specialist via PR #28 (trailofbits/skills @ c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5); proposal docs/work/ISSUE-audit-context-building-adoption.md, evidence tests/skills/results/2027-01-02-pr28-validation.md"
+    },
     "mattpocock/skills:skills/in-progress/ea/SKILL.md": {
       "status": "rejected",
       "reason": "Rejected during Issue #9 weekly triage: in-progress personal/EA workflow out of scope for ITP engineering lifecycle."
