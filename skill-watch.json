@@ -5,7 +5,7 @@
   "sources": [
     { "kind": "awesomeskill", "enabled": true, "url": "https://awesomeskill.ai/" },
     { "kind": "skills-sh", "enabled": true, "pages": ["https://skills.sh/trending", "https://skills.sh/hot"] },
-    { "kind": "skillsmp", "enabled": true, "url": "https://skillsmp.com/search" },
+    { "kind": "skillsmp", "enabled": false, "url": "https://skillsmp.com/search", "reason": "Disabled: continuous HTTP 403 (last success never); re-enable once a supported feed/API is available." },
     { "kind": "voltagent", "enabled": true, "url": "https://github.com/VoltAgent/awesome-agent-skills" }
   ],
   "dispositions": {

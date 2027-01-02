@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-import { cpSync, existsSync, lstatSync, readdirSync, readFileSync, writeFileSync, mkdirSync, mkdtempSync, rmSync } from "node:fs";
+import { cpSync, existsSync, lstatSync, realpathSync, readdirSync, readFileSync, writeFileSync, mkdirSync, mkdtempSync, rmSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { execFileSync } from "node:child_process";
 import { tmpdir } from "node:os";
@@ -172,7 +172,8 @@ export async function buildDistribution({ root = ROOT, output, fetchRepository =
     return { version, archive: join(outDir, archiveName), sbom: join(outDir, sbomName), skills: lock.skills.length };
   } finally { rmSync(stage, { recursive: true, force: true }); }
 }
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+const isMain = (() => { try { return !!process.argv[1] && import.meta.url === pathToFileURL(realpathSync(process.argv[1])).href; } catch { return false; } })();
+if (isMain) {
   if (process.argv[2] === "--verify") { verifyDistribution(resolve(process.argv[3])); console.log("Distribution integrity verified."); }
   else buildDistribution({ output: process.argv[2] && resolve(process.argv[2]) }).then(result => console.log(JSON.stringify(result))).catch(error => { console.error(error.message); process.exitCode = 1; });
 }

@@ -67,10 +67,36 @@ Afterward, check the workflow result, merged commit, tag and published assets. A
 can succeed before a later build or publication step fails; reconcile those receipts
 before retrying. Do not bypass failed verification or manually publish unverified assets.
 
+## Governance
+
+`.github/CODEOWNERS` covers `.github/workflows/`, `skills.lock.json`, `dependency.md`,
+`dependency.json`, `install.sh`, `bootstrap.sh`, `scripts/`, and `.opencode/agents/`.
+`master` branch protection currently requires the `checks` status check (`strict: true`)
+and blocks force pushes and branch deletions (`allow_force_pushes: false`,
+`allow_deletions: false`). `macos-smoke` is advisory until added to required checks.
+Admin enforcement, linear history, and required PR reviews can be enabled in GitHub
+repository settings when multiple maintainers are active.
+
 ## Rollback and handoff
 
-Use a reviewed revert for repository changes and re-run the affected checks. Preserve
-published version history; a correction normally needs a new version rather than
+Use a reviewed revert for repository changes (including the 5 `updateMode: "manual"`
+vendored skills, which `repin.mjs` refuses) and re-run the affected checks. To roll back
+a single upstream skill pin to a previous reviewed commit:
+
+```sh
+node scripts/repin.mjs --id <skill> --commit <prev-40-sha> --dry-run
+node scripts/repin.mjs --id <skill> --commit <prev-40-sha>
+node tests/skills/check-contracts.mjs && npm test
+```
+
+Note: `--dry-run` still populates the local fetch cache and omits the security diff unless
+`--security-report <path>` is passed; `repin.mjs` refuses `installed-local` and
+`updateMode: "manual"` entries. Open a reviewed PR with the rollback diff; after merge,
+consumers materialize the reverted pin explicitly with `bash install.sh --refresh-upstream`
+(defaults to `$PWD` and `--skills-scope global` and refreshes every mismatched upstream
+skill; repo-scoped projects must pass `bash install.sh [TARGET] --skills-scope repo --refresh-upstream`).
+Test in an isolated `HOME` first.
+Preserve published version history; a correction normally needs a new version rather than
 moving a published tag. Consumer refreshes require separate authorization and ownership
 checks—reverting the repository does not update existing installations.
 

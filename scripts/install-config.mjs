@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Project metadata/defaults shared by menu and scripted installs. No npm dependency.
-import { readFileSync, writeFileSync, existsSync, lstatSync, readdirSync, mkdirSync, rmSync } from "node:fs";
+import { readFileSync, readlinkSync, writeFileSync, existsSync, lstatSync, realpathSync, readdirSync, mkdirSync, rmSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { resolve, join, dirname, relative, parse as parsePath } from "node:path";
 import { homedir } from "node:os";
@@ -9,12 +9,21 @@ import { buildRegistry } from "./generate-dependency-json.mjs";
 import { dirHash } from "./skill-hash.mjs";
 
 const hash = (bytes) => createHash("sha256").update(bytes).digest("hex");
+const SYSTEM_LINKS = process.platform === "darwin" ? new Map([["/var", "private/var"], ["/tmp", "private/tmp"], ["/etc", "private/etc"]]) : new Map();
+const realOrResolve = (p) => { const abs = resolve(p); try { return realpathSync(abs); } catch { return abs; } };
 export function safePath(path) {
   const absolute = resolve(path); let part = parsePath(absolute).root;
   for (const name of relative(part, absolute).split("/")) {
     part = join(part, name);
-    try { if (lstatSync(part).isSymbolicLink()) throw new Error(`symlink install path rejected: ${part}`); }
-    catch (error) { if (error.code !== "ENOENT") throw error; }
+    try {
+      if (!lstatSync(part).isSymbolicLink()) continue;
+      const expected = SYSTEM_LINKS.get(part);
+      if (expected) {
+        const dest = readlinkSync(part).replace(/^\//, "");
+        if (dest === expected) continue;
+      }
+      throw new Error(`symlink install path rejected: ${part}`);
+    } catch (error) { if (error.code !== "ENOENT") throw error; }
   }
 }
 export function verifySkill(directory, expected) {
@@ -29,9 +38,10 @@ export function verifySkill(directory, expected) {
 }
 export function projectConfig(source, target, scope, checkpoints = "", apply = false) {
   source = resolve(source); target = resolve(target);
+  const srcKey = realOrResolve(source), dstKey = realOrResolve(target), homeKey = realOrResolve(homedir());
   if (!["global", "repo"].includes(scope) || !["", "off", "phase", "slice"].includes(checkpoints)) throw new Error("invalid installation defaults");
-  if (target === parsePath(target).root || target === homedir()) throw new Error("select a project directory, not filesystem/home root");
-  if (source === target) { if (scope === "repo") throw new Error("repo scope cannot rewrite the framework checkout's authoritative registry"); return; }
+  if (dstKey === parsePath(dstKey).root || dstKey === homeKey) throw new Error("select a project directory, not filesystem/home root");
+  if (srcKey === dstKey) { if (scope === "repo") throw new Error("repo scope cannot rewrite the framework checkout's authoritative registry"); return; }
   for (const path of [target, join(target, ".agents/skills"), join(target, ".opencode/agents"), join(target, ".itp/run.md"), join(target, ".itp/install.json"), join(target, "AGENTS.md"), join(homedir(), ".agents/skills")]) safePath(path);
   const lock = JSON.parse(readFileSync(join(source, "skills.lock.json"), "utf8"));
   const managedSkills = { ...Object.fromEntries(readdirSync(join(source, ".agents/skills"), { withFileTypes: true }).filter(e => e.isDirectory()).map(e => [e.name, dirHash(join(source, ".agents/skills", e.name))])),
@@ -101,7 +111,8 @@ export function projectConfig(source, target, scope, checkpoints = "", apply = f
   writeFileSync(recordPath, JSON.stringify({ version: 1, frameworkVersion: readFileSync(join(source, "VERSION"), "utf8").trim(), scope,
     managedSkills, managedFiles: Object.fromEntries(Object.entries(desired).map(([name, bytes]) => [name, hash(bytes)])) }, null, 2) + "\n");
 }
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+const isMain = (() => { try { return !!process.argv[1] && import.meta.url === pathToFileURL(realpathSync(process.argv[1])).href; } catch { return false; } })();
+if (isMain) {
   try {
     const [mode, source, target, scope, checkpoints = ""] = process.argv.slice(2);
     if (!["--preflight", "--apply", "--safe-path", "--verify-skill"].includes(mode)) throw new Error("invalid metadata command");

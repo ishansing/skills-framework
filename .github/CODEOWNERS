@@ -1,0 +1,17 @@
+# Critical supply-chain, CI, installer, and agent-policy paths.
+/.github/CODEOWNERS @ishansing
+/.github/dependabot.yml @ishansing
+/.github/workflows/ @ishansing
+/.agents/skills/ @ishansing
+/.opencode/agents/ @ishansing
+/AGENTS.md @ishansing
+/dependency.md @ishansing
+/dependency.json @ishansing
+/skills.lock.json @ishansing
+/skill-watch.json @ishansing
+/package.json @ishansing
+/package-lock.json @ishansing
+/install.sh @ishansing
+/bootstrap.sh @ishansing
+/scripts/ @ishansing
+/tests/skills/check-contracts.mjs @ishansing

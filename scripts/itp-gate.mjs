@@ -708,7 +708,8 @@ function runCli(argv) {
   throw new Error(`unknown command: ${cmd}`);
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+const isMain = (() => { try { return !!process.argv[1] && import.meta.url === pathToFileURL(realpathSync(process.argv[1])).href; } catch { return false; } })();
+if (isMain) {
   try {
     process.exitCode = runCli(process.argv.slice(2));
   } catch (err) {

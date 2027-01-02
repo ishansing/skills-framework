@@ -4,7 +4,7 @@
 // Also used by install.sh, repin.mjs, and check-contracts consumers.
 
 import { createHash } from "node:crypto";
-import { readdirSync, readFileSync } from "node:fs";
+import { readdirSync, readFileSync, realpathSync } from "node:fs";
 import { join, relative, sep } from "node:path";
 import { pathToFileURL } from "node:url";
 
@@ -43,7 +43,8 @@ export function readSkillName(skillFile) {
   return skillName(readFileSync(skillFile, "utf8"));
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+const isMain = (() => { try { return !!process.argv[1] && import.meta.url === pathToFileURL(realpathSync(process.argv[1])).href; } catch { return false; } })();
+if (isMain) {
   const dir = process.argv[2];
   if (!dir) {
     console.error("usage: skill-hash.mjs <skill-dir>");

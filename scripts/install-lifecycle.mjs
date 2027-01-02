@@ -4,7 +4,7 @@
 
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
-import { existsSync, lstatSync, readdirSync, readFileSync, rmSync, rmdirSync, writeFileSync } from "node:fs";
+import { existsSync, lstatSync, realpathSync, readdirSync, readFileSync, rmSync, rmdirSync, writeFileSync } from "node:fs";
 import { homedir } from "node:os";
 import { dirname, join, parse as parsePath, resolve, sep } from "node:path";
 import { pathToFileURL } from "node:url";
@@ -86,7 +86,8 @@ function stripAgentsBlock(text) {
 function assertValidTarget(target, { allowHome = false } = {}) {
   if (!target) throw new Error("target directory is required");
   const abs = resolve(target);
-  if (abs === parsePath(abs).root || (!allowHome && abs === homedir())) {
+  const realOrAbs = (p) => { const r = resolve(p); try { return realpathSync(r); } catch { return r; } };
+  if (abs === parsePath(abs).root || (!allowHome && realOrAbs(abs) === realOrAbs(homedir()))) {
     throw new Error(`refusing to operate on filesystem/home root: ${abs}`);
   }
   safePath(abs);
@@ -361,7 +362,8 @@ export function runUninstall(target, { dryRun = false, fsRoot = null } = {}) {
   return { removedFiles: removeFiles.length, removedSkills: removeDirs.length, agentsAction: agentsAction?.mode ?? "none" };
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+const isMain = (() => { try { return !!process.argv[1] && import.meta.url === pathToFileURL(realpathSync(process.argv[1])).href; } catch { return false; } })();
+if (isMain) {
   try {
     const [mode, ...rest] = process.argv.slice(2);
     if (mode === "--doctor") {

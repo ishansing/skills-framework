@@ -3,7 +3,7 @@
 // Cache layout: <XDG_CACHE_HOME|~/.cache>/idea-to-production/<owner>__<repo>@<commit>
 
 import { execFileSync } from "node:child_process";
-import { mkdirSync, existsSync, lstatSync, readFileSync, writeFileSync } from "node:fs";
+import { mkdirSync, existsSync, lstatSync, realpathSync, readFileSync, writeFileSync } from "node:fs";
 import { homedir } from "node:os";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
@@ -127,7 +127,8 @@ export function fetchSkill(repo, commit, { env = process.env, root = cacheRoot()
   }
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+const isMain = (() => { try { return !!process.argv[1] && import.meta.url === pathToFileURL(realpathSync(process.argv[1])).href; } catch { return false; } })();
+if (isMain) {
   const [repo, commit] = process.argv.slice(2);
   if (!repo || !commit) {
     console.error("usage: fetch-skill.mjs <owner/repo> <commit>");
