@@ -302,6 +302,28 @@ automatically; scale can rise mid-run but never drops without a recorded reason.
 - **Keep runs reproducible:** never edit `dependency.md` or `skills.lock.json` during a
   lifecycle run.
 
+### Optional enforcement harness (`scripts/itp-gate.mjs`)
+
+For teams that want mechanical checks beyond prompt instructions, `scripts/itp-gate.mjs`
+(stdlib-only Node 20+, shipped in release bundles) provides opt-in gating:
+
+```sh
+node scripts/itp-gate.mjs --check-ledger              # validate .itp/run.md schema/order/limits
+node scripts/itp-gate.mjs --check-complete [--check-git-head]  # bind run_id/fixed_point/head_sha + pass evidence
+node scripts/itp-gate.mjs --lock --session s1 [--ttl 3600]     # atomic .itp/lock.json lease
+node scripts/itp-gate.mjs --unlock --session s1       # release owned lease
+node scripts/itp-gate.mjs --audit --actor a --action pr-merge --target pr#33 --exit-code 0
+```
+
+- **Optional Claude Code `Stop` hook:** copy `examples/hooks/claude-settings.json` into
+  your project's `.claude/settings.json` to run `--hook claude-stop`. It exits `0` immediately
+  when no `.itp/run.md` exists (never hijacks non-ITP tasks) and exits `2` on invalid or stale
+  `next_phase: complete`.
+- **Execution sandbox contract (ASI05):** when running untrusted skill scripts or eval
+  harnesses, isolate them in a separate non-root container or `bwrap` profile with no network
+  by default, read-only repo mount, writable scratch dir, CPU/memory/wall-clock limits, and
+  per-run teardown.
+
 ## Updating the framework
 
 ### Matt v1.3 compatibility

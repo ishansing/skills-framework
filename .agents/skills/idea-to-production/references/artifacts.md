@@ -139,6 +139,9 @@ handoff:
 ```yaml
 run:
   goal: "Add collaborator invitations"
+  # run_id: run-2027-01     # optional binding enforced by scripts/itp-gate.mjs on completion
+  # fixed_point: origin/main
+  # head_sha: abc1234
   scale: standard
   checkpoints: phase      # false | phase | slice; legacy true means phase
   # slice: 2/4             # current implementation slice (slice granularity; clear it when the implementation phase ends)
