@@ -7,6 +7,7 @@ For implementation planning, read the relevant file under `plans/`:
 - `plans/TSTACK-SKILL-WATCH-INTEGRATION.md`: proposed tstack adoption and issue #9
   upgrade sequence; read before selecting or implementing those maintenance slices.
 - `plans/CUSTOM-HARNESS.md`: harness design inputs, not an implemented enforcement layer.
+- `plans/PRODUCTION-HARDENING-PLAN.md`: phased post-v4.2.0 hardening plan (P0 supply-chain/input boundaries, P1 checks/`--doctor`/`--uninstall`/harness MVP, P2 multi-host validation & ops).
 - `plans/UPGRADES.md`: ECC-sourced upgrade backlog and status.
 - `plans/INSTALL-PLAN.md`: curl distribution/menu design and rollout status; acceptance
   criteria and approved test seams are in `docs/work/ISSUE-CURL-INSTALL.md`.
