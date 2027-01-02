@@ -20,10 +20,14 @@ upstream skills, their invocation classes, and installation status; adapters and
 | human-performed operations | `wizard` |
 | standards + spec review | `code-review` |
 | security differential review | `differential-review` |
+| language/framework security review | `security-best-practices` |
+| pre-audit context building | `audit-context-building` |
 | threat modeling | `security-threat-model` |
 | database review | `postgresql-code-review` |
 | UI guidance and review | `frontend-design`, `web-design-guidelines` |
-| browser/end-to-end verification | `webapp-testing`, `playwright-generate-test` |
+| browser/end-to-end verification | `webapp-testing`, `playwright-generate-test`, `playwright-best-practices` |
+| React composition patterns | `vercel-composition-patterns` |
+| GitHub Actions CI diagnosis | `gh-fix-ci` |
 | consequence proofing | `poka-yoke` |
 | agent behavior evaluation | `agentic-eval` |
 | agent trust-boundary review | `agent-owasp-compliance`, `agentic-actions-auditor` |
@@ -67,6 +71,11 @@ upstream skills, their invocation classes, and installation status; adapters and
 | agent-owasp-compliance | github/awesome-copilot | model | installed-global | itp-review |
 | agentic-actions-auditor | trailofbits/skills | model | installed-global | itp-review, itp-incident |
 | security-threat-model | openai/skills | model | installed-global | itp-architecture |
+| security-best-practices | openai/skills | model | installed-global | itp-review |
+| gh-fix-ci | openai/skills | model | installed-global | itp-incident |
+| vercel-composition-patterns | vercel-labs/agent-skills | model | installed-global | itp-implement |
+| playwright-best-practices | currents-dev/playwright-best-practices-skill | model | installed-global | itp-implement |
+| audit-context-building | trailofbits/skills | model | installed-global | itp-architecture |
 | leaving-pr-comments | t3dotgg/tstack (pinned local adaptation) | model | vendored-pinned | itp-verify |
 | babysit-pr | t3dotgg/tstack (pinned local adaptation) | model | vendored-pinned | itp-verify |
 | modernize | t3dotgg/tstack (pinned local adaptation) | user | vendored-pinned | user handoff only |
@@ -95,6 +104,11 @@ must be pinned before Phase 5 validation; curation debt), `not-installed`.
 | agent-owasp-compliance | agent/tool/prompt trust boundary changed |
 | agentic-actions-auditor | AI GitHub Actions workflow changed |
 | security-threat-model | architecture touches auth, credentials, PII, trust boundaries, or external exposure; not for general summaries, code review, or non-security design |
+| security-best-practices | explicit security best-practice guidance/review on Python, JS/TS, or Go code; not for general code review, debugging, or non-security tasks |
+| gh-fix-ci | failing GitHub Actions PR checks needing `gh` log inspection and an approval-gated fix plan; external CI providers out of scope |
+| vercel-composition-patterns | refactoring or designing React component APIs (compound components, boolean prop proliferation, context interfaces, React 19+ patterns); not for non-React code or perf-only tuning |
+| playwright-best-practices | debugging flaky Playwright tests, POM/fixture refactors, or Playwright CI/auth/a11y setup; not for generating a single test (`playwright-generate-test`) or ad-hoc checks (`webapp-testing`) |
+| audit-context-building | starting an audit, threat model, or architecture review on unfamiliar, dense, or security-critical code before vulnerability hunting; not for familiar code or bug triage |
 | pr | after verification passes, when a PR body is requested or an explicitly authorized delivery workflow requires one; never create or publish a PR without authorization |
 | leaving-pr-comments | after verification passes, explicitly authorized PR-comment/review-reply delivery; not PR descriptions, commit messages, draft-only work or explicitly verbatim unattributed text; formatting/verification never grants posting or resolution authority |
 | babysit-pr | after verification passes, explicitly requested bounded PR observation with target, full head/base and finite budget; not automatic fixes, comments, resolution, rebase, push or merge; monitoring and verification outcomes stay separate |
@@ -136,8 +150,9 @@ If a user-entry workflow is preferable, return `needs-human` with
   return `needs-human` with an install recommendation. Do not improvise the missing review.
 - One primary process skill per capability; approve a fallback only when the primary is
   unavailable, and say which was used.
-- Recursion bounds: framework depth 5, same skill repeated 2 times max, children per adapter
-  6 max. The same failure without new evidence stops recursion.
+- Recursion bounds: framework depth 5, same skill repeated 2 times max, at most 6 children
+  loaded per adapter invocation (declared conditional triggers may exceed 6; load only what
+  the trigger requires). The same failure without new evidence stops recursion.
 - Specialists apply only on their trigger; see the table above.
 - `verification-before-completion` is vendored at `.agents/skills/verification-before-completion/`
   from `obra/superpowers@b36e0829c6d0140e93cfef2ca599b1b07d4a7797` (MIT).
@@ -148,9 +163,17 @@ If a user-entry workflow is preferable, return `needs-human` with
   - `differential-review` delegates high-risk analysis to the
     `differential-review:adversarial-modeler` subagent. An OpenCode subagent
     `adversarial-modeler` is vendored at `.opencode/agents/adversarial-modeler.md`
-    (converted from `plugins/differential-review/agents/adversarial-modeler.md`) and
+    (converted from `plugins/differential-review/agents/adversarial-modeler.md`,
+    Trail of Bits, CC-BY-SA-4.0) and
     installed per repo by `install.sh`. If no such subagent is available at runtime, stop
     with `needs-human`; do not improvise the adversarial phase.
+  - `audit-context-building` dispatches `audit-context-building:function-analyzer` for
+    function-level invariant/assumption dossiers. An OpenCode subagent `function-analyzer`
+    is vendored at `.opencode/agents/function-analyzer.md` (converted from
+    `plugins/audit-context-building/agents/function-analyzer.md`, Trail of Bits, CC-BY-SA-4.0)
+    and installed per repo
+    by `install.sh`. If no such subagent is available at runtime, stop with `needs-human`;
+    do not improvise the analysis subagent.
   - `web-design-guidelines` is a local pinned adapter (`.agents/skills/web-design-guidelines/`)
     over the vendored `command.md` snapshot; never fetch upstream `main`.
   - `leaving-pr-comments` is a vendored local adaptation over unchanged `upstream.md`

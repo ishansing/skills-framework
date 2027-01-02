@@ -22,7 +22,7 @@ adapter_contract:
   phase: implementation
   consumes: [slice, acceptance-criteria, relevant-design-context]
   required_children: [tdd]
-  conditional_children: [codebase-design, diagnosing-bugs, vercel-react-best-practices, frontend-design, webapp-testing, playwright-generate-test]
+  conditional_children: [codebase-design, diagnosing-bugs, vercel-react-best-practices, vercel-composition-patterns, frontend-design, webapp-testing, playwright-generate-test, playwright-best-practices]
   produces: [implementation-diff, validation-evidence, unresolved-findings]
   exits: [completed, blocked, needs-human, needs-review]
 ```
@@ -37,8 +37,8 @@ missing input.
 
 ## Required child
 
-Load `tdd` and follow its red -> green -> refactor loop for the slice. Do not load a second
-TDD methodology.
+Load `tdd` and follow its red -> green loop for the slice (refactoring belongs to review per
+`tdd`). Do not load a second TDD methodology.
 
 ## Conditional children
 
@@ -47,9 +47,12 @@ TDD methodology.
   regression case, then resume `tdd`. Bound this loop (max 2); same failure without new
   evidence -> `needs-human`.
 - `vercel-react-best-practices` for React/Next.js work.
+- `vercel-composition-patterns` for React component API/composition refactors (compound components,
+  boolean prop proliferation, context interfaces, React 19+ patterns).
 - `frontend-design` for new UI or visual redesign.
 - `webapp-testing` when a browser flow must be exercised; `playwright-generate-test` when a
-  durable Playwright test is required.
+  durable Playwright test is required; `playwright-best-practices` when debugging flaky Playwright
+  tests, refactoring suites (POM/fixtures), or configuring Playwright CI/auth/a11y.
 
 For an in-progress merge/rebase conflict, resolve each side by spec and change intent,
 run the relevant checks, and finish the operation. If intent is unclear, return

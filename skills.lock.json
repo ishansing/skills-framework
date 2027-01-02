@@ -56,49 +56,49 @@
     {
       "id": "research",
       "repo": "mattpocock/skills",
-      "commit": "984a2c023c9fb42bb6ea40c70a652284a109dc05",
+      "commit": "7739eaed7f8f3915437a8def198a6d0d7206dbc7",
       "path": "skills/engineering/research",
-      "contentSha256": "75b7f9bbd7ccff6755a006f8b25d319a46ecbf6bd4b4c3323965ed9cb65e78ff",
+      "contentSha256": "df131984eac7a34957991e521cadaf314c63fa9a87656997df44d49b635d0526",
       "invocationClass": "model"
     },
     {
       "id": "grilling",
       "repo": "mattpocock/skills",
-      "commit": "5beb35b040e3de97e54fa9e386d7e42d15c295c2",
+      "commit": "5f1b898d6bba14deb58e3055ae5333753333b245",
       "path": "skills/productivity/grilling",
-      "contentSha256": "04048111246542c9b3fee36aeae96af607255bf3d3310207e4f37e831619f1b3",
+      "contentSha256": "fa6c034c30b6bc1ab40be2b9eee0de89fd93bb3f11a828d61efaee017014eab7",
       "invocationClass": "model"
     },
     {
       "id": "domain-modeling",
       "repo": "mattpocock/skills",
-      "commit": "984a2c023c9fb42bb6ea40c70a652284a109dc05",
+      "commit": "9ea1c1c10c8cb59cb34d2f9f3c9f20199c144280",
       "path": "skills/engineering/domain-modeling",
-      "contentSha256": "a94465b3818001677bed9e51205fcbea48b35b1938215ab2f42459029e805f51",
+      "contentSha256": "1cd7618a74f3804112b78f91d667a321528668b18254f3c75fe6442eeadced1a",
       "invocationClass": "model"
     },
     {
       "id": "codebase-design",
       "repo": "mattpocock/skills",
-      "commit": "984a2c023c9fb42bb6ea40c70a652284a109dc05",
+      "commit": "7739eaed7f8f3915437a8def198a6d0d7206dbc7",
       "path": "skills/engineering/codebase-design",
-      "contentSha256": "7383fac1ae3869fe7c6e195c9f3e1ea61039be47e8e10b70702fb90ee076d913",
+      "contentSha256": "35bfe62d56c0ae786a01540ca492232d588c119c3e2a19bcd2d49627b162c07c",
       "invocationClass": "model"
     },
     {
       "id": "prototype",
       "repo": "mattpocock/skills",
-      "commit": "984a2c023c9fb42bb6ea40c70a652284a109dc05",
+      "commit": "328fd0e646d0e2dc2dc3ed9cbee6d88bf99be9c7",
       "path": "skills/engineering/prototype",
-      "contentSha256": "492e4433fcd9cf88c0854aba063829ee248b208849e5827a45da8424199fd10f",
+      "contentSha256": "27d328692f1f80177cbab7453fb022755447d75a95a7db902f3f511976680879",
       "invocationClass": "model"
     },
     {
       "id": "tdd",
       "repo": "mattpocock/skills",
-      "commit": "5beb35b040e3de97e54fa9e386d7e42d15c295c2",
+      "commit": "5bcbabacf49c8158152a05ce361e0b5b846dd888",
       "path": "skills/engineering/tdd",
-      "contentSha256": "b86dc370fd2ff43ba9c21e54fba9b1f4927f838177ff314a9528fc7243eb624c",
+      "contentSha256": "a5efc70bed4617e42a9236dd7ef64e05895baefc29a91927d86f53bb1ee8cdac",
       "invocationClass": "model"
     },
     {
@@ -112,17 +112,17 @@
     {
       "id": "code-review",
       "repo": "mattpocock/skills",
-      "commit": "984a2c023c9fb42bb6ea40c70a652284a109dc05",
+      "commit": "665a2d04a818b88e57e5f535f958794134857c25",
       "path": "skills/engineering/code-review",
-      "contentSha256": "12daafb9c4f77deb3c3303dc2e6f8a3c2a0ff7928fc004af959ba18b8bd38068",
+      "contentSha256": "7c445a82759de89dd722100a04d9502759aec4e4f58b70032927651bc2c00f06",
       "invocationClass": "model"
     },
     {
       "id": "wizard",
       "repo": "mattpocock/skills",
-      "commit": "984a2c023c9fb42bb6ea40c70a652284a109dc05",
+      "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
       "path": "skills/engineering/wizard",
-      "contentSha256": "518a4d148ef366cde28bd3b5f3eefc54ac7ddeeb670cd96eaff07cf4d2ce30f0",
+      "contentSha256": "aa244dffc8f3b6881583daca58e7d7724973ea64c7661bd8ac589e75d8f80620",
       "invocationClass": "model"
     },
     {
@@ -136,17 +136,17 @@
     {
       "id": "implement-spec",
       "repo": "mattpocock/skills",
-      "commit": "984a2c023c9fb42bb6ea40c70a652284a109dc05",
+      "commit": "f72828b1963140a33111a18bb3c4c64ebac305bc",
       "path": "skills/engineering/implement-spec",
-      "contentSha256": "cf8e1a5cc76d042e3ada41826352b35e523c49261e319d0b85a00ca701d1b189",
+      "contentSha256": "cf5d08d2864fc47693bfe9f32bc7e8d2ad50483cddd89af47c9ebfbb51d9f9a0",
       "invocationClass": "user"
     },
     {
       "id": "retro",
       "repo": "mattpocock/skills",
-      "commit": "984a2c023c9fb42bb6ea40c70a652284a109dc05",
+      "commit": "b6bfc4e8dc8520259ea3f8a396e37a36bc85deb6",
       "path": "skills/engineering/retro",
-      "contentSha256": "33e50d2e1b6da392645e0dee2f5ac3b1ca03b3d1c3aa39e9d25269656b4d4714",
+      "contentSha256": "ff69052769f3d94bc7b0d5eb430dd4fd4d3aa181c117e72fbd8c762c623da8ea",
       "invocationClass": "user"
     },
     {
@@ -185,25 +185,25 @@
     {
       "id": "differential-review",
       "repo": "trailofbits/skills",
-      "commit": "027bc47a69a276c340717bafdc3708263094b9a4",
+      "commit": "123037ec8aed26f0d86327cc39137ee5043e5deb",
       "path": "plugins/differential-review/skills/differential-review",
-      "contentSha256": "22e4ad0c1fa2557417c1c81ca9e9c6bd7117cfa3b5c2102d247b8f762048889d",
+      "contentSha256": "036500a6124829f2b1fbde4349433865aae36d0bc1d6a8d3e3f3557705d08f0b",
       "invocationClass": "model"
     },
     {
       "id": "agentic-actions-auditor",
       "repo": "trailofbits/skills",
-      "commit": "027bc47a69a276c340717bafdc3708263094b9a4",
+      "commit": "123037ec8aed26f0d86327cc39137ee5043e5deb",
       "path": "plugins/agentic-actions-auditor/skills/agentic-actions-auditor",
-      "contentSha256": "027ab65b8f88f133dcfd3a7170cb1d57456f07bc89c6ecbdb3488b2b20dec961",
+      "contentSha256": "4c70c4bffad8629610ef6d7400692b182dbf4aa6e2f976e8112185d461086d3b",
       "invocationClass": "model"
     },
     {
       "id": "vercel-react-best-practices",
       "repo": "vercel-labs/agent-skills",
-      "commit": "063bee94c3f4df8453406c830b0a7df0f2860278",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
       "path": "skills/react-best-practices",
-      "contentSha256": "ca7b0c0c6e5f2750043f7f0cd72d16ac4e2abc48f9b5500d047a4b77a2506212",
+      "contentSha256": "2e444dd05851f250eb0b17fe3ca176d9636d13f09b33511f07dc7d34f422e0a0",
       "invocationClass": "model"
     },
     {
@@ -241,9 +241,9 @@
     {
       "id": "agent-owasp-compliance",
       "repo": "github/awesome-copilot",
-      "commit": "fb4eb04fcbd30de50052b1155d81167393dfb5aa",
+      "commit": "450c3628c0495bb9bd0a601f6fdd3e547621ad4e",
       "path": "skills/agent-owasp-compliance",
-      "contentSha256": "d69ee506ffa7256cd615bda65cb297e3dfd96ada54f4dcda8dba695eae0cb19e",
+      "contentSha256": "9c806492736ad53e23d5ea210b928887be6a6af419bf5acbe7e623a679ad97d4",
       "invocationClass": "model"
     },
     {
@@ -264,6 +264,46 @@
       "commit": "49f948faa9258a0c61caceaf225e179651397431",
       "path": "skills/.curated/security-threat-model",
       "contentSha256": "3c7749ebfb32a068bcd4bbb554e75a8a24b62c5a9c4f70e8c341ea7fe3a582fd",
+      "invocationClass": "model"
+    },
+    {
+      "id": "security-best-practices",
+      "repo": "openai/skills",
+      "commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/security-best-practices",
+      "contentSha256": "aa90c10d8f271df533fd73c68e0d8de2ac25c5dc73cb246a8b9043331c15e25e",
+      "invocationClass": "model"
+    },
+    {
+      "id": "gh-fix-ci",
+      "repo": "openai/skills",
+      "commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/gh-fix-ci",
+      "contentSha256": "b12b5aea5ec3e954258fc4669a9a512de9e8631d66bbb68be7aeff0e1c4ca150",
+      "invocationClass": "model"
+    },
+    {
+      "id": "vercel-composition-patterns",
+      "repo": "vercel-labs/agent-skills",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "path": "skills/composition-patterns",
+      "contentSha256": "83cf190d70f3f52c580c7758bee1b6df0deda4effa8b770174fcbd0bb6290d3c",
+      "invocationClass": "model"
+    },
+    {
+      "id": "playwright-best-practices",
+      "repo": "currents-dev/playwright-best-practices-skill",
+      "commit": "0b75b5835a87de1fdd202ba965f3bc5a27738fdf",
+      "path": "playwright-best-practices",
+      "contentSha256": "a3f85020daf82fc25272825fc7d3049fce1cbed9c1b302b4b34ddb972b94aaaf",
+      "invocationClass": "model"
+    },
+    {
+      "id": "audit-context-building",
+      "repo": "trailofbits/skills",
+      "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+      "path": "plugins/audit-context-building/skills/audit-context-building",
+      "contentSha256": "6e6d6a6e5ad91ecfa64cacd296704d3ae2a1a21051fc76471a9c05592f4c823a",
       "invocationClass": "model"
     }
   ]

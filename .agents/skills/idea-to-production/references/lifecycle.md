@@ -64,7 +64,10 @@ resets from this handoff.
 
 When the user returns with the integration branch, inspect the actual diff and ticket
 outcomes, route to `itp-review`, then fresh `itp-verify`. Upstream close-out alone is not
-framework completion; worktree concurrency is not evidence of Loom enforcement.
+framework completion; worktree concurrency is not evidence of Loom enforcement. Note that
+upstream `implement-spec` step 8 may post review comments or mark a draft PR ready unless
+the user directs it to stop before PR mutation and return through `itp-review` ->
+`itp-verify` -> `pr` / `leaving-pr-comments`.
 
 For a requested session retrospective, recommend the user-entry `retro`; pass session
 evidence pointers. It suggests environment improvements and is not a new lifecycle phase
