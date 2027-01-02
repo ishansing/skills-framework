@@ -80,9 +80,9 @@
     {
       "id": "codebase-design",
       "repo": "mattpocock/skills",
-      "commit": "7739eaed7f8f3915437a8def198a6d0d7206dbc7",
+      "commit": "31cbe8df0ed5952069e307cc69775f5483538306",
       "path": "skills/engineering/codebase-design",
-      "contentSha256": "35bfe62d56c0ae786a01540ca492232d588c119c3e2a19bcd2d49627b162c07c",
+      "contentSha256": "2cfb2ee9b88484f64d952060663eabb34cc8b7942a3d77a3aa941651da6cffa1",
       "invocationClass": "model"
     },
     {
