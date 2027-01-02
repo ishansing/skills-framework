@@ -10,7 +10,7 @@
 // All targets are fetched and validated before anything is written (all-or-nothing).
 // Refuses renames and symlinks: if an upstream skill's frontmatter name no longer matches its ID, stop (exit 3).
 
-import { cpSync, existsSync, lstatSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { cpSync, existsSync, lstatSync, mkdirSync, realpathSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { basename, join, relative, sep } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { checkEntry } from "./check-upstream.mjs";
@@ -348,7 +348,8 @@ async function main() {
   }
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+const isMain = (() => { try { return !!process.argv[1] && import.meta.url === pathToFileURL(realpathSync(process.argv[1])).href; } catch { return false; } })();
+if (isMain) {
   main().catch((err) => {
     console.error(`repin: ${err.message}`);
     process.exit(err.exitCode ?? 1);

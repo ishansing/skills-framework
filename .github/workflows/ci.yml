@@ -89,17 +89,18 @@ jobs:
       - name: Install script dependencies
         run: npm ci --ignore-scripts
 
-      - name: Shell and script smoke (BSD tools)
+      - name: Shell and script smoke (BSD tools + full test suite)
         run: |
           bash -n install.sh
           bash -n bootstrap.sh
-          node --test tests/scripts/install-lifecycle.test.mjs tests/scripts/itp-gate.test.mjs
+          bash bootstrap.sh --help >/dev/null
+          npm test
 
       - name: Cache skill clones
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: ${{ runner.temp }}/itp-cache
-          key: itp-skills-${{ hashFiles('skills.lock.json') }}
+          key: itp-skills-${{ runner.os }}-${{ hashFiles('skills.lock.json') }}
 
       - name: Release bundle smoke (macOS shasum/tar/mktemp)
         env:

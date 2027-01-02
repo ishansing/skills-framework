@@ -2,7 +2,7 @@
 import { parse as parseHTML } from "parse5";
 import { parse as parseYAML } from "yaml";
 import { createHash } from "node:crypto";
-import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
+import { readFileSync, realpathSync, writeFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { checkAll, githubToken, loadLock } from "./check-upstream.mjs";
@@ -418,7 +418,7 @@ export async function scanWatch({ config, previous = {}, root = ROOT, client = c
   for (const source of config.sources) {
     const id = `discovery:${source.kind}`, leads = [], pages = [];
     try {
-      if (!source.enabled) { scans[id] = { ...previous.sources?.[id], error: "disabled by configuration" }; continue; }
+      if (!source.enabled) { scans[id] = { ...previous.sources?.[id], disabled: source.reason || "disabled by configuration" }; continue; }
       if (source.kind === "voltagent") {
         const repo = await repoData("VoltAgent/awesome-agent-skills");
         pages.push(`https://github.com/${repo.full_name}/blob/${repo.revision}/README.md`);
@@ -517,7 +517,7 @@ export async function scanWatch({ config, previous = {}, root = ROOT, client = c
       if (!entry.approved && !entry.release) for (const field of ["repo", "path", "url", "revision"]) delete entry[field];
     }
   }
-  return { state, usable: Object.values(scans).some((s) => !s.error), errors: Object.entries(scans).filter(([, s]) => s.error).map(([id, s]) => ({ source: id, error: s.error })) };
+  return { state, usable: Object.values(scans).some((s) => !s.error && !s.disabled), errors: Object.entries(scans).filter(([, s]) => s.error).map(([id, s]) => ({ source: id, error: s.error })) };
 }
 
 const escape = (value) => String(value ?? "").slice(0, 1200).replace(/@/g, "&#64;").replace(/[\\`*_{}\[\]()<>!|#]/g, "\\$&").replace(/[\r\n]+/g, " ");
@@ -547,7 +547,7 @@ export function renderReport(state, config) {
     if (!c.verified) lines.push(`  - ${escape(c.detail)}`);
   }
   lines.push("", "## Source health and coverage", "");
-  for (const [source, snapshot] of Object.entries(state.sources)) lines.push(`- **${escape(source)}**: ${snapshot.error ? `unavailable: ${escape(snapshot.error)}; last successful data retained` : escape(snapshot.coverage)}; last success ${escape(snapshot.lastSuccess || "never")}`);
+  for (const [source, snapshot] of Object.entries(state.sources)) lines.push(`- **${escape(source)}**: ${snapshot.disabled ? `disabled: ${escape(snapshot.disabled)}` : snapshot.error ? `unavailable: ${escape(snapshot.error)}; last successful data retained` : escape(snapshot.coverage)}; last success ${escape(snapshot.lastSuccess || "never")}`);
   for (const [source, snapshot] of Object.entries(state.sources)) for (const page of snapshot.attemptedPages || snapshot.pages || []) lines.push(`  - ${escape(source)} page/query: ${escape(page)}`);
   if (state.baselinesHeld) lines.push("Change backlog limit reached: prior baselines/history held so remaining alerts can be rediscovered after notification backlog drains.");
   lines.push(`Identity history is bounded to ${state.historyLimit || 5000} recently observed identities; new means absent from retained history, not newly authored.`);
@@ -623,6 +623,7 @@ async function main() {
   } else console.log("Dry run: no issue, branch, registry, pin, or installation mutations.");
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+const isMain = (() => { try { return !!process.argv[1] && import.meta.url === pathToFileURL(realpathSync(process.argv[1])).href; } catch { return false; } })();
+if (isMain) {
   main().catch((error) => { console.error(`skill-watch: ${error.message}`); process.exitCode = 1; });
 }

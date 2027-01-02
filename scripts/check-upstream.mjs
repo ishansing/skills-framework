@@ -5,7 +5,7 @@
 // Exit codes: 0 all current; 3 updates or drift detected; 1 fatal (API/file error).
 
 import { execFileSync } from "node:child_process";
-import { readFileSync, writeFileSync } from "node:fs";
+import { readFileSync, realpathSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
@@ -155,7 +155,8 @@ async function main() {
   process.exit(code);
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+const isMain = (() => { try { return !!process.argv[1] && import.meta.url === pathToFileURL(realpathSync(process.argv[1])).href; } catch { return false; } })();
+if (isMain) {
   main().catch((err) => {
     console.error(`check-upstream: ${err.message}`);
     process.exit(1);

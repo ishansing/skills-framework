@@ -11,7 +11,7 @@ import { buildRegistry } from "../../scripts/generate-dependency-json.mjs";
 
 const ROOT = fileURLToPath(new URL("../../", import.meta.url));
 
-async function makeSource({ version = "1.0.0" } = {}) {
+async function makeSource({ version = "1.0.0", skillBody = "", commit = "a".repeat(40), extraAgent = false } = {}) {
   const base = mkdtempSync(join(tmpdir(), "itp-life-"));
   const source = join(base, "source");
   const upstream = join(base, "upstream");
@@ -22,14 +22,15 @@ async function makeSource({ version = "1.0.0" } = {}) {
   mkdirSync(join(source, ".opencode/agents"), { recursive: true });
   writeFileSync(join(source, ".opencode/agents/adversarial-modeler.md"), "# Agent 1\n");
   writeFileSync(join(source, ".opencode/agents/extra-agent.md"), "# Agent 2\n");
+  if (extraAgent) writeFileSync(join(source, ".opencode/agents/third-agent.md"), "# Agent 3\n");
   mkdirSync(join(upstream, "skills/sample"), { recursive: true });
-  writeFileSync(join(upstream, "skills/sample/SKILL.md"), "---\nname: sample\ndescription: Sample\n---\n");
-  const dep = "# Map\n\n| Skill ID | Source | Invocation class | Status | Used by |\n|---|---|---|---|---|\n| sample | acme/skills | model | installed-global | none |\n";
+  writeFileSync(join(upstream, "skills/sample/SKILL.md"), `---\nname: sample\ndescription: Sample\n---\n${skillBody}`);
+  const dep = "# Map\n\n## Upstream inventory\n\n| Skill ID | Source | Invocation class | Status | Used by |\n|---|---|---|---|---|\n| sample | acme/skills | model | installed-global | none |\n";
   writeFileSync(join(source, "dependency.md"), dep);
   writeFileSync(join(source, "dependency.json"), JSON.stringify(buildRegistry(dep)));
   writeFileSync(join(source, "skills.lock.json"), JSON.stringify({
     version: 1,
-    skills: [{ id: "sample", repo: "acme/skills", commit: "a".repeat(40), path: "skills/sample", contentSha256: dirHash(join(upstream, "skills/sample")), invocationClass: "model" }],
+    skills: [{ id: "sample", repo: "acme/skills", commit, path: "skills/sample", contentSha256: dirHash(join(upstream, "skills/sample")), invocationClass: "model" }],
   }));
   for (const f of ["VERSION", "LICENSE", "README.md"]) writeFileSync(join(source, f), f === "VERSION" ? `${version}\n` : "ok\n");
   cpSync(join(ROOT, "install.sh"), join(source, "install.sh"));
@@ -290,34 +291,60 @@ test("install.sh install_upstream uses explicit $5 expected_sha parameter", () =
   assert.doesNotMatch(fnMatch[0], /"\$sha"/);
 });
 
-test("install.sh upgrades preserve user AGENTS.md and .itp/run.md edits across global, repo, and scope switch", async () => {
-  const v1 = await makeSource({ version: "1.0.0" });
-  const v2 = await makeSource({ version: "2.0.0" });
+test("install.sh upgrades preserve user AGENTS.md and .itp/run.md edits across global, repo, and scope switches", async () => {
+  const v1 = await makeSource({ version: "1.0.0", skillBody: "v1\n", commit: "a".repeat(40) });
+  const v2 = await makeSource({ version: "2.0.0", skillBody: "v2\n", commit: "b".repeat(40), extraAgent: true });
   try {
-    for (const [initial, next] of [["global", "global"], ["repo", "repo"], ["repo", "global"]]) {
+    for (const [initial, next] of [["global", "global"], ["repo", "repo"], ["repo", "global"], ["global", "repo"]]) {
       const home = join(v2.base, `home-${initial}-${next}`);
       const target = join(v2.base, `proj-${initial}-${next}`);
       mkdirSync(home); mkdirSync(target);
       const env = { ...process.env, HOME: home };
-      const userAgents = "# Custom Repo Rules\nKeep me across upgrades.\n";
+      const userAgents = "# Custom Repo Rules\nKeep me before.\n";
       writeFileSync(join(target, "AGENTS.md"), userAgents);
 
       const first = spawnSync("bash", [join(v1.pkg, "install.sh"), target, "--skills-scope", initial, "--checkpoints", "phase", "--strict"], { encoding: "utf8", env });
       assert.equal(first.status, 0, first.stdout + first.stderr);
+      // Append user content after the managed block too.
+      const afterInstall = readFileSync(join(target, "AGENTS.md"), "utf8") + "\nKeep me after.\n";
+      writeFileSync(join(target, "AGENTS.md"), afterInstall);
       const ledgerPath = join(target, ".itp/run.md");
       const editedLedger = readFileSync(ledgerPath, "utf8") + "# custom user note\n";
       writeFileSync(ledgerPath, editedLedger);
 
-      const upgraded = spawnSync("bash", [join(v2.pkg, "install.sh"), target, "--skills-scope", next, "--checkpoints", "phase", "--strict"], { encoding: "utf8", env });
+      // Global upgrades require --refresh-upstream when shared skill content changes; repo-local unchanged owned skills auto-upgrade.
+      const extraFlags = next === "global" && initial === "global" ? ["--refresh-upstream"] : [];
+      const upgraded = spawnSync("bash", [join(v2.pkg, "install.sh"), target, "--skills-scope", next, "--checkpoints", "phase", "--strict", ...extraFlags], { encoding: "utf8", env });
       assert.equal(upgraded.status, 0, upgraded.stdout + upgraded.stderr);
-      const doc = spawnSync("bash", [join(v2.pkg, "install.sh"), target, "--doctor", "--strict"], { encoding: "utf8", env });
-      assert.equal(doc.status, 0, doc.stdout + doc.stderr);
-      assert.match(readFileSync(join(target, "AGENTS.md"), "utf8"), /Keep me across upgrades/);
+
+      const agentsAfter = readFileSync(join(target, "AGENTS.md"), "utf8");
+      assert.match(agentsAfter, /Keep me before/);
+      assert.match(agentsAfter, /Keep me after/);
+      assert.equal((agentsAfter.match(/idea-to-production:begin/g) || []).length, 1);
       assert.equal(readFileSync(ledgerPath, "utf8"), editedLedger);
       assert.equal(readFileSync(join(target, ".agents/skills/idea-to-production/VERSION"), "utf8").trim(), "2.0.0");
-      if (initial === "repo" && next === "global") {
-        assert.equal(existsSync(join(target, ".agents/skills/sample")), false);
+      assert.equal(existsSync(join(target, ".opencode/agents/third-agent.md")), true);
+
+      const rec = JSON.parse(readFileSync(join(target, ".itp/install.json"), "utf8"));
+      assert.equal(rec.frameworkVersion, "2.0.0");
+      assert.equal(rec.scope, next);
+      const depJson = JSON.parse(readFileSync(join(target, "dependency.json"), "utf8"));
+      assert.equal(depJson.skills.sample.status, next === "repo" ? "installed-local" : "installed-global");
+
+      if (initial === "global" && next === "repo") {
+        // Switching global -> repo keeps the shared global copy and warns about duplicate collision.
         assert.equal(existsSync(join(home, ".agents/skills/sample/SKILL.md")), true);
+        assert.equal(existsSync(join(target, ".agents/skills/sample/SKILL.md")), true);
+        const doc = spawnSync("bash", [join(v2.pkg, "install.sh"), target, "--doctor", "--strict"], { encoding: "utf8", env });
+        assert.equal(doc.status, 1);
+        assert.match(doc.stderr, /duplicate skill "sample"/);
+      } else {
+        const doc = spawnSync("bash", [join(v2.pkg, "install.sh"), target, "--doctor", "--strict"], { encoding: "utf8", env });
+        assert.equal(doc.status, 0, doc.stdout + doc.stderr);
+        if (initial === "repo" && next === "global") {
+          assert.equal(existsSync(join(target, ".agents/skills/sample")), false);
+          assert.equal(existsSync(join(home, ".agents/skills/sample/SKILL.md")), true);
+        }
       }
     }
   } finally {

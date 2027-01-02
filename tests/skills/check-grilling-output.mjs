@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Checks rendered question/recommendation shape, not the validity of product advice.
-import { readFileSync } from "node:fs";
+import { readFileSync, realpathSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 
 export function checkGrillingOutput(events) {
@@ -12,7 +12,8 @@ export function checkGrillingOutput(events) {
   return { questions: blocks.length, missing, pass: blocks.length > 0 && !missing.length };
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+const isMain = (() => { try { return !!process.argv[1] && import.meta.url === pathToFileURL(realpathSync(process.argv[1])).href; } catch { return false; } })();
+if (isMain) {
   if (!process.argv[2]) {
     console.error("usage: node tests/skills/check-grilling-output.mjs <opencode-jsonl>");
     process.exit(2);

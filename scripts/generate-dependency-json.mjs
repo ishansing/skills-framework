@@ -3,7 +3,7 @@
 // Usage: node scripts/generate-dependency-json.mjs
 // check-contracts.mjs fails when the committed file drifts from this output.
 
-import { readFileSync, writeFileSync } from "node:fs";
+import { readFileSync, realpathSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
@@ -86,7 +86,8 @@ export function buildRegistry(depText) {
   };
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+const isMain = (() => { try { return !!process.argv[1] && import.meta.url === pathToFileURL(realpathSync(process.argv[1])).href; } catch { return false; } })();
+if (isMain) {
   const depText = readFileSync(join(ROOT, "dependency.md"), "utf8");
   writeFileSync(join(ROOT, "dependency.json"), JSON.stringify(buildRegistry(depText), null, 2) + "\n");
   console.log("wrote dependency.json");

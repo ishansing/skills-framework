@@ -2,7 +2,7 @@
 // Maintenance preview only: inspect committed data; never invoke/install/adopt a skill.
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
-import { existsSync, lstatSync, readdirSync, readFileSync, writeFileSync, mkdirSync, mkdtempSync, rmSync } from "node:fs";
+import { existsSync, lstatSync, readdirSync, readFileSync, realpathSync, writeFileSync, mkdirSync, mkdtempSync, rmSync } from "node:fs";
 import { homedir, tmpdir } from "node:os";
 import { resolve, join, dirname, relative, parse as parsePath } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -12,6 +12,7 @@ import { dirHash } from "./skill-hash.mjs";
 import { buildRegistry } from "./generate-dependency-json.mjs";
 import { createClient } from "./skill-watch.mjs";
 import { githubToken } from "./check-upstream.mjs";
+import { safePath } from "./install-config.mjs";
 
 const ROOT = fileURLToPath(new URL("..", import.meta.url));
 const hash = (bytes) => createHash("sha256").update(bytes).digest("hex");
@@ -31,12 +32,8 @@ const git = (dir, args, binary = false) => execFileSync("git", ["-C", dir, ...ar
   env: inspectionEnv(), timeout: 60_000, encoding: binary ? undefined : "utf8", maxBuffer: 12_000_000, stdio: ["ignore", "pipe", "pipe"],
 });
 function noSymlinks(path) {
-  const absolute = resolve(path), parts = relative(parsePath(absolute).root, absolute).split("/");
-  let current = parsePath(absolute).root;
-  for (const part of parts) {
-    current = join(current, part);
-    if (existsSync(current) && lstatSync(current).isSymbolicLink()) throw new Error("symlinked inspection/output path rejected");
-  }
+  try { safePath(path); }
+  catch { throw new Error("symlinked inspection/output path rejected"); }
 }
 function repositoryClean(dir, repo, revision, allowUnborn = false) {
   noSymlinks(dir);
@@ -307,6 +304,7 @@ async function main() {
     console.log(`Preview: ${output}\nBinding: ${preview.binding}\nReadiness: ${preview.readiness}; ${preview.blockers.length} unresolved inputs. Registry/global skills unchanged.`);
   }
 }
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+const isMain = (() => { try { return !!process.argv[1] && import.meta.url === pathToFileURL(realpathSync(process.argv[1])).href; } catch { return false; } })();
+if (isMain) {
   main().catch((error) => { console.error(`adopt-skill: ${error.message}`); process.exitCode = 1; });
 }

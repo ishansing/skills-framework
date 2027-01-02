@@ -86,7 +86,8 @@ function stripAgentsBlock(text) {
 function assertValidTarget(target, { allowHome = false } = {}) {
   if (!target) throw new Error("target directory is required");
   const abs = resolve(target);
-  if (abs === parsePath(abs).root || (!allowHome && abs === homedir())) {
+  const realOrAbs = (p) => { const r = resolve(p); try { return realpathSync(r); } catch { return r; } };
+  if (abs === parsePath(abs).root || (!allowHome && realOrAbs(abs) === realOrAbs(homedir()))) {
     throw new Error(`refusing to operate on filesystem/home root: ${abs}`);
   }
   safePath(abs);
