@@ -42,9 +42,9 @@ see `tests/skills/results/`. The §25 human-run conditions were closed 2026-10-0
 the bullet-by-bullet judgment is in
 `tests/skills/results/2026-09-27-readiness-gate.md` with closure recorded in
 `tests/skills/results/2026-10-01-readiness-gate-closed.md` (**GATE MET**).
-There is no runtime enforcement harness yet
-(`agent-work/plans/CUSTOM-HARNESS.md` is deliberately unbuilt; the harness build order is now open
-per `SKILL-FRAMEWORK.md` sections 25 and 27).
+Runtime enforcement is opt-in via the minimal stdlib-only `.itp/itp-gate.mjs` harness
+(see [Optional enforcement harness](#optional-enforcement-harness-itp-gatemjs)); the
+full daemon/server harness in `agent-work/plans/CUSTOM-HARNESS.md` remains unbuilt.
 
 ## What is in the framework
 
@@ -301,6 +301,32 @@ automatically; scale can rise mid-run but never drops without a recorded reason.
   `conditional_children`, and the lockfile together; the checker enforces consistency.
 - **Keep runs reproducible:** never edit `dependency.md` or `skills.lock.json` during a
   lifecycle run.
+
+### Optional enforcement harness (`itp-gate.mjs`)
+
+For teams that want mechanical checks beyond prompt instructions, `scripts/itp-gate.mjs`
+(self-contained stdlib-only Node 20+ with zero sibling imports, installed into target repos at
+`.itp/itp-gate.mjs` and shipped in release bundles) provides opt-in gating:
+
+```sh
+node .itp/itp-gate.mjs --check-ledger              # validate .itp/run.md schema/order/limits
+node .itp/itp-gate.mjs --check-complete [--check-git-head]  # bind run_id/fixed_point/head_sha + review/verify verdicts + evidence
+node .itp/itp-gate.mjs --lock --session s1 [--ttl 3600] [--pid <owner-pid>]  # atomic .itp/lock.json lease (TTL-only unless --pid given)
+node .itp/itp-gate.mjs --unlock --session s1 [--force]      # release owned lease (or clear stale/corrupt lock with --force)
+node .itp/itp-gate.mjs --audit --actor a --action pr-merge --target pr#33 --exit-code 0
+```
+
+- **Optional Claude Code `Stop` hook:** copy `examples/hooks/claude-settings.json` (also
+  included in release bundles) into your project's `.claude/settings.json` to run
+  `node .itp/itp-gate.mjs --hook claude-stop`. It honors `stop_hook_active` and `cwd` from
+  hook stdin, exits `0` immediately when no `.itp/run.md` exists (never hijacks non-ITP
+  tasks), and exits `2` on any invalid `.itp/run.md`, missing/unverifiable git `HEAD`, or
+  incomplete/stale `next_phase: complete`. Archive or remove `.itp/run.md` before starting
+  unrelated commits after a completed run.
+- **Execution sandbox contract (ASI05):** when running untrusted skill scripts or eval
+  harnesses, isolate them in a separate non-root container or `bwrap` profile with no network
+  by default, read-only repo mount, writable scratch dir, CPU/memory/wall-clock limits, and
+  per-run teardown. (Guidance only; no container profile is bundled or tested yet.)
 
 ## Updating the framework
 

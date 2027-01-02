@@ -134,10 +134,11 @@ export async function buildDistribution({ root = ROOT, output, fetchRepository =
   const stage = mkdtempSync(join(tmpdir(), "itp-release-")), bundle = join(stage, "idea-to-production");
   mkdirSync(bundle);
   try {
-    const scripts = ["skill-hash.mjs", "generate-dependency-json.mjs", "fetch-skill.mjs", "check-framework-version.mjs", "install-config.mjs", "install-lifecycle.mjs", "build-install-bundle.mjs", "check-pr-arg.mjs"];
+    const scripts = ["skill-hash.mjs", "generate-dependency-json.mjs", "fetch-skill.mjs", "check-framework-version.mjs", "install-config.mjs", "install-lifecycle.mjs", "itp-gate.mjs", "build-install-bundle.mjs", "check-pr-arg.mjs"];
     const paths = ["install.sh", "VERSION", "LICENSE", "README.md", "dependency.md", "dependency.json", "skills.lock.json", ".agents/skills", "tests/skills/check-contracts.mjs", ...scripts.map(s => `scripts/${s}`)];
     if (existsSync(join(root, "THIRD_PARTY_NOTICES.md"))) paths.push("THIRD_PARTY_NOTICES.md");
     if (existsSync(join(root, ".opencode/agents"))) paths.push(".opencode/agents");
+    if (existsSync(join(root, "examples/hooks"))) paths.push("examples/hooks");
     for (const path of paths) {
       const source = join(root, path);
       if (lstatSync(source).isDirectory()) files(source);

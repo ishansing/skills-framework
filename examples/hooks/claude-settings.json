@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node .itp/itp-gate.mjs --hook claude-stop"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -60,6 +60,12 @@ export function projectConfig(source, target, scope, checkpoints = "", apply = f
     return cells.join("|");
   }).join("\n");
   const desired = { "dependency.md": dep, "dependency.json": JSON.stringify(buildRegistry(dep), null, 2) + "\n", "skills.lock.json": readFileSync(join(source, "skills.lock.json"), "utf8") };
+  const gateSrc = join(source, "scripts/itp-gate.mjs");
+  if (existsSync(gateSrc)) {
+    safePath(gateSrc);
+    if (!lstatSync(gateSrc).isFile()) throw new Error("scripts/itp-gate.mjs is not a regular file");
+    desired[".itp/itp-gate.mjs"] = readFileSync(gateSrc);
+  }
   const agentsDir = join(source, ".opencode/agents");
   if (existsSync(agentsDir)) {
     safePath(agentsDir);
