@@ -7,7 +7,7 @@ args=()
 while [ "$#" -gt 0 ]; do
   case "$1" in
     --version) [ "$#" -ge 2 ] || { printf 'error: --version needs a value\n' >&2; exit 1; }; version="$2"; shift ;;
-    --help|-h) printf 'Usage: bootstrap.sh [--version X.Y.Z] [TARGET] [installer options]\nNo arguments opens the menu when a terminal is available. Requires Bash, curl, tar, Node 20+ and a SHA-256 utility.\n'; exit 0 ;;
+    --help|-h) printf 'Usage: bootstrap.sh [--version X.Y.Z] [TARGET] [installer options]\nNo arguments opens the menu when a terminal is available. Requires Bash, curl, tar, Node 20+ and a SHA-256 utility.\nOptional authenticity check on downloaded assets: gh attestation verify <file> --repo ishansing/skills-framework\n'; exit 0 ;;
     *) args+=("$1") ;;
   esac
   shift

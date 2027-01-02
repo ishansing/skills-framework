@@ -149,8 +149,8 @@ LOCK_TSV="$(node -e '
     }
   ' "$FS/skills.lock.json")"
 
-install_upstream() { # id repo commit path
-  local id="$1" repo="$2" commit="$3" path="$4"
+install_upstream() { # id repo commit path expected_sha
+  local id="$1" repo="$2" commit="$3" path="$4" expected="$5"
   local dest="$GLOBAL_SKILLS/$id" cache_dir
   if [ -d "$FS/upstream/$id" ]; then cache_dir="$FS/upstream/$id";
   else
@@ -158,7 +158,7 @@ install_upstream() { # id repo commit path
     cache_dir="$cache_dir/$path"
   fi
   [ -d "$cache_dir" ] || die "$repo@$commit has no skill directory"
-  install_tree "$cache_dir" "$dest" "$sha"
+  install_tree "$cache_dir" "$dest" "$expected"
 }
 
 install_tree() {
@@ -205,7 +205,7 @@ if [ -n "$LOCK_TSV" ]; then
       note "[dry-run] install $id from $repo@${commit:0:12}"
       continue
     fi
-    install_upstream "$id" "$repo" "$commit" "$path"
+    install_upstream "$id" "$repo" "$commit" "$path" "$sha"
     [ "$(hash_dir "$dest")" = "$sha" ] || warn "$id installed but content hash differs from the lockfile"
     note "installed $id"
   done <<< "$LOCK_TSV"

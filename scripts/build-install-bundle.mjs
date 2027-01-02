@@ -39,6 +39,7 @@ export async function buildDistribution({ root = ROOT, output, fetchRepository =
   try {
     const scripts = ["skill-hash.mjs", "generate-dependency-json.mjs", "fetch-skill.mjs", "check-framework-version.mjs", "install-config.mjs", "build-install-bundle.mjs"];
     const paths = ["install.sh", "VERSION", "LICENSE", "README.md", "dependency.md", "dependency.json", "skills.lock.json", ".agents/skills", "tests/skills/check-contracts.mjs", ...scripts.map(s => `scripts/${s}`)];
+    if (existsSync(join(root, "THIRD_PARTY_NOTICES.md"))) paths.push("THIRD_PARTY_NOTICES.md");
     if (existsSync(join(root, ".opencode/agents"))) paths.push(".opencode/agents");
     for (const path of paths) {
       const source = join(root, path);

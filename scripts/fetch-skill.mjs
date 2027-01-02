@@ -13,16 +13,47 @@ export function cacheRoot() {
   return join(process.env.XDG_CACHE_HOME || join(homedir(), ".cache"), "idea-to-production");
 }
 
+const REPO_RE = /^[\w.-]+\/[\w.-]+$/;
+const COMMIT_RE = /^[0-9a-f]{40}$/;
+
+function safeGitEnv(baseEnv) {
+  const settings = {
+    "core.hooksPath": "/dev/null",
+    "core.fsmonitor": "false",
+    "core.attributesFile": "/dev/null",
+    "credential.helper": "",
+    "protocol.ext.allow": "never",
+    "protocol.file.allow": "never",
+    "submodule.recurse": "false",
+  };
+  const env = {
+    ...baseEnv,
+    GIT_CONFIG_NOSYSTEM: "1",
+    GIT_CONFIG_GLOBAL: "/dev/null",
+    GIT_TERMINAL_PROMPT: "0",
+    GIT_LFS_SKIP_SMUDGE: "1",
+    GIT_CONFIG_COUNT: String(Object.keys(settings).length),
+  };
+  Object.entries(settings).forEach(([k, v], i) => {
+    env[`GIT_CONFIG_KEY_${i}`] = k;
+    env[`GIT_CONFIG_VALUE_${i}`] = v;
+  });
+  return env;
+}
+
 export function fetchSkill(repo, commit, { env = process.env, root = cacheRoot(), sparsePath = null, timeout = 0 } = {}) {
   if (!repo || !commit) throw new Error("fetchSkill: repo and commit are required");
+  if (!REPO_RE.test(repo)) throw new Error(`fetchSkill: invalid repository "${repo}"`);
+  if (!COMMIT_RE.test(commit)) throw new Error(`fetchSkill: invalid commit "${commit}"`);
   if (sparsePath && (!/^[\w./-]+$/.test(sparsePath) || sparsePath.split("/").some((p) => !p || p === "." || p === ".." || p === ".git"))) throw new Error("fetchSkill: invalid sparse bundle path");
   const dir = join(root, `${repo.replaceAll("/", "__")}@${commit}`);
+  const gitEnv = safeGitEnv(env);
   const git = (...args) =>
-    execFileSync("git", ["-C", dir, ...args], { env, timeout, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    execFileSync("git", ["-C", dir, ...args], { env: gitEnv, timeout, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
   try {
     if (!existsSync(join(dir, ".git"))) {
       mkdirSync(dir, { recursive: true });
-      execFileSync("git", ["-C", dir, "init", "-q"], { env, timeout });
+      execFileSync("git", ["-C", dir, "init", "-q"], { env: gitEnv, timeout });
       git("remote", "add", "origin", `https://github.com/${repo}`);
       git("config", "remote.origin.promisor", "true");
       git("config", "remote.origin.partialclonefilter", "blob:none");

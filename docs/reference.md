@@ -101,8 +101,15 @@ curl -fsSL https://github.com/ishansing/skills-framework/releases/download/vX.Y.
 Releases before v4.0.0 have no installation assets. Bootstrap fails clearly on those
 versions rather than falling back to a source zip.
 Downloads follow HTTPS redirects (including GitHub's asset CDN); SHA-256 checks detect
-corruption, **not independent publisher authenticity**. There are no signatures. For
-inspection, download `bootstrap.sh` first and run it with `--dry-run`; the pipe executes
+corruption, **not independent publisher authenticity**. Releases from `v4.3.0` onward attach
+GitHub build-provenance attestations and an SPDX SBOM; if `gh` is installed, you can verify
+downloaded assets independently before running them:
+
+```sh
+gh attestation verify idea-to-production-vX.Y.Z.tar.gz --repo ishansing/skills-framework
+```
+
+For inspection, download `bootstrap.sh` first and run it with `--dry-run`; the pipe executes
 the bootstrap immediately. `ITP_RELEASE_BASE_URL` overrides the HTTPS release origin for
 controlled fixtures or mirrors; setting it trusts that origin and its checksums.
 
