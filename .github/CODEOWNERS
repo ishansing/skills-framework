@@ -1,0 +1,9 @@
+# Critical supply-chain, CI, installer, and agent-policy paths.
+/.github/workflows/ @ishansing
+/skills.lock.json @ishansing
+/dependency.md @ishansing
+/dependency.json @ishansing
+/install.sh @ishansing
+/bootstrap.sh @ishansing
+/scripts/ @ishansing
+/.opencode/agents/ @ishansing

@@ -11,7 +11,7 @@ import { buildRegistry } from "../../scripts/generate-dependency-json.mjs";
 
 const ROOT = fileURLToPath(new URL("../../", import.meta.url));
 
-async function makeSource() {
+async function makeSource({ version = "1.0.0" } = {}) {
   const base = mkdtempSync(join(tmpdir(), "itp-life-"));
   const source = join(base, "source");
   const upstream = join(base, "upstream");
@@ -31,7 +31,7 @@ async function makeSource() {
     version: 1,
     skills: [{ id: "sample", repo: "acme/skills", commit: "a".repeat(40), path: "skills/sample", contentSha256: dirHash(join(upstream, "skills/sample")), invocationClass: "model" }],
   }));
-  for (const f of ["VERSION", "LICENSE", "README.md"]) writeFileSync(join(source, f), f === "VERSION" ? "1.0.0\n" : "ok\n");
+  for (const f of ["VERSION", "LICENSE", "README.md"]) writeFileSync(join(source, f), f === "VERSION" ? `${version}\n` : "ok\n");
   cpSync(join(ROOT, "install.sh"), join(source, "install.sh"));
   cpSync(join(ROOT, "bootstrap.sh"), join(source, "bootstrap.sh"));
   cpSync(join(ROOT, "scripts"), join(source, "scripts"), { recursive: true });
@@ -288,4 +288,40 @@ test("install.sh install_upstream uses explicit $5 expected_sha parameter", () =
   assert.match(fnMatch[0], /local\s+id="\$1"\s+repo="\$2"\s+commit="\$3"\s+path="\$4"\s+expected="\$5"/);
   assert.match(fnMatch[0], /install_tree\s+"\$cache_dir"\s+"\$dest"\s+"\$expected"/);
   assert.doesNotMatch(fnMatch[0], /"\$sha"/);
+});
+
+test("install.sh upgrades preserve user AGENTS.md and .itp/run.md edits across global, repo, and scope switch", async () => {
+  const v1 = await makeSource({ version: "1.0.0" });
+  const v2 = await makeSource({ version: "2.0.0" });
+  try {
+    for (const [initial, next] of [["global", "global"], ["repo", "repo"], ["repo", "global"]]) {
+      const home = join(v2.base, `home-${initial}-${next}`);
+      const target = join(v2.base, `proj-${initial}-${next}`);
+      mkdirSync(home); mkdirSync(target);
+      const env = { ...process.env, HOME: home };
+      const userAgents = "# Custom Repo Rules\nKeep me across upgrades.\n";
+      writeFileSync(join(target, "AGENTS.md"), userAgents);
+
+      const first = spawnSync("bash", [join(v1.pkg, "install.sh"), target, "--skills-scope", initial, "--checkpoints", "phase", "--strict"], { encoding: "utf8", env });
+      assert.equal(first.status, 0, first.stdout + first.stderr);
+      const ledgerPath = join(target, ".itp/run.md");
+      const editedLedger = readFileSync(ledgerPath, "utf8") + "# custom user note\n";
+      writeFileSync(ledgerPath, editedLedger);
+
+      const upgraded = spawnSync("bash", [join(v2.pkg, "install.sh"), target, "--skills-scope", next, "--checkpoints", "phase", "--strict"], { encoding: "utf8", env });
+      assert.equal(upgraded.status, 0, upgraded.stdout + upgraded.stderr);
+      const doc = spawnSync("bash", [join(v2.pkg, "install.sh"), target, "--doctor", "--strict"], { encoding: "utf8", env });
+      assert.equal(doc.status, 0, doc.stdout + doc.stderr);
+      assert.match(readFileSync(join(target, "AGENTS.md"), "utf8"), /Keep me across upgrades/);
+      assert.equal(readFileSync(ledgerPath, "utf8"), editedLedger);
+      assert.equal(readFileSync(join(target, ".agents/skills/idea-to-production/VERSION"), "utf8").trim(), "2.0.0");
+      if (initial === "repo" && next === "global") {
+        assert.equal(existsSync(join(target, ".agents/skills/sample")), false);
+        assert.equal(existsSync(join(home, ".agents/skills/sample/SKILL.md")), true);
+      }
+    }
+  } finally {
+    rmSync(v1.base, { recursive: true, force: true });
+    rmSync(v2.base, { recursive: true, force: true });
+  }
 });

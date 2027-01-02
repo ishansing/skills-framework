@@ -76,3 +76,45 @@ jobs:
             HOME="$home" bash "$bundle/idea-to-production/install.sh" "$target" --skills-scope "$scope" --checkpoints phase --strict
             node tests/skills/check-contracts.mjs "$target"
           done
+
+  macos-smoke:
+    runs-on: macos-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 20
+
+      - name: Install script dependencies
+        run: npm ci --ignore-scripts
+
+      - name: Shell and script smoke (BSD tools)
+        run: |
+          bash -n install.sh
+          bash -n bootstrap.sh
+          node --test tests/scripts/install-lifecycle.test.mjs tests/scripts/itp-gate.test.mjs
+
+      - name: Cache skill clones
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ${{ runner.temp }}/itp-cache
+          key: itp-skills-${{ hashFiles('skills.lock.json') }}
+
+      - name: Release bundle smoke (macOS shasum/tar/mktemp)
+        env:
+          XDG_CACHE_HOME: ${{ runner.temp }}/itp-cache
+        run: |
+          assets="$RUNNER_TEMP/install-assets"
+          node scripts/build-install-bundle.mjs "$assets"
+          (cd "$assets" && shasum -a 256 -c SHA256SUMS)
+          bundle="$(mktemp -d)"
+          tar xzf "$assets/idea-to-production-v$(cat VERSION).tar.gz" -C "$bundle"
+          for scope in global repo; do
+            target="$(mktemp -d)"
+            home="$(mktemp -d)"
+            HOME="$home" bash "$bundle/idea-to-production/install.sh" "$target" --skills-scope "$scope" --checkpoints phase --strict
+            HOME="$home" bash "$bundle/idea-to-production/install.sh" "$target" --doctor --strict
+            node "$bundle/idea-to-production/tests/skills/check-contracts.mjs" "$target"
+            HOME="$home" bash "$bundle/idea-to-production/install.sh" "$target" --uninstall
+          done
