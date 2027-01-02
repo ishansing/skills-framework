@@ -306,12 +306,12 @@ elif [ ! -f "$AGENTS_FILE" ]; then
   note "created $AGENTS_FILE"
 elif grep -q 'idea-to-production:begin' "$AGENTS_FILE"; then
   tmp="$AGENTS_FILE.tmp.$$"
-  awk -v begin='<!-- idea-to-production:begin -->' -v end='<!-- idea-to-production:end -->' -v block="$AGENTS_BLOCK" '
+  AGENTS_BLOCK="$AGENTS_BLOCK" awk -v begin='<!-- idea-to-production:begin -->' -v end='<!-- idea-to-production:end -->' '
     { line = $0; sub(/\r$/, "", line) }
-    line == begin { print block; skip = 1; next }
+    line == begin { print ENVIRON["AGENTS_BLOCK"]; skip = 1; next }
     line == end { skip = 0; next }
     !skip { print }
-  ' "$AGENTS_FILE" > "$tmp" && mv "$tmp" "$AGENTS_FILE"
+  ' "$AGENTS_FILE" > "$tmp" && mv "$tmp" "$AGENTS_FILE" || { rm -f "$tmp"; die "failed to update $AGENTS_FILE"; }
   note "updated rules block in $AGENTS_FILE"
 else
   printf '\n%s\n' "$AGENTS_BLOCK" >> "$AGENTS_FILE"

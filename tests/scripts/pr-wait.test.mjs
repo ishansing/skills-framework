@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { chmodSync, cpSync, existsSync, linkSync, mkdirSync, mkdtempSync, readFileSync, rmSync, statSync, symlinkSync, utimesSync, writeFileSync } from "node:fs";
+import { chmodSync, cpSync, existsSync, linkSync, mkdirSync, mkdtempSync, readFileSync, realpathSync, rmSync, statSync, symlinkSync, utimesSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -11,7 +11,7 @@ const script = fileURLToPath(new URL("../../.agents/skills/babysit-pr/scripts/pr
 const fake = fileURLToPath(new URL("../skills/fixtures/pr-wait-gh.py", import.meta.url));
 const HEAD = "a".repeat(40), BASE = "b".repeat(40);
 function fixture(mode = "pending") {
-  const root = mkdtempSync(join(tmpdir(), "itp-pr-wait-"));
+  const root = realpathSync(mkdtempSync(join(tmpdir(), "itp-pr-wait-")));
   mkdirSync(join(root, "bin"));
   cpSync(fake, join(root, "bin/gh"));
   // The fake is invoked as a normal installed command, never a real GitHub fallback.
