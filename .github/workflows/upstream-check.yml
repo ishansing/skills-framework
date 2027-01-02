@@ -24,10 +24,11 @@ jobs:
       - name: Use pinned gh CLI
         run: |
           version="2.108.0"
-          curl -sSfL -o gh.tar.gz "https://github.com/cli/cli/releases/download/v${version}/gh_${version}_linux_amd64.tar.gz"
-          echo "09e70fd99387e52be0194131aafbac111d3404970ccc0a936f77654bba5f691e  gh.tar.gz" | sha256sum -c -
+          curl -sSfL -o "$RUNNER_TEMP/gh.tar.gz" "https://github.com/cli/cli/releases/download/v${version}/gh_${version}_linux_amd64.tar.gz"
+          echo "09e70fd99387e52be0194131aafbac111d3404970ccc0a936f77654bba5f691e  $RUNNER_TEMP/gh.tar.gz" | sha256sum -c -
           rm -rf "$RUNNER_TEMP/gh-cli" && mkdir -p "$RUNNER_TEMP/gh-cli"
-          tar xzf gh.tar.gz -C "$RUNNER_TEMP/gh-cli"
+          tar xzf "$RUNNER_TEMP/gh.tar.gz" -C "$RUNNER_TEMP/gh-cli"
+          rm -f "$RUNNER_TEMP/gh.tar.gz"
           echo "$RUNNER_TEMP/gh-cli/gh_${version}_linux_amd64/bin" >> "$GITHUB_PATH"
 
       - name: Check upstream pins
@@ -80,7 +81,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -B automation/upstream
-          git add -A
+          git add skills.lock.json .agents/skills
           if git diff --cached --quiet; then
             echo "No file changes after re-pin."
             exit 0
